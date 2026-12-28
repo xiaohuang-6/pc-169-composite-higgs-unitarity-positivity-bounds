@@ -231,6 +231,8 @@ int main() {
     const double mstar_mfv_cust = std::sqrt(7.8 * 6.6);
     const double mstar_mfv_nocust_g3 = std::cbrt(7.8 * 8.3 * 8.3 * 3.0);
     const double mstar_part_cust_g3 = 6.6 / 3.0;
+    const double gcross_hch_suv = 10.1 / mstar_suv;
+    const double gcross_clh_suv = 7.2 / mstar_suv;
     std::cout << "T4_W95_COMB=" << w95 << "\n";
     std::cout << "T4_MSTAR_LH_COMB_TEV=" << mstar_lh << "\n";
     std::cout << "T4_F_DE_2026_TEV=" << f_de_2026 << "\n";
@@ -240,6 +242,8 @@ int main() {
     std::cout << "T4_MFV_CUST_MSTAR_TEV=" << mstar_mfv_cust << "\n";
     std::cout << "T4_MFV_NOCUST_G3_MSTAR_TEV=" << mstar_mfv_nocust_g3 << "\n";
     std::cout << "T4_PART_CUST_G3_MSTAR_TEV=" << mstar_part_cust_g3 << "\n";
+    std::cout << "T4_GCROSS_HCH_SUV=" << gcross_hch_suv << "\n";
+    std::cout << "T4_GCROSS_CLH_SUV=" << gcross_clh_suv << "\n";
     (void)kMtGeV;
     (void)kMbGeV;
     return 0;

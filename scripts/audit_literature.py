@@ -271,6 +271,18 @@ def _check_t4_cms_2610_04782(t4):
         "tol": 1e-3,
         "within_tol": bool(abs(m_plat - m_ref) <= 1e-3),
     })
+    # 6. CMS 2610.04782v1 Table 3 Holographic CH (10.1 TeV) crossover with S_UV (4.1145 TeV)
+    g_hch = float(t4["gstar_f_wedge"]["crossover_g_star"]["CMS_HCH_10p1_eq_S_UV"])
+    g_ref = 10.1 / float(t4["gstar_f_wedge"]["mstar_S_UV_TeV"])
+    checks.append({
+        "id": "CMS_2610_04782_Table3_HCH_10p1_vs_SUV_crossover",
+        "source": "arXiv:2610.04782v1 Table 3 (Holographic CH: c_2W=1.9, c_2B=3.8, m_* g_* >= 10.1 TeV)",
+        "printed_or_analytic": round(g_ref, 4),
+        "computed": round(g_hch, 4),
+        "abs_diff": float(f"{abs(g_hch - g_ref):.4e}"),
+        "tol": 1e-3,
+        "within_tol": bool(abs(g_hch - g_ref) <= 1e-3),
+    })
     return checks
 
 

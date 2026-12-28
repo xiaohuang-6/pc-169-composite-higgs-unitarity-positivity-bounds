@@ -192,10 +192,19 @@
       "source": "arXiv:2507.05332v1 Appendix C Eqs. (C2), (C5) & Fig. 3 pp. 13-14",
       "tol": 0.001,
       "within_tol": true
+    },
+    {
+      "abs_diff": 3.326e-05,
+      "computed": 2.4547,
+      "id": "CMS_2610_04782_Table3_HCH_10p1_vs_SUV_crossover",
+      "printed_or_analytic": 2.4547,
+      "source": "arXiv:2610.04782v1 Table 3 (Holographic CH: c_2W=1.9, c_2B=3.8, m_* g_* >= 10.1 TeV)",
+      "tol": 0.001,
+      "within_tol": true
     }
   ],
-  "checked_by_calculation_count": 17,
-  "checked_by_calculation_passed": 17,
+  "checked_by_calculation_count": 18,
+  "checked_by_calculation_passed": 18,
   "manual_reading_only": [
     {
       "location": "Sec. 1.6.1 p. 54-55; Table 1-4 (Higgs cubic self-coupling reach)",

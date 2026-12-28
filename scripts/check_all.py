@@ -6,7 +6,7 @@
      unless --skip-manifest is passed (used for double-run determinism checks).
   4. Compiles and runs scripts/crosscheck.cpp with -std=c++17 -O3 -Wall -Wextra -Werror
      and checks numerical agreement against Python data outputs.
-  5. Runs 25 real mathematical, physics, and adversarial manifest/code tamper tests
+  5. Runs 26 real mathematical, physics, and adversarial manifest/code tamper tests
      inside an isolated temporary directory without modifying the repo.
 """
 
@@ -163,6 +163,8 @@ def run_cpp_crosscheck(t1, t2, t3, t4):
         ("T4_MFV_CUST_MSTAR_TEV", float(t4["gstar_f_wedge"]["mstar_MFV_cust_plateau_cu7p8_TeV"]), 1e-3),
         ("T4_MFV_NOCUST_G3_MSTAR_TEV", float(t4["flavor_edm_bounds_80dps"]["tuning_Delta_f2_over_v2"]["ARS_2507_05332_AppendixC_flavor_only"]["gstar_3"]["MFV_noncustodial_C2_C4_cu7p8_cbs8p3"]["mstar_TeV"]), 1e-3),
         ("T4_PART_CUST_G3_MSTAR_TEV", float(t4["flavor_edm_bounds_80dps"]["tuning_Delta_f2_over_v2"]["ARS_2507_05332_AppendixC_flavor_only"]["gstar_3"]["partial_RH_custodial_C5_epst1"]["mstar_TeV"]), 1e-3),
+        ("T4_GCROSS_HCH_SUV", float(t4["gstar_f_wedge"]["crossover_g_star"]["CMS_HCH_10p1_eq_S_UV"]), 2e-4),
+        ("T4_GCROSS_CLH_SUV", float(t4["gstar_f_wedge"]["crossover_g_star"]["CMS_CLH_7p2_eq_S_UV"]), 2e-4),
     ]
     max_rel = 0.0
     for key, py_val, tol in pairs:
@@ -398,7 +400,21 @@ def run_22_tests(t1, t2, t3, t4, audit):
         f"sf={sf}",
     )
 
-    assert len(passed) == 25, f"Expected 25 tests, ran {len(passed)}: {passed}"
+    # 26. Regression (rev-2 #1): Holographic CH (10.1 TeV) primary vs custodial LH (7.2 TeV) comparison
+    cg = t4["gstar_f_wedge"]["crossover_g_star"]
+    sf_clh = t4["gstar_f_wedge"]["survival_fraction_comparison_CLH_7p2"]
+    check(
+        "T26_T4_HCH_10p1_primary_and_CLH_7p2_comparison",
+        "10.1 TeV" in t4["gstar_f_wedge"]["primary_cms_WY_scenario"]
+        and abs(cg["CMS_HCH_10p1_eq_S_UV"] - 2.4547) < 1e-3
+        and abs(cg["CMS_CLH_7p2_eq_S_UV"] - 1.7499) < 1e-3
+        and sf["universal_only_singleH"] < sf_clh["universal_only_singleH"]
+        and abs(sf["universal_only_singleH"] - 0.486472) < 5e-4
+        and abs(sf_clh["universal_only_singleH"] - 0.512897) < 5e-4,
+        f"cg={cg}, hch={sf['universal_only_singleH']}, clh={sf_clh['universal_only_singleH']}",
+    )
+
+    assert len(passed) == 26, f"Expected 26 tests, ran {len(passed)}: {passed}"
     return passed
 
 

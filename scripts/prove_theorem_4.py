@@ -301,8 +301,14 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
         (arXiv:2608.07332v1 Fig. 6, MCHM5: f > 0.8943 TeV), free of the fixed-other-kappa HH proxy.
       - Sensitivity to the illustrative single-H + HH proxy (MCHM5: f > 0.9411 TeV) is reported alongside.
 
+    CMS (W, Y) universal benchmark (arXiv:2610.04782v1 Table 3, p. 16):
+      - Primary composite-Higgs wedge uses **Holographic composite Higgs** with equal bulk
+        gauge couplings (c_2W = 1.9, c_2B = 3.8): m_* g_* >= 10.1 TeV.
+      - Custodial Little Higgs (c_2W = 1, c_2B = 1: m_* g_* >= 7.2 TeV) is reported alongside
+        as a lower O(1)-coefficient comparison benchmark.
+
     Flavor/dijet regimes from arXiv:2507.05332v1 Appendix C (Eqs. (C1)-(C5)):
-      - Universal_only: Higgs single-H + CMS CLH (W, Y) + PDG 2026 S_UV + ATLAS VLQ (no flavor/dijet).
+      - Universal_only: Higgs single-H + CMS HCH (10.1 TeV) [CLH 7.2 TeV comparison] + PDG 2026 S_UV + ATLAS VLQ.
       - Partial_RH_custodial: App. B partial RH up-univ., eps_t = 1, custodial (C5: m_* >= 6.6/g_*);
         eps_u, eps_d must independently satisfy dijet (C2), (C3).
       - Partial_RH_noncustodial: App. B partial RH up-univ., eps_t = 1, no custodial (C4: m_* >= 8.3 [or 6.5]).
@@ -351,12 +357,13 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
         f_mc = mstar_mfv_cust(gs, 7.8) / gs
         f_mn = mstar_mfv_nocust(gs, 7.8, 8.3) / gs
 
-        f_univ = max(f_higgs_single, f_cms_clh, f_s, f_vlq)
-        f_pc_tot = max(f_univ, f_pc)
-        f_pn_tot = max(f_univ, f_pn)
-        f_mc_tot = max(f_univ, f_mc)
-        f_mn_tot = max(f_univ, f_mn)
-        f_ana_tot = max(f_univ, f_epsk, f_meg_2026, f_de_2026)
+        f_univ_hch = max(f_higgs_single, f_cms_hch, f_s, f_vlq)
+        f_univ_clh = max(f_higgs_single, f_cms_clh, f_s, f_vlq)
+        f_pc_tot = max(f_univ_hch, f_pc)
+        f_pn_tot = max(f_univ_hch, f_pn)
+        f_mc_tot = max(f_univ_hch, f_mc)
+        f_mn_tot = max(f_univ_hch, f_mn)
+        f_ana_tot = max(f_univ_hch, f_epsk, f_meg_2026, f_de_2026)
 
         def dom(cands):
             return max(cands.items(), key=lambda kv: kv[1])[0]
@@ -364,8 +371,8 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
         table.append({
             "g_star": round(gs, 4),
             "f_Higgs_singleH_TeV": round(f_higgs_single, 3),
-            "f_CMS_CLH_TeV": round(f_cms_clh, 3),
             "f_CMS_HCH_TeV": round(f_cms_hch, 3),
+            "f_CMS_CLH_TeV": round(f_cms_clh, 3),
             "f_S_UV_TeV": round(f_s, 3),
             "f_VLQ_TeV": round(f_vlq, 3),
             "f_partial_cust_C5_epst1_TeV": round(f_pc, 3),
@@ -373,19 +380,23 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
             "f_MFV_cust_C2C5_cu7p8_TeV": round(f_mc, 3),
             "f_MFV_nocust_C2C4_hi_TeV": round(f_mn, 3),
             "f_epsK_anarchic_TeV": round(f_epsk, 3),
-            "f_min_universal_only_TeV": round(f_univ, 3),
-            "driver_universal_only": dom({"Higgs_singleH": f_higgs_single, "CMS_WY": f_cms_clh, "S_UV": f_s, "VLQ": f_vlq}),
-            "f_min_partial_cust_TeV": round(f_pc_tot, 3),
-            "f_min_partial_nocust_TeV": round(f_pn_tot, 3),
-            "f_min_MFV_cust_TeV": round(f_mc_tot, 3),
-            "f_min_MFV_nocust_TeV": round(f_mn_tot, 3),
+            "f_min_universal_HCH_TeV": round(f_univ_hch, 3),
+            "driver_universal_HCH": dom({"Higgs_singleH": f_higgs_single, "CMS_HCH_WY": f_cms_hch, "S_UV": f_s, "VLQ": f_vlq}),
+            "f_min_universal_CLH_TeV": round(f_univ_clh, 3),
+            "driver_universal_CLH": dom({"Higgs_singleH": f_higgs_single, "CMS_CLH_WY": f_cms_clh, "S_UV": f_s, "VLQ": f_vlq}),
+            "f_min_partial_cust_HCH_TeV": round(f_pc_tot, 3),
+            "f_min_partial_nocust_HCH_TeV": round(f_pn_tot, 3),
+            "f_min_MFV_cust_HCH_TeV": round(f_mc_tot, 3),
+            "f_min_MFV_nocust_HCH_TeV": round(f_mn_tot, 3),
             "f_min_anarchic_TeV": round(f_ana_tot, 3),
             "driver_anarchic": dom({"d_e_JILA": f_de_2026, "mu_egam_MEGII": f_meg_2026, "epsK": f_epsk}),
         })
 
-    # Exact crossover couplings g_* (universal-only uses single-H f_H = 0.8943 TeV):
-    g_cross_cms_suv = mstar_gstar_clh / mstar_suv
-    g_cross_cms_higgs = math.sqrt(mstar_gstar_clh / f_higgs_single)
+    # Exact crossover couplings g_* (primary: HCH 10.1 TeV; comparison: CLH 7.2 TeV):
+    g_cross_hch_suv = mstar_gstar_hch / mstar_suv
+    g_cross_hch_higgs = math.sqrt(mstar_gstar_hch / f_higgs_single)
+    g_cross_clh_suv = mstar_gstar_clh / mstar_suv
+    g_cross_clh_higgs = math.sqrt(mstar_gstar_clh / f_higgs_single)
     g_cross_suv_higgs = mstar_suv / f_higgs_single
     g_cross_mfv_cust_higgs = math.sqrt(7.8 * 6.6) / f_higgs_single
     g_cross_part_nocust_hi_higgs = 8.3 / f_higgs_single
@@ -394,11 +405,11 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
     log_g = np.linspace(0.0, math.log(4.0 * math.pi), 2000)
     log_f_lo, log_f_hi = math.log(0.25), math.log(10.0)
 
-    def survival_frac(mode, f_h=f_higgs_single):
+    def survival_frac(mode, f_h=f_higgs_single, mg_cms=mstar_gstar_hch):
         ok = 0.0
         for lg in log_g:
             gs = math.exp(lg)
-            f_min = max(f_h, mstar_gstar_clh / (gs * gs), mstar_suv / gs, mstar_vlq / gs)
+            f_min = max(f_h, mg_cms / (gs * gs), mstar_suv / gs, mstar_vlq / gs)
             if mode == "partial_cust":
                 f_min = max(f_min, mstar_part_cust(gs) / gs)
             elif mode == "partial_nocust_lo":
@@ -419,8 +430,24 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
             ok += (log_f_hi - lf)
         return (ok / len(log_g)) / (log_f_hi - log_f_lo)
 
+    def _surv_block(mg_cms):
+        return {
+            "universal_only_singleH": round(survival_frac("universal", f_higgs_single, mg_cms), 6),
+            "universal_only_illustrative_HH_proxy": round(survival_frac("universal", f_higgs_hh_proxy, mg_cms), 6),
+            "partial_RH_custodial_C5_epst1": round(survival_frac("partial_cust", f_higgs_single, mg_cms), 6),
+            "partial_RH_noncustodial_C4_6p5_epst1": round(survival_frac("partial_nocust_lo", f_higgs_single, mg_cms), 6),
+            "partial_RH_noncustodial_C4_8p3_epst1": round(survival_frac("partial_nocust_hi", f_higgs_single, mg_cms), 6),
+            "MFV_full_RH_custodial_C2_4p8_C5": round(survival_frac("MFV_cust_lo", f_higgs_single, mg_cms), 6),
+            "MFV_full_RH_custodial_C2_7p8_C5": round(survival_frac("MFV_cust_hi", f_higgs_single, mg_cms), 6),
+            "MFV_full_RH_noncustodial_C2_4p8_C4_6p5": round(survival_frac("MFV_nocust_lo", f_higgs_single, mg_cms), 6),
+            "MFV_full_RH_noncustodial_C2_7p8_C4_8p3": round(survival_frac("MFV_nocust_hi", f_higgs_single, mg_cms), 6),
+            "anarchic_PC_2026": round(survival_frac("anarchic", f_higgs_single, mg_cms), 6),
+        }
+
     return {
         "mstar_S_UV_TeV": round(mstar_suv, 4),
+        "primary_cms_WY_scenario": "Holographic composite Higgs (arXiv:2610.04782v1 Table 3: c_2W=1.9, c_2B=3.8, m_* g_* >= 10.1 TeV)",
+        "comparison_cms_WY_scenario": "Custodial Little Higgs (arXiv:2610.04782v1 Table 3: c_2W=1, c_2B=1, m_* g_* >= 7.2 TeV)",
         "mstar_MFV_cust_plateau_cu7p8_TeV": round(math.sqrt(7.8 * 6.6), 4),
         "mstar_MFV_cust_plateau_cu4p8_TeV": round(math.sqrt(4.8 * 6.6), 4),
         "Higgs_cut_qualification": (
@@ -428,24 +455,16 @@ def _gstar_f_wedge_analysis(flavor_dict, cms_dict, f_higgs_single, f_higgs_hh_pr
             f"(no fixed-other-kappa HH proxy). Illustrative single-H+HH proxy gives f > {f_higgs_hh_proxy:.4f} TeV."
         ),
         "crossover_g_star": {
-            "CMS_CLH_eq_S_UV": round(g_cross_cms_suv, 4),
-            "CMS_CLH_eq_Higgs_singleH": round(g_cross_cms_higgs, 4),
+            "CMS_HCH_10p1_eq_S_UV": round(g_cross_hch_suv, 4),
+            "CMS_HCH_10p1_eq_Higgs_singleH": round(g_cross_hch_higgs, 4),
+            "CMS_CLH_7p2_eq_S_UV": round(g_cross_clh_suv, 4),
+            "CMS_CLH_7p2_eq_Higgs_singleH": round(g_cross_clh_higgs, 4),
             "S_UV_eq_Higgs_singleH": round(g_cross_suv_higgs, 4),
             "MFV_cust_cu7p8_eq_Higgs_singleH": round(g_cross_mfv_cust_higgs, 4),
             "partial_nocust_C4_8p3_eq_Higgs_singleH": round(g_cross_part_nocust_hi_higgs, 4),
         },
-        "survival_fraction_logbox_g1_to_4pi_f0p25_to_10TeV": {
-            "universal_only_singleH": round(survival_frac("universal", f_higgs_single), 6),
-            "universal_only_illustrative_HH_proxy": round(survival_frac("universal", f_higgs_hh_proxy), 6),
-            "partial_RH_custodial_C5_epst1": round(survival_frac("partial_cust", f_higgs_single), 6),
-            "partial_RH_noncustodial_C4_6p5_epst1": round(survival_frac("partial_nocust_lo", f_higgs_single), 6),
-            "partial_RH_noncustodial_C4_8p3_epst1": round(survival_frac("partial_nocust_hi", f_higgs_single), 6),
-            "MFV_full_RH_custodial_C2_4p8_C5": round(survival_frac("MFV_cust_lo", f_higgs_single), 6),
-            "MFV_full_RH_custodial_C2_7p8_C5": round(survival_frac("MFV_cust_hi", f_higgs_single), 6),
-            "MFV_full_RH_noncustodial_C2_4p8_C4_6p5": round(survival_frac("MFV_nocust_lo", f_higgs_single), 6),
-            "MFV_full_RH_noncustodial_C2_7p8_C4_8p3": round(survival_frac("MFV_nocust_hi", f_higgs_single), 6),
-            "anarchic_PC_2026": round(survival_frac("anarchic", f_higgs_single), 6),
-        },
+        "survival_fraction_logbox_g1_to_4pi_f0p25_to_10TeV": _surv_block(mstar_gstar_hch),
+        "survival_fraction_comparison_CLH_7p2": _surv_block(mstar_gstar_clh),
         "table": table,
     }
 
@@ -473,8 +492,9 @@ def main():
     write_json(out_path, out)
     print(f"T4 PASS: wrote {out_path}")
     print(f"  Anarchic d_e(2026) f > {flav['anarchic_d_e_2026_f_TeV']['mid']} TeV, mu->egam(2026) f > {flav['anarchic_mu_egam_2026_f_TeV']['mid']} TeV, eps_K m_* > {flav['anarchic_epsK_mstar_TeV']['mid']} TeV")
-    print(f"  Crossovers g_*: CMS=S_UV at {wedge['crossover_g_star']['CMS_CLH_eq_S_UV']}, S_UV=Higgs(singleH) at {wedge['crossover_g_star']['S_UV_eq_Higgs_singleH']}")
-    print(f"  Log-box survival fractions: {wedge['survival_fraction_logbox_g1_to_4pi_f0p25_to_10TeV']}")
+    print(f"  Crossovers g_*: HCH(10.1)=S_UV at {wedge['crossover_g_star']['CMS_HCH_10p1_eq_S_UV']}, CLH(7.2)=S_UV at {wedge['crossover_g_star']['CMS_CLH_7p2_eq_S_UV']}, S_UV=Higgs(singleH) at {wedge['crossover_g_star']['S_UV_eq_Higgs_singleH']}")
+    print(f"  Log-box survival (HCH 10.1 TeV): {wedge['survival_fraction_logbox_g1_to_4pi_f0p25_to_10TeV']}")
+    print(f"  Log-box survival (CLH  7.2 TeV): {wedge['survival_fraction_comparison_CLH_7p2']}")
 
 
 if __name__ == "__main__":
