@@ -1,0 +1,1036 @@
+{
+  "MCHM5_m_rho_sensitivity": {
+    "10000GeV": {
+      "dS_UV_only": 0.007618,
+      "joint_U0_noTUV": {
+        "chi2_SM": 3.36336,
+        "chi2_min": 3.360745,
+        "f_95_lower_TeV": 1.3971,
+        "minimal_tuning_inv_xi": 32.196,
+        "xi_95_upper": 0.03106,
+        "xi_best": 0.0009
+      },
+      "joint_U0_profTUV_ge0": {
+        "chi2_SM": 2.438672,
+        "chi2_min": 1.333128,
+        "f_95_lower_TeV": 0.9431,
+        "minimal_tuning_inv_xi": 14.672,
+        "xi_95_upper": 0.068158,
+        "xi_best": 0.0272
+      }
+    },
+    "2000GeV": {
+      "dS_UV_only": 0.190456,
+      "joint_U0_noTUV": {
+        "chi2_SM": 58.135895,
+        "chi2_min": 58.135895,
+        "f_95_lower_TeV": 2.5671,
+        "minimal_tuning_inv_xi": 108.706,
+        "xi_95_upper": 0.009199,
+        "xi_best": 0.0
+      },
+      "joint_U0_profTUV_ge0": {
+        "chi2_SM": 9.042549,
+        "chi2_min": 8.205437,
+        "f_95_lower_TeV": 0.9649,
+        "minimal_tuning_inv_xi": 15.358,
+        "xi_95_upper": 0.065114,
+        "xi_best": 0.0238
+      }
+    },
+    "3000GeV": {
+      "dS_UV_only": 0.084647,
+      "joint_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 1.8969,
+        "minimal_tuning_inv_xi": 59.354,
+        "xi_95_upper": 0.016848,
+        "xi_best": 0.0
+      },
+      "joint_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 2.631356,
+        "f_95_lower_TeV": 0.953,
+        "minimal_tuning_inv_xi": 14.981,
+        "xi_95_upper": 0.06675,
+        "xi_best": 0.0256
+      }
+    },
+    "5000GeV": {
+      "dS_UV_only": 0.030473,
+      "joint_U0_noTUV": {
+        "chi2_SM": 5.48774,
+        "chi2_min": 5.48774,
+        "f_95_lower_TeV": 1.5075,
+        "minimal_tuning_inv_xi": 37.488,
+        "xi_95_upper": 0.026675,
+        "xi_best": 0.0
+      },
+      "joint_U0_profTUV_ge0": {
+        "chi2_SM": 2.538828,
+        "chi2_min": 1.479013,
+        "f_95_lower_TeV": 0.9462,
+        "minimal_tuning_inv_xi": 14.768,
+        "xi_95_upper": 0.067713,
+        "xi_best": 0.0267
+      }
+    }
+  },
+  "SU4_Sp4_f_CS_lower_TeV_HiggsOnly": 0.3207,
+  "bounds_2026_95CL_1sided": {
+    "MCHM10": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7446,
+        "minimal_tuning_inv_xi": 9.147,
+        "xi_95_upper": 0.109331,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 1.326056,
+        "f_95_lower_TeV": 0.9411,
+        "minimal_tuning_inv_xi": 14.608,
+        "xi_95_upper": 0.068455,
+        "xi_best": 0.0274
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 1.8969,
+        "minimal_tuning_inv_xi": 59.354,
+        "xi_95_upper": 0.016848,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 2.631356,
+        "f_95_lower_TeV": 0.953,
+        "minimal_tuning_inv_xi": 14.981,
+        "xi_95_upper": 0.06675,
+        "xi_best": 0.0256
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.87313,
+        "f_95_lower_TeV": 1.9181,
+        "minimal_tuning_inv_xi": 60.688,
+        "xi_95_upper": 0.016478,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 0.702509,
+        "f_95_lower_TeV": 0.8942,
+        "minimal_tuning_inv_xi": 13.19,
+        "xi_95_upper": 0.075816,
+        "xi_best": 0.0325
+      }
+    },
+    "MCHM14_14_y1dom": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7446,
+        "minimal_tuning_inv_xi": 9.147,
+        "xi_95_upper": 0.109331,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 0.588207,
+        "f_95_lower_TeV": 1.4105,
+        "minimal_tuning_inv_xi": 32.819,
+        "xi_95_upper": 0.030471,
+        "xi_best": 0.0142
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.827559,
+        "f_95_lower_TeV": 1.7746,
+        "minimal_tuning_inv_xi": 51.946,
+        "xi_95_upper": 0.019251,
+        "xi_best": 0.0029
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 1.826719,
+        "f_95_lower_TeV": 1.4167,
+        "minimal_tuning_inv_xi": 33.105,
+        "xi_95_upper": 0.030207,
+        "xi_best": 0.0139
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.801237,
+        "f_95_lower_TeV": 1.7844,
+        "minimal_tuning_inv_xi": 52.52,
+        "xi_95_upper": 0.01904,
+        "xi_best": 0.0027
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 0.13305,
+        "f_95_lower_TeV": 1.398,
+        "minimal_tuning_inv_xi": 32.238,
+        "xi_95_upper": 0.031019,
+        "xi_best": 0.0146
+      }
+    },
+    "MCHM14_14_y4dom": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7446,
+        "minimal_tuning_inv_xi": 9.147,
+        "xi_95_upper": 0.109331,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 0.509374,
+        "f_95_lower_TeV": 1.6539,
+        "minimal_tuning_inv_xi": 45.121,
+        "xi_95_upper": 0.022162,
+        "xi_best": 0.0104
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.536292,
+        "f_95_lower_TeV": 1.9216,
+        "minimal_tuning_inv_xi": 60.908,
+        "xi_95_upper": 0.016418,
+        "xi_best": 0.0045
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 1.728426,
+        "f_95_lower_TeV": 1.659,
+        "minimal_tuning_inv_xi": 45.399,
+        "xi_95_upper": 0.022027,
+        "xi_best": 0.0103
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.517614,
+        "f_95_lower_TeV": 1.9282,
+        "minimal_tuning_inv_xi": 61.326,
+        "xi_95_upper": 0.016306,
+        "xi_best": 0.0044
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 0.080358,
+        "f_95_lower_TeV": 1.6459,
+        "minimal_tuning_inv_xi": 44.685,
+        "xi_95_upper": 0.022379,
+        "xi_best": 0.0106
+      }
+    },
+    "MCHM14_5L14R_y1_0": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7446,
+        "minimal_tuning_inv_xi": 9.147,
+        "xi_95_upper": 0.109331,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 0.823157,
+        "f_95_lower_TeV": 1.1298,
+        "minimal_tuning_inv_xi": 21.054,
+        "xi_95_upper": 0.047498,
+        "xi_best": 0.0211
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 1.7543,
+        "minimal_tuning_inv_xi": 50.764,
+        "xi_95_upper": 0.019699,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 2.097403,
+        "f_95_lower_TeV": 1.1382,
+        "minimal_tuning_inv_xi": 21.369,
+        "xi_95_upper": 0.046796,
+        "xi_best": 0.0204
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.87313,
+        "f_95_lower_TeV": 1.7715,
+        "minimal_tuning_inv_xi": 51.764,
+        "xi_95_upper": 0.019318,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 0.298098,
+        "f_95_lower_TeV": 1.1051,
+        "minimal_tuning_inv_xi": 20.144,
+        "xi_95_upper": 0.049643,
+        "xi_best": 0.0228
+      }
+    },
+    "MCHM4": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7355,
+        "minimal_tuning_inv_xi": 8.923,
+        "xi_95_upper": 0.112066,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 2.40609,
+        "f_95_lower_TeV": 0.907,
+        "minimal_tuning_inv_xi": 13.569,
+        "xi_95_upper": 0.073698,
+        "xi_best": 0.0074
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 2.1806,
+        "minimal_tuning_inv_xi": 78.436,
+        "xi_95_upper": 0.012749,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 3.598367,
+        "f_95_lower_TeV": 0.9357,
+        "minimal_tuning_inv_xi": 14.442,
+        "xi_95_upper": 0.069241,
+        "xi_best": 0.0031
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.87313,
+        "f_95_lower_TeV": 2.202,
+        "minimal_tuning_inv_xi": 79.984,
+        "xi_95_upper": 0.012503,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 1.992519,
+        "f_95_lower_TeV": 0.8065,
+        "minimal_tuning_inv_xi": 10.73,
+        "xi_95_upper": 0.093194,
+        "xi_best": 0.012
+      }
+    },
+    "MCHM5": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7446,
+        "minimal_tuning_inv_xi": 9.147,
+        "xi_95_upper": 0.109331,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 1.326056,
+        "f_95_lower_TeV": 0.9411,
+        "minimal_tuning_inv_xi": 14.608,
+        "xi_95_upper": 0.068455,
+        "xi_best": 0.0274
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 1.8969,
+        "minimal_tuning_inv_xi": 59.354,
+        "xi_95_upper": 0.016848,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 2.631356,
+        "f_95_lower_TeV": 0.953,
+        "minimal_tuning_inv_xi": 14.981,
+        "xi_95_upper": 0.06675,
+        "xi_best": 0.0256
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.87313,
+        "f_95_lower_TeV": 1.9181,
+        "minimal_tuning_inv_xi": 60.688,
+        "xi_95_upper": 0.016478,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 0.702509,
+        "f_95_lower_TeV": 0.8942,
+        "minimal_tuning_inv_xi": 13.19,
+        "xi_95_upper": 0.075816,
+        "xi_best": 0.0325
+      }
+    },
+    "SO6_SO5_a0": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7446,
+        "minimal_tuning_inv_xi": 9.147,
+        "xi_95_upper": 0.109331,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 1.326056,
+        "f_95_lower_TeV": 0.9411,
+        "minimal_tuning_inv_xi": 14.608,
+        "xi_95_upper": 0.068455,
+        "xi_best": 0.0274
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 1.8969,
+        "minimal_tuning_inv_xi": 59.354,
+        "xi_95_upper": 0.016848,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 2.631356,
+        "f_95_lower_TeV": 0.953,
+        "minimal_tuning_inv_xi": 14.981,
+        "xi_95_upper": 0.06675,
+        "xi_best": 0.0256
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.87313,
+        "f_95_lower_TeV": 1.9181,
+        "minimal_tuning_inv_xi": 60.688,
+        "xi_95_upper": 0.016478,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 0.702509,
+        "f_95_lower_TeV": 0.8942,
+        "minimal_tuning_inv_xi": 13.19,
+        "xi_95_upper": 0.075816,
+        "xi_best": 0.0325
+      }
+    },
+    "SO6_SO5_sa2_0p05": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.131742,
+        "chi2_min": 0.131742,
+        "f_95_lower_TeV": 0.7255,
+        "minimal_tuning_inv_xi": 8.683,
+        "xi_95_upper": 0.115172,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.547088,
+        "chi2_min": 0.547088,
+        "f_95_lower_TeV": 0.8199,
+        "minimal_tuning_inv_xi": 11.089,
+        "xi_95_upper": 0.090176,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 3.119452,
+        "chi2_min": 3.054179,
+        "f_95_lower_TeV": 1.1,
+        "minimal_tuning_inv_xi": 19.957,
+        "xi_95_upper": 0.050107,
+        "xi_best": 0.0069
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 16.593498,
+        "chi2_min": 16.593498,
+        "f_95_lower_TeV": 2.1799,
+        "minimal_tuning_inv_xi": 78.381,
+        "xi_95_upper": 0.012758,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 4.284855,
+        "chi2_min": 4.250229,
+        "f_95_lower_TeV": 1.1204,
+        "minimal_tuning_inv_xi": 20.704,
+        "xi_95_upper": 0.048299,
+        "xi_best": 0.005
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 17.553939,
+        "chi2_min": 17.553939,
+        "f_95_lower_TeV": 2.2004,
+        "minimal_tuning_inv_xi": 79.864,
+        "xi_95_upper": 0.012521,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.572364,
+        "chi2_min": 2.372389,
+        "f_95_lower_TeV": 1.0154,
+        "minimal_tuning_inv_xi": 17.009,
+        "xi_95_upper": 0.058793,
+        "xi_best": 0.013
+      }
+    },
+    "SO6_SO5_sa2_0p10": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.526968,
+        "chi2_min": 0.526968,
+        "f_95_lower_TeV": 0.7829,
+        "minimal_tuning_inv_xi": 10.111,
+        "xi_95_upper": 0.098905,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.968892,
+        "chi2_min": 0.968892,
+        "f_95_lower_TeV": 0.8977,
+        "minimal_tuning_inv_xi": 13.292,
+        "xi_95_upper": 0.075233,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 6.151029,
+        "chi2_min": 6.151029,
+        "f_95_lower_TeV": 1.3704,
+        "minimal_tuning_inv_xi": 30.976,
+        "xi_95_upper": 0.032283,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 19.625074,
+        "chi2_min": 19.625074,
+        "f_95_lower_TeV": 2.4312,
+        "minimal_tuning_inv_xi": 97.497,
+        "xi_95_upper": 0.010257,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 7.316432,
+        "chi2_min": 7.316432,
+        "f_95_lower_TeV": 1.3982,
+        "minimal_tuning_inv_xi": 32.246,
+        "xi_95_upper": 0.031012,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 20.585516,
+        "chi2_min": 20.585516,
+        "f_95_lower_TeV": 2.4506,
+        "minimal_tuning_inv_xi": 99.063,
+        "xi_95_upper": 0.010095,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 5.182137,
+        "chi2_min": 5.182137,
+        "f_95_lower_TeV": 1.2228,
+        "minimal_tuning_inv_xi": 24.665,
+        "xi_95_upper": 0.040544,
+        "xi_best": 0.0
+      }
+    },
+    "SU4_Sp4": {
+      "HH_k2V_only_2sided_95CL": {
+        "chi2_SM": 0.0,
+        "chi2_min": 0.0,
+        "f_95_lower_TeV": 0.6701,
+        "minimal_tuning_inv_xi": 7.408,
+        "xi_95_upper": 0.134998,
+        "xi_best": 0.0
+      },
+      "HH_only_k2V_klam": {
+        "chi2_SM": 0.390252,
+        "chi2_min": 0.390252,
+        "f_95_lower_TeV": 0.7355,
+        "minimal_tuning_inv_xi": 8.923,
+        "xi_95_upper": 0.112066,
+        "xi_best": 0.0
+      },
+      "Higgs_combined_single_plus_HH": {
+        "chi2_SM": 2.438643,
+        "chi2_min": 2.40609,
+        "f_95_lower_TeV": 0.907,
+        "minimal_tuning_inv_xi": 13.569,
+        "xi_95_upper": 0.073698,
+        "xi_best": 0.0074
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.912689,
+        "chi2_min": 15.912689,
+        "f_95_lower_TeV": 2.1806,
+        "minimal_tuning_inv_xi": 78.436,
+        "xi_95_upper": 0.012749,
+        "xi_best": 0.0
+      },
+      "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.604046,
+        "chi2_min": 3.598367,
+        "f_95_lower_TeV": 0.9357,
+        "minimal_tuning_inv_xi": 14.442,
+        "xi_95_upper": 0.069241,
+        "xi_best": 0.0031
+      },
+      "joint_Higgs_plus_PDG2026_STU_freeU": {
+        "chi2_SM": 16.87313,
+        "chi2_min": 16.87313,
+        "f_95_lower_TeV": 2.202,
+        "minimal_tuning_inv_xi": 79.984,
+        "xi_95_upper": 0.012503,
+        "xi_best": 0.0
+      },
+      "singleH_kV_kF": {
+        "chi2_SM": 2.048391,
+        "chi2_min": 1.992519,
+        "f_95_lower_TeV": 0.8065,
+        "minimal_tuning_inv_xi": 10.73,
+        "xi_95_upper": 0.093194,
+        "xi_best": 0.012
+      }
+    }
+  },
+  "future_collider_fisher_reach": {
+    "CLIC_3000": {
+      "models": {
+        "MCHM14_y4dom": {
+          "Fisher_I_xi": 2895910.6006,
+          "channel_weight_fraction": {
+            "kW": 0.07135,
+            "kZ": 0.01632,
+            "kb": 0.76302,
+            "klam": 0.0001,
+            "kt": 0.01433,
+            "ktau": 0.13489
+          },
+          "f_95_1sided_TeV": 7.9196,
+          "f_95_2sided_TeV": 7.2551,
+          "sigma_xi": 0.000588,
+          "xi_95_1sided": 0.000967,
+          "xi_95_2sided": 0.001152
+        },
+        "MCHM4": {
+          "Fisher_I_xi": 275734.1597,
+          "channel_weight_fraction": {
+            "kW": 0.74931,
+            "kZ": 0.17139,
+            "kb": 0.06623,
+            "klam": 0.00011,
+            "kt": 0.00124,
+            "ktau": 0.01171
+          },
+          "f_95_1sided_TeV": 4.3993,
+          "f_95_2sided_TeV": 4.0302,
+          "sigma_xi": 0.001904,
+          "xi_95_1sided": 0.003132,
+          "xi_95_2sided": 0.003733
+        },
+        "MCHM5_MCHM10": {
+          "Fisher_I_xi": 450643.0418,
+          "channel_weight_fraction": {
+            "kW": 0.45848,
+            "kZ": 0.10487,
+            "kb": 0.36471,
+            "klam": 0.00062,
+            "kt": 0.00685,
+            "ktau": 0.06447
+          },
+          "f_95_1sided_TeV": 4.9741,
+          "f_95_2sided_TeV": 4.5568,
+          "sigma_xi": 0.00149,
+          "xi_95_1sided": 0.00245,
+          "xi_95_2sided": 0.00292
+        }
+      },
+      "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4"
+    },
+    "FCC_ee_240_365": {
+      "models": {
+        "MCHM14_y4dom": {
+          "Fisher_I_xi": 1369361.0259,
+          "channel_weight_fraction": {
+            "kW": 0.00987,
+            "kZ": 0.06317,
+            "kb": 0.49211,
+            "klam": 3e-05,
+            "kt": 0.02029,
+            "ktau": 0.41454
+          },
+          "f_95_1sided_TeV": 6.5673,
+          "f_95_2sided_TeV": 6.0163,
+          "sigma_xi": 0.000855,
+          "xi_95_1sided": 0.001406,
+          "xi_95_2sided": 0.001675
+        },
+        "MCHM4": {
+          "Fisher_I_xi": 110520.4018,
+          "channel_weight_fraction": {
+            "kW": 0.12234,
+            "kZ": 0.78271,
+            "kb": 0.05039,
+            "klam": 4e-05,
+            "kt": 0.00208,
+            "ktau": 0.04245
+          },
+          "f_95_1sided_TeV": 3.5004,
+          "f_95_2sided_TeV": 3.2067,
+          "sigma_xi": 0.003008,
+          "xi_95_1sided": 0.004948,
+          "xi_95_2sided": 0.005896
+        },
+        "MCHM5_MCHM10": {
+          "Fisher_I_xi": 194475.5175,
+          "channel_weight_fraction": {
+            "kW": 0.06952,
+            "kZ": 0.44481,
+            "kb": 0.25773,
+            "klam": 0.0002,
+            "kt": 0.01062,
+            "ktau": 0.21711
+          },
+          "f_95_1sided_TeV": 4.0316,
+          "f_95_2sided_TeV": 3.6933,
+          "sigma_xi": 0.002268,
+          "xi_95_1sided": 0.00373,
+          "xi_95_2sided": 0.004444
+        }
+      },
+      "source": "arXiv:1905.03764v3 Table 3 (kappa-0; kt from HL-LHC 3.3%) + arXiv:2211.11084v3 Table 1-4 (4 IP)"
+    },
+    "FCC_ee_eh_hh": {
+      "models": {
+        "MCHM14_y4dom": {
+          "Fisher_I_xi": 3802899.076,
+          "channel_weight_fraction": {
+            "kW": 0.03354,
+            "kZ": 0.04565,
+            "kb": 0.4302,
+            "klam": 0.00019,
+            "kt": 0.07954,
+            "ktau": 0.41087
+          },
+          "f_95_1sided_TeV": 8.4779,
+          "f_95_2sided_TeV": 7.7665,
+          "sigma_xi": 0.000513,
+          "xi_95_1sided": 0.000843,
+          "xi_95_2sided": 0.001005
+        },
+        "MCHM4": {
+          "Fisher_I_xi": 330175.8961,
+          "channel_weight_fraction": {
+            "kW": 0.38631,
+            "kZ": 0.52581,
+            "kb": 0.04095,
+            "klam": 0.00024,
+            "kt": 0.00757,
+            "ktau": 0.03911
+          },
+          "f_95_1sided_TeV": 4.602,
+          "f_95_2sided_TeV": 4.2158,
+          "sigma_xi": 0.00174,
+          "xi_95_1sided": 0.002863,
+          "xi_95_2sided": 0.003411
+        },
+        "MCHM5_MCHM10": {
+          "Fisher_I_xi": 562286.0129,
+          "channel_weight_fraction": {
+            "kW": 0.22684,
+            "kZ": 0.30876,
+            "kb": 0.21642,
+            "klam": 0.00128,
+            "kt": 0.04002,
+            "ktau": 0.20669
+          },
+          "f_95_1sided_TeV": 5.2571,
+          "f_95_2sided_TeV": 4.816,
+          "sigma_xi": 0.001334,
+          "xi_95_1sided": 0.002194,
+          "xi_95_2sided": 0.002614
+        }
+      },
+      "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4 (FCC-hh mid 5.6%)"
+    },
+    "HL_LHC": {
+      "models": {
+        "MCHM14_y4dom": {
+          "Fisher_I_xi": 136899.004,
+          "channel_weight_fraction": {
+            "kW": 0.00632,
+            "kZ": 0.00812,
+            "kb": 0.1705,
+            "klam": 7e-05,
+            "kt": 0.20291,
+            "ktau": 0.61209
+          },
+          "f_95_1sided_TeV": 3.6928,
+          "f_95_2sided_TeV": 3.383,
+          "sigma_xi": 0.002703,
+          "xi_95_1sided": 0.004446,
+          "xi_95_2sided": 0.005297
+        },
+        "MCHM4": {
+          "Fisher_I_xi": 3092.1534,
+          "channel_weight_fraction": {
+            "kW": 0.27976,
+            "kZ": 0.35933,
+            "kb": 0.06238,
+            "klam": 0.00032,
+            "kt": 0.07424,
+            "ktau": 0.22396
+          },
+          "f_95_1sided_TeV": 1.4316,
+          "f_95_2sided_TeV": 1.3115,
+          "sigma_xi": 0.017983,
+          "xi_95_1sided": 0.02958,
+          "xi_95_2sided": 0.035247
+        },
+        "MCHM5_MCHM10": {
+          "Fisher_I_xi": 12020.0768,
+          "channel_weight_fraction": {
+            "kW": 0.07197,
+            "kZ": 0.09244,
+            "kb": 0.14443,
+            "klam": 0.00075,
+            "kt": 0.17189,
+            "ktau": 0.51852
+          },
+          "f_95_1sided_TeV": 2.0102,
+          "f_95_2sided_TeV": 1.8415,
+          "sigma_xi": 0.009121,
+          "xi_95_1sided": 0.015003,
+          "xi_95_2sided": 0.017877
+        }
+      },
+      "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4"
+    },
+    "ILC_500": {
+      "models": {
+        "MCHM14_y4dom": {
+          "Fisher_I_xi": 1599969.5018,
+          "channel_weight_fraction": {
+            "kW": 0.01858,
+            "kZ": 0.02954,
+            "kb": 0.56203,
+            "klam": 4e-05,
+            "kt": 0.00397,
+            "ktau": 0.38585
+          },
+          "f_95_1sided_TeV": 6.8279,
+          "f_95_2sided_TeV": 6.255,
+          "sigma_xi": 0.000791,
+          "xi_95_1sided": 0.0013,
+          "xi_95_2sided": 0.00155
+        },
+        "MCHM4": {
+          "Fisher_I_xi": 89577.9251,
+          "channel_weight_fraction": {
+            "kW": 0.33185,
+            "kZ": 0.52757,
+            "kb": 0.08296,
+            "klam": 7e-05,
+            "kt": 0.00059,
+            "ktau": 0.05696
+          },
+          "f_95_1sided_TeV": 3.3213,
+          "f_95_2sided_TeV": 3.0426,
+          "sigma_xi": 0.003341,
+          "xi_95_1sided": 0.005496,
+          "xi_95_2sided": 0.006549
+        },
+        "MCHM5_MCHM10": {
+          "Fisher_I_xi": 190317.3635,
+          "channel_weight_fraction": {
+            "kW": 0.15619,
+            "kZ": 0.24832,
+            "kb": 0.35144,
+            "klam": 0.0003,
+            "kt": 0.00248,
+            "ktau": 0.24127
+          },
+          "f_95_1sided_TeV": 4.0099,
+          "f_95_2sided_TeV": 3.6734,
+          "sigma_xi": 0.002292,
+          "xi_95_1sided": 0.00377,
+          "xi_95_2sided": 0.004493
+        }
+      },
+      "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4"
+    },
+    "LHC_Run2_2026": {
+      "models": {
+        "MCHM14_y4dom": {
+          "Fisher_I_xi": 22011.5758,
+          "channel_weight_fraction": {
+            "kW": 0.0071,
+            "kZ": 0.00454,
+            "kb": 0.15227,
+            "klam": 3e-05,
+            "kt": 0.45431,
+            "ktau": 0.38174
+          },
+          "f_95_1sided_TeV": 2.3384,
+          "f_95_2sided_TeV": 2.1422,
+          "sigma_xi": 0.00674,
+          "xi_95_1sided": 0.011087,
+          "xi_95_2sided": 0.013211
+        },
+        "MCHM4": {
+          "Fisher_I_xi": 436.123,
+          "channel_weight_fraction": {
+            "kW": 0.35827,
+            "kZ": 0.22929,
+            "kb": 0.06352,
+            "klam": 0.00019,
+            "kt": 0.1895,
+            "ktau": 0.15923
+          },
+          "f_95_1sided_TeV": 0.8773,
+          "f_95_2sided_TeV": 0.8037,
+          "sigma_xi": 0.047885,
+          "xi_95_1sided": 0.078763,
+          "xi_95_2sided": 0.093852
+        },
+        "MCHM5_MCHM10": {
+          "Fisher_I_xi": 1875.1066,
+          "channel_weight_fraction": {
+            "kW": 0.08333,
+            "kZ": 0.05333,
+            "kb": 0.13296,
+            "klam": 0.0004,
+            "kt": 0.39667,
+            "ktau": 0.33331
+          },
+          "f_95_1sided_TeV": 1.2633,
+          "f_95_2sided_TeV": 1.1573,
+          "sigma_xi": 0.023093,
+          "xi_95_1sided": 0.037985,
+          "xi_95_2sided": 0.045262
+        }
+      },
+      "source": "arXiv:2608.07332v1 Table 5 (kc=kt) + arXiv:2602.23991v3 Table 1"
+    }
+  },
+  "inputs_2026": {
+    "ATLAS_2608_07332_kV_kF": {
+      "corr": 0.4,
+      "mean": [
+        1.002,
+        0.945
+      ]
+    },
+    "ATLAS_CMS_2602_23991_HH": {
+      "k2V_95_hi": 1.3,
+      "k2V_95_lo": 0.73,
+      "k2V_center": 1.0,
+      "klam_95_hi": 6.1,
+      "klam_95_lo": -0.71,
+      "klam_center": 1.8
+    },
+    "PDG2026_STU_U0": {
+      "mean": [
+        0.008,
+        0.021
+      ],
+      "rho": 0.92,
+      "sigma": [
+        0.071,
+        0.055
+      ]
+    },
+    "PDG2026_STU_freeU": {
+      "mean": [
+        0.018,
+        0.04,
+        -0.013
+      ],
+      "sigma": [
+        0.095,
+        0.12,
+        0.086
+      ]
+    },
+    "m_H_GeV": 125.13,
+    "m_W_GeV": 80.3625,
+    "m_t_GeV": 172.6,
+    "v_EW_GeV": 246.21965079413738
+  },
+  "symbolic_verifications": {
+    "MCHM4_kappa_lambda": "sqrt(1 - xi)",
+    "MCHM5_MCHM10_kappa_lambda": "(1 - 2*xi)/sqrt(1 - xi)",
+    "SO6_SO5_mixed_kappa_2V": "cos(alpha)^2*(1 - 2*xi) - sin(alpha)^2*xi",
+    "SO6_SO5_mixed_kappa_V": "cos(alpha)*sqrt(1 - xi)",
+    "SU4_Sp4_eta_eta_VV_ratio": "-xi",
+    "SU4_Sp4_f_EW_over_f_CS": "2*sqrt(2)"
+  },
+  "theorem": "T3_multi_coset_global_profile_likelihood_and_future_fisher"
+}

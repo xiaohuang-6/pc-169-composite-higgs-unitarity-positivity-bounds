@@ -1,0 +1,26 @@
+{
+  "files": {
+    ".gitignore": "bd636102dbad560a12cb10746e9460ec20f27a9d6203b6ce3375ed00a0b41900",
+    "LICENSE": "4e44f4eea6c25a6ee9898d94f5fa84c98223cad6148d5af8adad3a60c69b1809",
+    "README.md": "621c9219daf2faae0b6343c51e72b2cac466f04f7a634023cdbffe7d539baffc",
+    "data/audit_report.json": "1e10f4f5c1913113a3991a0be01f84f426d40cd8f4689aec890e2b0cb02a6ba5",
+    "data/results_t1.json": "04abdfaa50af1f9fecca28af571922e68d9ad6b85235a61a78a287768bf4e38f",
+    "data/results_t2.json": "b2f134ab409b8de797f0322c89c4ed0c4d10d10393050e02c2b0191ebf06b782",
+    "data/results_t3.json": "f5361ac5760e756e10c46ab6bd5d7663e8e1567afb32b60632770f23353e79b5",
+    "data/results_t4.json": "631957ddf58212809dabde79eb0331cd81b93dcc75b662d7674174e2cb3acb7f",
+    "log.md": "cc6d592f28e213aea7bc4118a516cad6b0483682fd6d68b5f1a8ecd7f9255c90",
+    "proof.md": "c7864b744d1cd36bfa71a6993725d7b014d34d53e0d9843920a6b1ca54b9076c",
+    "scripts/audit_literature.py": "22c0250a79d559a2413e5e7f44799e99eba125e6642e964dbe875255019edf0b",
+    "scripts/check_all.py": "478c27d69e0b45539f272973b22f030cd9f9517948dd4b90d3a35d16a0388ffa",
+    "scripts/common_pc169.py": "32afc53abdfbdc5675f930de3de32887bf74da6c0e5bd62ba68b0ec2e9cbe6a0",
+    "scripts/crosscheck.cpp": "b9059d286008140083b7ef5281d1c3b6ff5b431542c9e05edd0101deffcf2914",
+    "scripts/prove_theorem_1.py": "7027b0da93deee3a86c50915643c933b227355619cadc976d3a22055e1e55c6c",
+    "scripts/prove_theorem_2.py": "3ae3c5bb33c656514777ea12c412d179704413e6176350784bc9671214749aa3",
+    "scripts/prove_theorem_3.py": "c754e47cfcbfb3d99f6681d71b7253a4f088581ff8dd327f3b47b7ec48c624c2",
+    "scripts/prove_theorem_4.py": "0bf1e313b70545a7975ad1fbe0bee9e574ec8a7d6f8424a4758836727995df7b",
+    "trace/events.jsonl": "c6ea8b2e2e813749637a0898529f6a91a601673534de40e42e9d366590df9fcb",
+    "verify.sh": "09302e0b569e23166dff059b29be08f0658ade32bfd763f7d86c3f6b2f70799d"
+  },
+  "problem": "PC-169",
+  "schema": "pc-manifest/1"
+}

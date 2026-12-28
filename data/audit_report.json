@@ -1,0 +1,237 @@
+{
+  "checked_by_calculation": [
+    {
+      "abs_diff": 1.199e-14,
+      "computed": 1.2343622769,
+      "id": "LQT_higgsless_unitarity_scale",
+      "printed_or_analytic": 1.2343622769,
+      "source": "Standard EW equivalence theorem / Lee-Quigg-Thacker (1977) benchmark",
+      "tol": 1e-09,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0,
+      "computed": [
+        5,
+        5
+      ],
+      "id": "SU4_Sp4_SO6_SO5_dim_match",
+      "printed_or_analytic": 5,
+      "source": "arXiv:1402.0233v3 Sec. III; arXiv:0902.1483v1 Sec. 2",
+      "tol": 0,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": [
+        -0.5,
+        1.5
+      ],
+      "id": "SO5_SO4_coupled_O_s1_eigenvalues",
+      "printed_or_analytic": [
+        -0.5,
+        1.5
+      ],
+      "source": "S^4 = SO(5)/SO(4) symmetric-space Casimir decomposition (1+9)",
+      "tol": 1e-12,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0,
+      "computed": "a=-c_H*xi/2 + 1, b=-2*c_H*xi + 1, c3=xi*(2*c_6 - 3*c_H)/2 + 1",
+      "id": "SILH_LO_coupling_shifts",
+      "printed_or_analytic": "a=1-c_H*xi/2, b=1-2*c_H*xi, c3=1+(c_6-3/2*c_H)*xi",
+      "source": "arXiv:hep-ph/0703164v2 (Giudice-Grojean-Pomarol-Rattazzi, JHEP 0706:045)",
+      "tol": 0,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0,
+      "computed": [
+        "1/3",
+        "1/2",
+        "-5/6"
+      ],
+      "id": "FRU_1202_1532_Eq2_LRV_sum_rule_weights",
+      "printed_or_analytic": [
+        "1/3",
+        "1/2",
+        "-5/6"
+      ],
+      "source": "arXiv:1202.1532v3 Eq. (2) (JHEP 1204 (2012) 073); arXiv:0907.5413v2",
+      "tol": 0,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": "3/8",
+      "id": "EWChL_alpha4_alpha5_cone_fraction",
+      "printed_or_analytic": "3/8",
+      "source": "First-principles twice-subtracted dispersion cone (alpha_4>=0, alpha_4+alpha_5>=0)",
+      "tol": 0,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 5.551e-17,
+      "computed": 0.3125,
+      "id": "SMEFT_dim8_D4H4_sphere_fraction_Girard_vs_OosteromStrackee",
+      "printed_or_analytic": 0.3125,
+      "source": "arXiv:1908.09845v3 (Remmen-Rodd, JHEP 1912:032); arXiv:2412.14155v1",
+      "tol": 1e-11,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.001402,
+      "computed": [
+        -0.0715,
+        0.0376
+      ],
+      "id": "PDG2026_Eq10_91a_S_from_Table10_8_U0",
+      "printed_or_analytic": [
+        -0.072,
+        0.039
+      ],
+      "source": "PDG 2026 EW review p. 43, Table 10.8 & Eq. (10.91a)",
+      "tol": 0.003,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.00045339,
+      "computed": [
+        -0.0269,
+        0.0575
+      ],
+      "id": "PDG2026_Eq10_91b_T_from_Table10_8_U0",
+      "printed_or_analytic": [
+        -0.027,
+        0.058
+      ],
+      "source": "PDG 2026 EW review p. 43, Table 10.8 & Eq. (10.91b)",
+      "tol": 0.003,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 2e-06,
+      "computed": 0.135,
+      "id": "ATLAS_CMS_2602_23991_kappa2V_xi_bound_2sided",
+      "printed_or_analytic": 0.135,
+      "source": "arXiv:2602.23991v3 (PRL 137 (2026) 131803), Table 1 p. 9 (0.73 < kappa_2V < 1.3)",
+      "tol": 0.005,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.434,
+      "computed": 7.434,
+      "id": "CMS_2610_04782_Table3_LittleHiggs_consistency",
+      "printed_or_analytic": 7.0,
+      "source": "arXiv:2610.04782v1, Eq. (2) & Table 2-3 (pp. 13-15) + W->lv prior",
+      "tol": 0.6,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": {
+        "sum_T32": 6.0,
+        "sum_Y2": 10.0
+      },
+      "id": "CMS_2610_04782_Eq4_Eq5_Zprime_fermion_widths",
+      "printed_or_analytic": {
+        "sum_T32": 6.0,
+        "sum_Y2": 10.0
+      },
+      "source": "arXiv:2610.04782v1, Eqs. (4)-(5) p. 16",
+      "tol": 1e-12,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.0227,
+      "computed": [
+        1.176,
+        1.1785,
+        1.1947,
+        1.1987
+      ],
+      "id": "CMS_2610_04782_Table3_vs_Fig7_ratio_uniformity",
+      "printed_or_analytic": "1D/2D Bayesian ratio in [1.14, 1.22]",
+      "source": "arXiv:2610.04782v1, Fig. 7 & Table 3 p. 15",
+      "tol": 0.1,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": 175.76,
+      "id": "Anarchic_d_e_2026_vs_ARS_2507_05332_order_of_magnitude",
+      "printed_or_analytic": "O(10^2 - 10^3) TeV",
+      "source": "arXiv:1205.5803v2 Table 1 rescaled to arXiv:2212.11841v3 vs arXiv:2507.05332v1 p. 1",
+      "tol": 0.0,
+      "within_tol": true
+    }
+  ],
+  "checked_by_calculation_count": 14,
+  "checked_by_calculation_passed": 14,
+  "manual_reading_only": [
+    {
+      "location": "Sec. 1.6.1 p. 54-55; Table 1-4 (Higgs cubic self-coupling reach)",
+      "note": "Qualitative roadmap framing and projected 68% kappa_lambda sensitivities (HL-LHC 50%, FCC-ee 4 IPs 24%, FCC-hh 3.4-7.8%, Muon 10 TeV 4%).",
+      "source": "arXiv:2211.11084v3 (Snowmass 2021 EF Report)"
+    },
+    {
+      "location": "Abstract, Table 2 p. 13, Fig. 6 p. 14, Fig. 7 & Table 3 p. 15",
+      "note": "Run 2 + 2022-2023 (207 fb^-1) dilepton mass spectrum fits, 5.2 TeV dielectron candidate event (2.0-sigma pull at W<0), and 1D/2D Bayesian bounds.",
+      "source": "arXiv:2610.04782v1 (CMS Collaboration, CMS-EXO-25-001)"
+    },
+    {
+      "location": "Abstract & Sec. 1-4 (17 pp.)",
+      "note": "String-phenomenology perspective (Z2xZ2 heterotic orbifolds vs composite Higgs) and 50-60 TeV hadron-collider case; no quantitative composite-Higgs unitarity/EFT bounds to recompute.",
+      "source": "arXiv:2605.04800v2 (Alon E. Faraggi, Corfu 2025)"
+    },
+    {
+      "location": "CMS outreach article summarizing CMS-EXO-25-001",
+      "note": "Public announcement linking directly to CMS-EXO-25-001 preliminary result (published as arXiv:2610.04782v1).",
+      "source": "https://cms.cern/news/higgs-boson-truly-elementary/"
+    },
+    {
+      "location": "Abstract p. 1",
+      "note": "95% CL lower bound m_T > 2.1 TeV for SU(2) singlet VLQ top partner at kappa = 0.5 (139 fb^-1).",
+      "source": "arXiv:2408.08789v2 (ATLAS Collaboration, PRD 111 (2025) 012012)"
+    },
+    {
+      "location": "Abstract p. 1; Tables 1, 3, 4; Figs. 1, 3 (pp. 23, 25)",
+      "note": "15-dim NLO HEFT-hedron operator basis and reported ~5% compliant volume fraction (and <26% for the 5D V_L V_L subset vs experimental bounds); our T2 derives the exact 2D/3D/custodial-5D analytical cones directly.",
+      "source": "arXiv:2412.14155v1 (Chakraborty-Chattopadhyay-Gupta)"
+    },
+    {
+      "location": "Abstract p. 1; Appendix C Eq. (C5)",
+      "note": "Emergent IR flavor symmetry relaxing anarchic PC scale from O(10^2-10^3) TeV to m_* >= 6.6 TeV (95% CL, B_d mixing).",
+      "source": "arXiv:2507.05332v1 (Agashe-Ricci-Sundrum)"
+    },
+    {
+      "location": "Published result",
+      "note": "Electron EDM upper limit |d_e| < 4.1e-30 e cm (90% CL) used to rescale 1205.5803v2 Table 1.",
+      "source": "arXiv:2212.11841v3 (JILA, Science 381, 46 (2023))"
+    },
+    {
+      "location": "Abstract / 2021-2022 physics run result",
+      "note": "BR(mu^+ -> e^+ gamma) < 1.5e-13 (90% CL) used to rescale 1205.5803v2 Table 1.",
+      "source": "arXiv:2504.15711 (MEG II Collaboration, 2025)"
+    },
+    {
+      "location": "Published result",
+      "note": "Neutron EDM upper limit |d_n| < 1.8e-26 e cm (90% CL) used to rescale 1205.5803v2 Table 1.",
+      "source": "arXiv:2001.11966v1 (PSI nEDM, PRL 124, 081803 (2020))"
+    },
+    {
+      "location": "Eqs. (26)-(32); Conclusions (m_rho > 2.5 TeV lattice estimate)",
+      "note": "Exact SU(4)/Sp(4) coupling formulas and SU(2) gauge-theory lattice spin-1 mass scale.",
+      "source": "arXiv:1402.0233v3 (Cacciapaglia-Sannino)"
+    },
+    {
+      "location": "Eqs. (3.2)-(3.5); Table 1 p. 9; Refs. [54]-[55]",
+      "note": "Baseline dimensionless operator bounds at Lambda = 4 pi m_rho / g_rho = 10 TeV used for rescaling to 2026 EDM/LFV data.",
+      "source": "arXiv:1205.5803v2 (Keren-Zur et al., NPB 867 (2013) 394-428)"
+    }
+  ],
+  "manual_reading_only_count": 12,
+  "problem": "PC-169",
+  "schema": "pc-audit/1"
+}

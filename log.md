@@ -1,0 +1,22 @@
+# PC-169 Work Log
+
+- **Preflight & novelty check:** Read `PC-169` (`PC-000169`) card from `gradeA_new100/queue_100.json`. Searched `OpenRSI-Foundation/physics-commons` (`--state all`) for `PC-169`, `PC-000169`, `2610.04782`, `2605.04800`, `higgs-boson-truly-elementary`, and `elementary or composite`: zero prior solutions or PRs found. Audited `PC-1992` (`#11109`) to enforce 100% disjointness.
+- **Primary sources downloaded to scratch (never redistributed):** All 4 card sources verified HTTP `200`, plus companion papers (`hep-ph/0412089v2`, `hep-ph/0703164v2`, `0902.1483v1`, `0907.5413v2`, `1002.1011v2`, `1202.1532v3`, `1205.5803v2`, `1308.0559v2`, `1310.5733v4`, `1401.2457v1`, `1402.0233v3`, `1402.2987v2`, `1506.01961v2`, `1512.00468v1`, `1610.06591v3`, `1905.03764v3`, `1908.09845v3`, `2404.05498v2`, `2407.13554v2`, `2408.08789v2`, `2412.14155v1`, `2503.13719v3`, `2504.02634v2`, `2507.05332v1`, `2602.23991v3`, `2608.07332v1`) and PDG 2026 (`rpp2026-rev-standard-model.pdf`, `rpp2026-rev-higgs-boson.pdf`, `rpp2026-sum-gauge-higgs-bosons.pdf`). Excluded mismatched arXiv IDs (`1202.3132`, `2007.01881`, `2009.04393`, `1805.05962`, `1307.2850`, `1602.07693`, `2402.09503`, `2505.00051`, `2504.14998`) immediately after title verification.
+- **PDF extraction & visual inspection (Slurm):** Jobs `64042972` (Ghostscript text extraction + environment check: Python 3.13.18, SymPy 1.14.0, NumPy 2.5.4, SciPy 1.18.1, mpmath 1.4.1, python-flint 0.9.0) and `64043209` + `64043245` (PNG rendering of key tables/equations from `2610.04782v1`, `2608.07332v1`, `2602.23991v3`, `rpp2026-rev-standard-model`, `2412.14155v1`, `1908.09845v3`, `1308.0559v2`, and text extraction of `1905.03764v3`). Confirmed all printed PDF equation/table numbers visually.
+- **Caught & fixed bugs:**
+  1. `prove_theorem_1.py` (`pf_pair`): removed extraneous `/2` factor so the Pfaffian metric equals `I_6`.
+  2. `prove_theorem_1.py` (`_verify_su4_sp4_isomorphism`): updated `note_CS_normalization` to match the exact SymPy outputs `ew_higgs_kinetic_coeff = 1/8` and `ew_W3_mass_coeff_div_g2 = f_CS^2 sin^2(h/(2 f_CS)) / 8` (mapping to `1402.0233v3` Eq. (26) via `h_c = h/2` and `f_CS = 2 sqrt(2) f_1402`).
+  3. `prove_theorem_1.py` (`_silh_heft_dictionary`): added missing local `v = sp.Symbol("v", real=True, positive=True)`.
+  4. `prove_theorem_2.py` (`_op4_ew_chiral_positivity`): fixed `SO(2)` invariance check identity from `1 + cos(2(th - ph))` to `1 + cos^2(th - ph)`.
+  5. `prove_theorem_2.py` (`_smeft_dim8_and_embedding`): fixed `sp.sympify(expr)` symbol-assumption mismatch (`real=None` vs `real=True`) by passing `locals={"C1": C1, "C2": C2, "C3": C3}`, and added non-empty assertions on `uniq_normals` and `rays`.
+  6. `prove_theorem_3.py` & `audit_literature.py`: caught apple-to-orange comparison between 1-sided `(k2V, klam)` bound (`0.1121`) and 2-sided `k2V`-only formula (`0.1350`); added explicit `HH_k2V_only_2sided_95CL` to `results_t3.json` and compared 2-sided vs 2-sided.
+  7. `check_all.py`: updated `T11` from placeholder `< 0.125` to the exact derived 3D sphere fraction `5/16 = 0.3125` (`< 3/8`), updated `T14` to verify both 2-sided `0.135` and 1-sided `0.112`, and updated `T18` threshold for emergent-IR tuning (`44.91 < 50`, `> 10^4x` below anarchic `d_e` tuning `5.10e5`).
+- **Slurm execution & minor primary-source note:**
+  - Job `64043245`: extracted `1905.03764.txt` and PNGs; T1 hit `pf_pair` assertion.
+  - Job `64043348` (`shared` QoS): cancelled after rounding to 3 CPUs caused backfill stall; switched cleanly to `-q debug` (`64043724`).
+  - Job `64043724`: T1 passed (`80-dps` Arb); T2 hit `SO(2)` test typo.
+  - Job `64043738`: T1 passed; T2 hit `sp.sympify` assumption mismatch.
+  - Job `64045673`: T1–T4 all passed (`35s`); audit `13/14` caught the 1-sided vs 2-sided `kappa_2V` comparison.
+  - Job `64045911`: T1–T4 all passed (`32s`), audit `14/14` passed, C++17 `17/17` passed (`max_rel_diff = 5.769e-05`); `check_all` `T04` caught missing `positive=True` assumption on `xi_s` in SymPy test (and hardened `T10` to evaluate the parsed `minimal_positivity_cone` inequalities directly).
+  - Observed minor header typo in `arXiv:1905.03764v3` Table 3 (`CLIC 380 15000 3000` for `1500`).
+- **Pending final gate:** Run `build_manifest.sbatch`, create public GitHub repo, run Slurm `gate_final.sbatch` (repo vs remote `clean-clone`, `python3 -O` & `PYTHONOPTIMIZE` refusal, double-run byte-identical determinism), publish GitHub issue and verify live read-back.

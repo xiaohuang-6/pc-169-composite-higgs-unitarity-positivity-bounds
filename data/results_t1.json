@@ -1,0 +1,385 @@
+{
+  "cosets": {
+    "SO4_SO3": {
+      "a_formula": "cos(th0)",
+      "b_formula": "cos(2*th0)",
+      "b_minus_a2": "-sin(th0)**2",
+      "dim_G": 6,
+      "dim_H": 3,
+      "dim_coset": 3,
+      "n": 4,
+      "ricci_scalar_R": "6/f**2",
+      "sectional_curvature_K": "f**(-2)",
+      "symmetric_space": true
+    },
+    "SO5_SO4": {
+      "a_formula": "cos(th0)",
+      "b_formula": "cos(2*th0)",
+      "b_minus_a2": "-sin(th0)**2",
+      "dim_G": 10,
+      "dim_H": 6,
+      "dim_coset": 4,
+      "n": 5,
+      "ricci_scalar_R": "12/f**2",
+      "sectional_curvature_K": "f**(-2)",
+      "symmetric_space": true
+    },
+    "SO6_SO5": {
+      "a_formula": "cos(th0)",
+      "b_formula": "cos(2*th0)",
+      "b_minus_a2": "-sin(th0)**2",
+      "dim_G": 15,
+      "dim_H": 10,
+      "dim_coset": 5,
+      "n": 6,
+      "ricci_scalar_R": "20/f**2",
+      "sectional_curvature_K": "f**(-2)",
+      "symmetric_space": true
+    },
+    "SU4_Sp4": {
+      "dim_SU4": 15,
+      "dim_Sp4": 10,
+      "dim_coset": 5,
+      "ew_W3_mass_coeff_div_g2": "f_CS**2*sin(h/(2*f_CS))**2/8",
+      "ew_higgs_kinetic_coeff": "1/8",
+      "isomorphic_to": "SO(6)/SO(5)",
+      "note_CS_normalization": "With Tr(X_h^2) = 1/2, L = (f_CS^2/8) Tr[(D Sigma)^H (D Sigma)], and Sigma = exp(i sqrt(2) h X_h / f_CS) Sigma_0, SymPy yields kinetic term (1/8)(dh)^2 and W3 mass term (1/8) g^2 f_CS^2 sin^2(h/(2 f_CS)). Setting canonical h_c = h/2 yields (1/2)(dh_c)^2 and (1/8) g^2 f_CS^2 sin^2(h_c/f_CS), i.e., v = f_CS sin(<h_c>/f_CS); in Cacciapaglia-Sannino (1402.0233v3 Eq. (26)), v = 2 sqrt(2) f_1402 sin(theta), so f_CS = 2 sqrt(2) f_1402.",
+      "pfaffian_metric_is_I6": true,
+      "sp4_annihilates_Sigma0": true
+    }
+  },
+  "scattering_and_sum_rules": {
+    "A_vv_O_s0": "-a**2*m_h**2/v**2",
+    "A_vv_O_s1": "(1 - a**2)/v**2",
+    "LRV_sum_rule_contributions_to_1_minus_a2": {
+      "doubly_charged_I2_phi2": "-g_2**2",
+      "singlet_scalar_sigma": "g_sig**2",
+      "vector_triplet_rho": "g_rho**2*v**2/m_rho**2"
+    },
+    "M_4h_O_s0": "-3*c4*m_h**2/v**2",
+    "M_I0_O_s1": "2*s*(1 - a**2)/v**2",
+    "M_I2_O_s1": "s*(a**2 - 1)/v**2",
+    "M_hh_O_s0": "a*m_h**2*(2*a - 3*c3)/v**2",
+    "M_hh_O_s1": "(a**2 - b)/v**2",
+    "SM_LQT_O_s0_eigenvalues": [
+      "-3*m_h**2/v**2",
+      "-m_h**2/v**2"
+    ],
+    "SO5_SO4_O_s1_eigenvalues": [
+      "-1/2",
+      "3/2"
+    ],
+    "SO6_SO5_O_s1_eigenvalues": [
+      "-1/2",
+      "2"
+    ],
+    "a_gt_1_requires_I2": true,
+    "coupled_I0_J0_O_s0_matrix": [
+      [
+        "-5*a**2*m_h**2/(2*v**2)",
+        "sqrt(3)*m_h**2*(2*a**2 - 3*a*c3)/(2*v**2)"
+      ],
+      [
+        "sqrt(3)*m_h**2*(2*a**2 - 3*a*c3)/(2*v**2)",
+        "-3*c4*m_h**2/(2*v**2)"
+      ]
+    ],
+    "coupled_I0_J0_O_s1_matrix": [
+      [
+        "s*(1 - a**2)/v**2",
+        "sqrt(3)*s*(a**2 - b)/(2*v**2)"
+      ],
+      [
+        "sqrt(3)*s*(a**2 - b)/(2*v**2)",
+        "0"
+      ]
+    ],
+    "eig_minus_O_s1": "-a**2/2 - sqrt((a**2 - 1)**2 + 3*(a**2 - b)**2)/2 + 1/2",
+    "eig_plus_O_s1": "-a**2/2 + sqrt((a**2 - 1)**2 + 3*(a**2 - b)**2)/2 + 1/2"
+  },
+  "silh_heft_dictionary": {
+    "a_SILH_O_xi": "-c_H*xi/2 + 1",
+    "b_SILH_O_xi": "-2*c_H*xi + 1",
+    "b_minus_a2_SILH_O_xi": "-c_H*xi",
+    "c3_SILH_O_xi": "xi*(2*c_6 - 3*c_H)/2 + 1",
+    "c_H_for_SO5_SO4": 1,
+    "c_H_for_SO6_SO5_no_mixing": 1
+  },
+  "theorem": "T1_CCWZ_geometry_isomorphisms_and_unitarity_sum_rules",
+  "unitarity_scales": {
+    "LQT_SM_mH_bound_GeV": {
+      "mid": "712.65939284615",
+      "rad": "3.412334e-78"
+    },
+    "LQT_higgsless_TeV": {
+      "mid": "1.2343622769007",
+      "rad": "7.343580e-81"
+    },
+    "backend": "python-flint arb (80 dps)",
+    "grid": [
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "30.9408738442",
+          "rad": "2.069414e-79"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "10.0785257872",
+          "rad": "1.068367e-79"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "8.72825936437",
+          "rad": "8.070951e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "12.343622769",
+          "rad": "1.060814e-79"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "17.4565187287",
+          "rad": "1.614190e-79"
+        },
+        "f_TeV": {
+          "mid": "2.46219650794",
+          "rad": "1.359876e-80"
+        },
+        "xi": 0.01
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "21.8785017111",
+          "rad": "1.670325e-79"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "7.12659392846",
+          "rad": "6.870373e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "6.1718113845",
+          "rad": "5.019829e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "8.72825936437",
+          "rad": "8.529113e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "12.343622769",
+          "rad": "1.003966e-79"
+        },
+        "f_TeV": {
+          "mid": "1.74103584738",
+          "rad": "8.798467e-81"
+        },
+        "xi": 0.02
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "13.8371794398",
+          "rad": "9.708830e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "4.50725375461",
+          "rad": "4.988616e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "3.9033962528",
+          "rad": "2.962588e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "5.52023592002",
+          "rad": "4.961698e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "7.8067925056",
+          "rad": "5.925175e-80"
+        },
+        "f_TeV": {
+          "mid": "1.10112775314",
+          "rad": "6.378710e-81"
+        },
+        "xi": 0.05
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "10.9392508555",
+          "rad": "8.351627e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "3.56329696423",
+          "rad": "3.435186e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "3.08590569225",
+          "rad": "2.509915e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "4.36412968219",
+          "rad": "4.264556e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "6.1718113845",
+          "rad": "5.019829e-80"
+        },
+        "f_TeV": {
+          "mid": "0.87051792369",
+          "rad": "4.399233e-81"
+        },
+        "xi": 0.08
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "9.78436341435",
+          "rad": "7.780898e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "3.18710969442",
+          "rad": "3.146523e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "2.76011796001",
+          "rad": "2.321093e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "3.9033962528",
+          "rad": "3.121324e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "5.52023592002",
+          "rad": "4.642185e-80"
+        },
+        "f_TeV": {
+          "mid": "0.778614901201",
+          "rad": "4.006741e-81"
+        },
+        "xi": 0.1
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "7.98889927437",
+          "rad": "5.206363e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "2.60226416853",
+          "rad": "2.704181e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "2.25362687731",
+          "rad": "2.033109e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "3.18710969442",
+          "rad": "2.678760e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "4.50725375461",
+          "rad": "4.066219e-80"
+        },
+        "f_TeV": {
+          "mid": "0.63573640469",
+          "rad": "3.412264e-81"
+        },
+        "xi": 0.15
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "6.91858971988",
+          "rad": "4.854415e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "2.25362687731",
+          "rad": "2.494308e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "1.9516981264",
+          "rad": "1.481294e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "2.76011796001",
+          "rad": "2.480849e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "3.9033962528",
+          "rad": "2.962588e-80"
+        },
+        "f_TeV": {
+          "mid": "0.550563876572",
+          "rad": "3.189355e-81"
+        },
+        "xi": 0.2
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "4.37570034221",
+          "rad": "3.538819e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "1.42531878569",
+          "rad": "1.412769e-80"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "1.2343622769",
+          "rad": "1.048911e-80"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "1.74565187287",
+          "rad": "1.392633e-80"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "2.4687245538",
+          "rad": "2.097822e-80"
+        },
+        "f_TeV": {
+          "mid": "0.348207169476",
+          "rad": "1.751136e-81"
+        },
+        "xi": 0.5
+      },
+      {
+        "Lambda_NDA_4pi_f_TeV": {
+          "mid": "3.09408738442",
+          "rad": "1.207871e-80"
+        },
+        "Lambda_U_SO5_coupled_TeV": {
+          "mid": "1.00785257872",
+          "rad": "7.095266e-81"
+        },
+        "Lambda_U_SO6_coupled_TeV": {
+          "mid": "0.872825936437",
+          "rad": "3.878802e-81"
+        },
+        "Lambda_U_VV_I0_TeV": {
+          "mid": "1.2343622769",
+          "rad": "7.343580e-81"
+        },
+        "Lambda_U_VV_I2_TeV": {
+          "mid": "1.74565187287",
+          "rad": "7.757604e-81"
+        },
+        "f_TeV": {
+          "mid": "0.246219650794",
+          "rad": "3.803098e-82"
+        },
+        "xi": 1.0
+      }
+    ],
+    "ratio_SO5_coupled_to_4pi_f": {
+      "mid": "0.32573500793528",
+      "rad": "1.130193e-81"
+    },
+    "ratio_SO5_coupled_to_VV_I0": {
+      "mid": "0.81649658092773",
+      "rad": "1.699805e-81"
+    },
+    "ratio_SO6_coupled_to_4pi_f": {
+      "mid": "0.28209479177388",
+      "rad": "8.553480e-82"
+    },
+    "ratio_SO6_coupled_to_VV_I0": {
+      "mid": "0.70710678118655",
+      "rad": "1.054220e-81"
+    },
+    "v_EW_GeV": {
+      "mid": "246.21965079414",
+      "rad": "1.167548e-79"
+    }
+  }
+}

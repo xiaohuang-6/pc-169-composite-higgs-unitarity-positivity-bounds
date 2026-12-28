@@ -1,0 +1,360 @@
+{
+  "finite_cutoff_unitarity_capping": {
+    "backend": "python-flint arb (80 dps)",
+    "benchmark_caps": [
+      {
+        "Gamma_rho_over_m_rho": {
+          "mid": "0.04375457393",
+          "rad": "7.050012e-82"
+        },
+        "alpha_4_LRV_saturated": {
+          "mid": "0.0001894503639",
+          "rad": "1.023036e-84"
+        },
+        "alpha_4_broad_PW_cap_eta0p5": {
+          "mid": "0.002164920679",
+          "rad": "2.371272e-83"
+        },
+        "alpha_5_LRV_saturated": {
+          "mid": "-0.0001894503639",
+          "rad": "1.023036e-84"
+        },
+        "f_GeV": {
+          "mid": "778.6149012",
+          "rad": "2.952521e-78"
+        },
+        "g_rho_implied": {
+          "mid": "2.568663914",
+          "rad": "1.395745e-80"
+        },
+        "m_rho_GeV": 2000.0,
+        "xi": 0.1
+      },
+      {
+        "Gamma_rho_over_m_rho": {
+          "mid": "0.09844779135",
+          "rad": "1.448051e-81"
+        },
+        "alpha_4_LRV_saturated": {
+          "mid": "8.420016172e-05",
+          "rad": "4.689813e-85"
+        },
+        "alpha_4_broad_PW_cap_eta0p5": {
+          "mid": "0.0004276386527",
+          "rad": "5.331235e-84"
+        },
+        "alpha_5_LRV_saturated": {
+          "mid": "-8.420016172e-05",
+          "rad": "4.689813e-85"
+        },
+        "f_GeV": {
+          "mid": "778.6149012",
+          "rad": "2.952521e-78"
+        },
+        "g_rho_implied": {
+          "mid": "3.852995872",
+          "rad": "1.882773e-80"
+        },
+        "m_rho_GeV": 3000.0,
+        "xi": 0.1
+      },
+      {
+        "Gamma_rho_over_m_rho": {
+          "mid": "0.04922389568",
+          "rad": "7.771296e-82"
+        },
+        "alpha_4_LRV_saturated": {
+          "mid": "4.210008086e-05",
+          "rad": "2.344907e-85"
+        },
+        "alpha_4_broad_PW_cap_eta0p5": {
+          "mid": "0.0004276386527",
+          "rad": "5.331235e-84"
+        },
+        "alpha_5_LRV_saturated": {
+          "mid": "-4.210008086e-05",
+          "rad": "2.344907e-85"
+        },
+        "f_GeV": {
+          "mid": "1101.127753",
+          "rad": "4.270270e-78"
+        },
+        "g_rho_implied": {
+          "mid": "2.724479509",
+          "rad": "1.478281e-80"
+        },
+        "m_rho_GeV": 3000.0,
+        "xi": 0.05
+      },
+      {
+        "Gamma_rho_over_m_rho": {
+          "mid": "0.1367330435",
+          "rad": "2.392236e-81"
+        },
+        "alpha_4_LRV_saturated": {
+          "mid": "1.515602911e-05",
+          "rad": "7.733874e-86"
+        },
+        "alpha_4_broad_PW_cap_eta0p5": {
+          "mid": "5.542196939e-05",
+          "rad": "6.354757e-85"
+        },
+        "alpha_5_LRV_saturated": {
+          "mid": "-1.515602911e-05",
+          "rad": "7.733874e-86"
+        },
+        "f_GeV": {
+          "mid": "1101.127753",
+          "rad": "4.270270e-78"
+        },
+        "g_rho_implied": {
+          "mid": "4.540799181",
+          "rad": "2.604364e-80"
+        },
+        "m_rho_GeV": 5000.0,
+        "xi": 0.05
+      },
+      {
+        "Gamma_rho_over_m_rho": {
+          "mid": "0.05469321742",
+          "rad": "8.932958e-82"
+        },
+        "alpha_4_LRV_saturated": {
+          "mid": "6.062411644e-06",
+          "rad": "3.470510e-86"
+        },
+        "alpha_4_broad_PW_cap_eta0p5": {
+          "mid": "5.542196939e-05",
+          "rad": "6.354757e-85"
+        },
+        "alpha_5_LRV_saturated": {
+          "mid": "-6.062411644e-06",
+          "rad": "3.470510e-86"
+        },
+        "f_GeV": {
+          "mid": "1741.035847",
+          "rad": "6.690027e-78"
+        },
+        "g_rho_implied": {
+          "mid": "2.871853562",
+          "rad": "1.525230e-80"
+        },
+        "m_rho_GeV": 5000.0,
+        "xi": 0.02
+      },
+      {
+        "Gamma_rho_over_m_rho": {
+          "mid": "0.0700073183",
+          "rad": "1.131159e-81"
+        },
+        "alpha_4_LRV_saturated": {
+          "mid": "1.184064774e-06",
+          "rad": "7.218195e-87"
+        },
+        "alpha_4_broad_PW_cap_eta0p5": {
+          "mid": "8.456721404e-06",
+          "rad": "9.262780e-86"
+        },
+        "alpha_5_LRV_saturated": {
+          "mid": "-1.184064774e-06",
+          "rad": "7.218195e-87"
+        },
+        "f_GeV": {
+          "mid": "2462.196508",
+          "rad": "9.381878e-78"
+        },
+        "g_rho_implied": {
+          "mid": "3.249131405",
+          "rad": "1.659746e-80"
+        },
+        "m_rho_GeV": 8000.0,
+        "xi": 0.01
+      }
+    ],
+    "exact_single_rho_relation": "alpha_4 = -alpha_5 = xi * v^2 / (8 * m_rho^2) = (v/f)^4 / (8 * g_rho^2)"
+  },
+  "isospin_crossing_algebra": {
+    "C_st": [
+      [
+        "1/3",
+        "1",
+        "5/3"
+      ],
+      [
+        "1/3",
+        "1/2",
+        "-5/6"
+      ],
+      [
+        "1/3",
+        "-1/2",
+        "1/6"
+      ]
+    ],
+    "C_su": [
+      [
+        "1/3",
+        "-1",
+        "5/3"
+      ],
+      [
+        "-1/3",
+        "1/2",
+        "5/6"
+      ],
+      [
+        "1/3",
+        "1/2",
+        "1/6"
+      ]
+    ],
+    "C_tu": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "LRV_weights_M0_M1_M2": [
+      "1/3",
+      "1/2",
+      "-5/6"
+    ],
+    "S3_group_verified": true,
+    "WZ_weights_M0_M1_M2": [
+      "0",
+      "1/2",
+      "1/2"
+    ],
+    "ZZ_weights_M0_M1_M2": [
+      "1/3",
+      "0",
+      "2/3"
+    ],
+    "sum_identity_pm_plus_pp_eq_zz_plus_wz": true
+  },
+  "op4_ew_chiral_positivity": {
+    "A_L4_exact": "t**2 + u**2",
+    "A_L5_exact": "2*s**2",
+    "HEFT_Vh_hh_positivity_bounds": [
+      "A_Z = alpha_4 + alpha_5 >= 0",
+      "c_1 >= 0",
+      "c_hh >= 0",
+      "c_2 <= sqrt(A_Z * c_hh)",
+      "c_1 + c_2 >= -sqrt(A_Z * c_hh)"
+    ],
+    "SO2_invariance_check_passed": true,
+    "UV_state_rays_alpha4_alpha5": {
+      "doubly_charged_I2": [
+        1,
+        "-1/3"
+      ],
+      "scalar_singlet_I0": [
+        0,
+        1
+      ],
+      "spin2_singlet_f2": [
+        1,
+        "-1/4"
+      ],
+      "vector_triplet_I1": [
+        1,
+        -1
+      ]
+    },
+    "cone_fraction_2d": "3/8",
+    "forward_coeffs_div_8s2_v4": {
+      "W+W+_to_W+W+": "3*alpha_4/2 + alpha_5",
+      "W+W-_to_W+W-": "3*alpha_4/2 + alpha_5",
+      "W+Z_to_W+Z": "alpha_4",
+      "ZZ_to_ZZ": "2*alpha_4 + 2*alpha_5"
+    },
+    "minimal_positivity_cone": [
+      "alpha_4 >= 0",
+      "alpha_4 + alpha_5 >= 0"
+    ]
+  },
+  "smeft_dim8_and_embedding": {
+    "custodial_limit_map": {
+      "HEFT_cone_reduces_to": [
+        "alpha_4 >= 0",
+        "alpha_4 + alpha_5 >= 0"
+      ],
+      "alpha_4": "C_s / 8",
+      "alpha_5": "C_3 / 16",
+      "c_1": "C_s / 8 (= alpha_4)",
+      "c_2": "C_3 / 16 (= alpha_5)",
+      "c_hh": "(2 C_s + C_3) / 16 (= alpha_4 + alpha_5)",
+      "condition": "C1 = C2 = C_s (eliminates custodial-breaking A_{mu nu}^2)"
+    },
+    "elastic_forward_expressions": {
+      "m_00_ZZ_hh": "C1 + C2 + C3",
+      "m_01_same_doublet": "C2",
+      "m_02_WZ": "C1/2 + C2/2",
+      "m_03_Wh": "C1/2 + C2/2",
+      "m_23_Zh": "C2",
+      "m_H1H1_WW_pp": "C1/2 + C2 + C3/2",
+      "m_H1H1bar_WW_pm": "C1/2 + C2 + C3/2",
+      "m_H1H2": "C1/2 + C2/2",
+      "m_H1H2bar": "C1/2 + C2/2"
+    },
+    "extreme_rays_C1_C2_C3": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ]
+    ],
+    "remmen_rodd_expressions_check": {
+      "C1+C2": "C1/2 + C2/2",
+      "C1+C2+C3": "C1 + C2 + C3",
+      "C2": "C1/2 + C2 + C3/2"
+    },
+    "solid_angle_sr": "3.92699081698724",
+    "sphere_fraction_3d_SMEFT": "0.31250000000000",
+    "strict_relaxation_SMEFT_in_HEFT": "Custodial dim-8 SMEFT occupies a 2D slice (alpha_4=c_1, alpha_5=c_2, c_hh=alpha_4+alpha_5) inside the 5D NLO HEFT-hedron; non-custodial SMEFT (C1 != C2) breaks SO(4) -> SU(2)_L x U(1)_Y via A_{mu nu}^2 and shrinks the allowed 3D solid angle.",
+    "unique_facet_normals_C1_C2_C3": {
+      "m_00_ZZ_hh": [
+        1,
+        1,
+        1
+      ],
+      "m_01_same_doublet": [
+        0,
+        1,
+        0
+      ],
+      "m_02_WZ": [
+        1,
+        1,
+        0
+      ],
+      "m_H1H1_WW_pp": [
+        1,
+        2,
+        1
+      ]
+    }
+  },
+  "theorem": "T2_dispersion_sum_rules_HEFT_hedron_and_SMEFT_positivity"
+}

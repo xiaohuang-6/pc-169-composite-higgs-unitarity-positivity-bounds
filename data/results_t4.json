@@ -1,0 +1,329 @@
+{
+  "cms_2610_04782_audit": {
+    "combined_LH_mstar_gstar_TeV": 7.434,
+    "combined_W95_1D_trunc": 4.9789e-05,
+    "combined_W_with_Wlv_mu": -9.6151e-05,
+    "combined_W_with_Wlv_sig": 4.7598e-05,
+    "dilepton_only_W95_1D": 0.00017048,
+    "dilepton_only_Y95_1D": 0.00029036,
+    "note_positivity_tension": "CMS Fig. 6 best fit (W, Y) ~ (-1.9e-4, +8.9e-4) sits at W < 0 due to a 2.0-sigma pull (driven by one 5.2 TeV dielectron event in 2022 data); universal heavy-vector spectral positivity requires W >= 0 and Y >= 0, which Fig. 7 and Table 3 enforce.",
+    "table3_cross_check": [
+      {
+        "c2B": 1.0,
+        "c2W": 0.0,
+        "dilepton_only_1D_TeV": 1.651,
+        "fig7_2D_line_TeV": 1.02,
+        "implied_W95": 0.0,
+        "implied_Y95": 0.00054952,
+        "printed_TeV": 1.2,
+        "ratio_printed_to_fig7": 1.176,
+        "scenario": "Y-universal"
+      },
+      {
+        "c2B": 0.0,
+        "c2W": 1.0,
+        "dilepton_only_1D_TeV": 4.018,
+        "fig7_2D_line_TeV": 5.94,
+        "implied_W95": 5.6161e-05,
+        "implied_Y95": 0.0,
+        "printed_TeV": 7.0,
+        "ratio_printed_to_fig7": 1.1785,
+        "scenario": "Little Higgs"
+      },
+      {
+        "c2B": 1.0,
+        "c2W": 1.0,
+        "dilepton_only_1D_TeV": 4.085,
+        "fig7_2D_line_TeV": 6.027,
+        "implied_W95": 5.3084e-05,
+        "implied_Y95": 1.5264e-05,
+        "printed_TeV": 7.2,
+        "ratio_printed_to_fig7": 1.1947,
+        "scenario": "Custodial Little Higgs"
+      },
+      {
+        "c2B": 3.8,
+        "c2W": 1.9,
+        "dilepton_only_1D_TeV": 5.784,
+        "fig7_2D_line_TeV": 8.426,
+        "implied_W95": 5.1255e-05,
+        "implied_Y95": 2.9477e-05,
+        "printed_TeV": 10.1,
+        "ratio_printed_to_fig7": 1.1987,
+        "scenario": "Holographic composite Higgs"
+      }
+    ],
+    "width_eq4_eq5_verified": {
+      "coeff_g4_over_pi_gstar2": "3/12 (= 1/4)",
+      "coeff_gprime4_over_pi_gstar2": "5/12",
+      "sum_T32_3gen": 6.0,
+      "sum_Y2_3gen": 10.0
+    }
+  },
+  "f_higgs_MCHM5_from_T3_TeV": 0.9411,
+  "flavor_edm_bounds_80dps": {
+    "anarchic_d_e_2012_f_TeV": {
+      "mid": "8.897031793",
+      "rad": "5.192024e-80"
+    },
+    "anarchic_d_e_2026_f_TeV": {
+      "mid": "175.7572325",
+      "rad": "1.815571e-78"
+    },
+    "anarchic_d_n_2012_f_TeV": {
+      "mid": "3.978873577",
+      "rad": "1.845476e-80"
+    },
+    "anarchic_d_n_2026_f_TeV": {
+      "mid": "5.050366397",
+      "rad": "4.685573e-80"
+    },
+    "anarchic_epsK_mstar_TeV": {
+      "mid": "12.90994449",
+      "rad": "3.670872e-80"
+    },
+    "anarchic_mu_egam_2012_f_TeV": {
+      "mid": "12.58230303",
+      "rad": "7.411825e-80"
+    },
+    "anarchic_mu_egam_2026_f_TeV": {
+      "mid": "25.16460605",
+      "rad": "1.510445e-79"
+    },
+    "d_e_tightening_factor_in_f": {
+      "mid": "19.75459193",
+      "rad": "5.844957e-80"
+    },
+    "emergent_IR_2507_05332_mstar_TeV": {
+      "mid": "6.6",
+      "rad": "3.376798e-81"
+    },
+    "f_ref_TeV_for_Lambda_10TeV": {
+      "mid": "0.795774715459",
+      "rad": "1.588302e-81"
+    },
+    "mu_egam_tightening_factor_in_f": {
+      "mid": "2",
+      "rad": "2.231701e-82"
+    },
+    "tuning_Delta_f2_over_v2": {
+      "LHC_2026_Higgs_only_MCHM5": {
+        "mid": "14.60918958",
+        "rad": "6.919682e-80"
+      },
+      "anarchic_d_e_2026": {
+        "mid": "509543.175",
+        "rad": "1.282148e-74"
+      },
+      "anarchic_mu_egam_2026": {
+        "mid": "10445.63509",
+        "rad": "1.743575e-76"
+      },
+      "emergent_IR_at_gstar_4": {
+        "mid": "44.90787099",
+        "rad": "2.441094e-79"
+      },
+      "ratio_anarchic_de_to_LHC_Higgs": {
+        "mid": "34878.26428",
+        "rad": "1.111938e-75"
+      },
+      "ratio_anarchic_meg_to_LHC_Higgs": {
+        "mid": "715.0044177",
+        "rad": "1.640117e-77"
+      }
+    }
+  },
+  "gstar_f_wedge": {
+    "crossover_g_star": {
+      "CMS_CLH_eq_Higgs": 2.766,
+      "CMS_CLH_eq_S_UV": 1.7499,
+      "S_UV_eq_Higgs": 4.3721,
+      "emergent_IR_eq_Higgs": 7.0131
+    },
+    "mstar_S_UV_TeV": 4.1145,
+    "survival_fraction_logbox_g1_to_4pi_f0p25_to_10TeV": {
+      "MFV_U3_symmetric": 0.506982,
+      "anarchic_PC_2026": 0.0,
+      "emergent_IR_2507_05332": 0.436897
+    },
+    "table": [
+      {
+        "driver_MFV_U3": "CMS_WY",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "CMS_WY",
+        "f_CMS_CLH_TeV": 7.2,
+        "f_CMS_HCH_TeV": 10.1,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 4.115,
+        "f_VLQ_TeV": 2.1,
+        "f_emergent_IR_TeV": 6.6,
+        "f_epsK_anarchic_TeV": 12.91,
+        "f_min_MFV_U3_TeV": 7.2,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 7.2,
+        "g_star": 1.0
+      },
+      {
+        "driver_MFV_U3": "CMS_WY",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 3.2,
+        "f_CMS_HCH_TeV": 4.489,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 2.743,
+        "f_VLQ_TeV": 1.4,
+        "f_emergent_IR_TeV": 4.4,
+        "f_epsK_anarchic_TeV": 8.607,
+        "f_min_MFV_U3_TeV": 3.2,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 4.4,
+        "g_star": 1.5
+      },
+      {
+        "driver_MFV_U3": "S_UV",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 1.8,
+        "f_CMS_HCH_TeV": 2.525,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 2.057,
+        "f_VLQ_TeV": 1.05,
+        "f_emergent_IR_TeV": 3.3,
+        "f_epsK_anarchic_TeV": 6.455,
+        "f_min_MFV_U3_TeV": 2.057,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 3.3,
+        "g_star": 2.0
+      },
+      {
+        "driver_MFV_U3": "S_UV",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 1.152,
+        "f_CMS_HCH_TeV": 1.616,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 1.646,
+        "f_VLQ_TeV": 0.84,
+        "f_emergent_IR_TeV": 2.64,
+        "f_epsK_anarchic_TeV": 5.164,
+        "f_min_MFV_U3_TeV": 1.646,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 2.64,
+        "g_star": 2.5
+      },
+      {
+        "driver_MFV_U3": "S_UV",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 0.8,
+        "f_CMS_HCH_TeV": 1.122,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 1.372,
+        "f_VLQ_TeV": 0.7,
+        "f_emergent_IR_TeV": 2.2,
+        "f_epsK_anarchic_TeV": 4.303,
+        "f_min_MFV_U3_TeV": 1.372,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 2.2,
+        "g_star": 3.0
+      },
+      {
+        "driver_MFV_U3": "S_UV",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 0.45,
+        "f_CMS_HCH_TeV": 0.631,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 1.029,
+        "f_VLQ_TeV": 0.525,
+        "f_emergent_IR_TeV": 1.65,
+        "f_epsK_anarchic_TeV": 3.227,
+        "f_min_MFV_U3_TeV": 1.029,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 1.65,
+        "g_star": 4.0
+      },
+      {
+        "driver_MFV_U3": "Higgs",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 0.288,
+        "f_CMS_HCH_TeV": 0.404,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 0.823,
+        "f_VLQ_TeV": 0.42,
+        "f_emergent_IR_TeV": 1.32,
+        "f_epsK_anarchic_TeV": 2.582,
+        "f_min_MFV_U3_TeV": 0.941,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 1.32,
+        "g_star": 5.0
+      },
+      {
+        "driver_MFV_U3": "Higgs",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "emergent_B",
+        "f_CMS_CLH_TeV": 0.2,
+        "f_CMS_HCH_TeV": 0.281,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 0.686,
+        "f_VLQ_TeV": 0.35,
+        "f_emergent_IR_TeV": 1.1,
+        "f_epsK_anarchic_TeV": 2.152,
+        "f_min_MFV_U3_TeV": 0.941,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 1.1,
+        "g_star": 6.0
+      },
+      {
+        "driver_MFV_U3": "Higgs",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "Higgs",
+        "f_CMS_CLH_TeV": 0.113,
+        "f_CMS_HCH_TeV": 0.158,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 0.514,
+        "f_VLQ_TeV": 0.263,
+        "f_emergent_IR_TeV": 0.825,
+        "f_epsK_anarchic_TeV": 1.614,
+        "f_min_MFV_U3_TeV": 0.941,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 0.941,
+        "g_star": 8.0
+      },
+      {
+        "driver_MFV_U3": "Higgs",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "Higgs",
+        "f_CMS_CLH_TeV": 0.072,
+        "f_CMS_HCH_TeV": 0.101,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 0.411,
+        "f_VLQ_TeV": 0.21,
+        "f_emergent_IR_TeV": 0.66,
+        "f_epsK_anarchic_TeV": 1.291,
+        "f_min_MFV_U3_TeV": 0.941,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 0.941,
+        "g_star": 10.0
+      },
+      {
+        "driver_MFV_U3": "Higgs",
+        "driver_anarchic": "d_e_JILA",
+        "driver_emergent_IR": "Higgs",
+        "f_CMS_CLH_TeV": 0.046,
+        "f_CMS_HCH_TeV": 0.064,
+        "f_Higgs_TeV": 0.941,
+        "f_S_UV_TeV": 0.327,
+        "f_VLQ_TeV": 0.167,
+        "f_emergent_IR_TeV": 0.525,
+        "f_epsK_anarchic_TeV": 1.027,
+        "f_min_MFV_U3_TeV": 0.941,
+        "f_min_anarchic_TeV": 175.757,
+        "f_min_emergent_IR_TeV": 0.941,
+        "g_star": 12.5664
+      }
+    ]
+  },
+  "theorem": "T4_partial_compositeness_gstar_f_exclusion_wedge"
+}
