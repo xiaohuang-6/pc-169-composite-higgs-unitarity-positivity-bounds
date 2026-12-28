@@ -172,9 +172,28 @@ def _derive_coupling_formulas():
     assert sp.simplify(k2V_s5.subs(alp, 0) - (1 - 2 * sp.sin(th0) ** 2)) == 0
     assert sp.simplify(k2V_s5.subs(alp, sp.pi / 2) + sp.sin(th0) ** 2) == 0
 
+    # 4. MCHM14 (14_L + 14_R) top-sector hgg invariant formula (arXiv:1308.0559v2, Eq. (21) & Table I):
+    y1, y4, y9 = sp.symbols("y1 y4 y9", real=True)
+    m_14 = (
+        y4 * 10 * sp.sin(4 * th)
+        + 2 * y1 * (-6 * sp.sin(2 * th) - 5 * sp.sin(4 * th))
+        + sp.Rational(15, 2) * y9 * (2 * sp.sin(2 * th) - sp.sin(4 * th))
+    )
+    cg_14_ser = sp.series(sp.sin(th) * sp.diff(m_14, th) / m_14, th, 0, 4).removeO()
+    delta_14_expr = sp.simplify((1 - cg_14_ser) / th**2)
+    delta_14_ref = sp.Rational(11, 2) * (
+        1 - sp.Rational(64, 55) * y1 / y4 - sp.Rational(6, 11) * y9 / y4
+    ) / (1 - sp.Rational(8, 5) * y1 / y4)
+    assert sp.simplify(delta_14_expr - delta_14_ref) == 0, f"MCHM14 Delta={delta_14_expr}"
+    assert sp.simplify(delta_14_expr.subs({y1: 0, y9: 0}) - sp.Rational(11, 2)) == 0
+    assert sp.simplify(sp.limit(delta_14_expr.subs({y9: 0}), y4, 0) - 4) == 0
+
     return {
         "MCHM4_kappa_lambda": "sqrt(1 - xi)",
         "MCHM5_MCHM10_kappa_lambda": "(1 - 2*xi)/sqrt(1 - xi)",
+        "MCHM14_Delta_g_top_Eq21": "(11/2)*(1 - (64/55)*y1/y4 - (6/11)*y9/y4)/(1 - (8/5)*y1/y4)",
+        "MCHM14_Delta_g_top_y4dom": "11/2",
+        "MCHM14_Delta_g_top_y1dom": "4",
         "SO6_SO5_mixed_kappa_V": "cos(alpha)*sqrt(1 - xi)",
         "SO6_SO5_mixed_kappa_2V": "cos(alpha)^2*(1 - 2*xi) - sin(alpha)^2*xi",
         "SU4_Sp4_eta_eta_VV_ratio": "-xi",
@@ -345,63 +364,71 @@ def _scan_xi_limit(chi2_fn, delta_crit=2.705543454095404):
 
 
 def _fisher_future_colliders():
-    """Joint Fisher-matrix 95% CL reach (1-sided dchi2=2.706 & 2-sided dchi2=3.841) in xi and f.
+    """Illustrative diagonal Fisher-matrix 95% CL sensitivities in xi and f.
 
-    Uses 100% verbatim printed 1-sigma fractional uncertainties from:
-      - de Blas et al. (arXiv:1905.03764v3, Table 3 kappa-0 scenario, combined HL-LHC + collider?
-        Note: Table 3 prints standalone kappa-0 precisions; for e+e- colliders without direct ttH
-        threshold (FCC-ee 365, ILC-250), kappa_t is supplemented from HL-LHC 3.3%.)
-      - Snowmass 2021 EF Report (arXiv:2211.11084v3, Table 1-4) for 68% kappa_lambda.
-    No unprinted kappa_2V projections are invented; kappa_2V is evaluated separately from 2026 data.
+    IMPORTANT LIMITATION:
+      - de Blas et al. (arXiv:1905.03764v3, Table 3 kappa-0 scenario) prints standalone
+        1-sigma fractional uncertainties WITHOUT a correlation matrix; Snowmass 2021 EF
+        Report (arXiv:2211.11084v3, Table 1-4) prints 1D 68% kappa_lambda uncertainties
+        with other couplings fixed. Therefore ALL Fisher numbers below are **illustrative
+        diagonal-precision sensitivities**, not correlated global projections.
+      - For MCHM14, arXiv:1308.0559v2 Eq. (21) & Table I determine ONLY the top-sector
+        contribution to hgg (c_g^(t) = 1 - Delta_g^(t) * xi), NOT universal kappa_b/kappa_tau
+        or c_t individually (putting light generations in 14 also induces tree-level FCNCs).
+        Accordingly, the primary MCHM14 rows use ONLY (kW, kZ, kg, klam) with verbatim
+        Table 3 kappa_g precisions (pure-top-loop hgg limit, slope -Delta_g^(t)), leaving
+        kb, ktau, kt unconstrained. A separate universal-kappaF toy row is kept strictly
+        as an illustrative comparison.
     """
     colliders = {
         "LHC_Run2_2026": {
-            "source": "arXiv:2608.07332v1 Table 5 (kc=kt) + arXiv:2602.23991v3 Table 1",
-            "sig_kW": 0.040, "sig_kZ": 0.050, "sig_kt": 0.055, "sig_kb": 0.095, "sig_ktau": 0.060, "sig_klam": 1.735,
+            "source": "arXiv:2608.07332v1 Table 5 (eff. kc=kt: kg=0.99+/-0.07) + arXiv:2602.23991v3 Table 1",
+            "sig_kW": 0.040, "sig_kZ": 0.050, "sig_kg": 0.070, "sig_kt": 0.055, "sig_kb": 0.095, "sig_ktau": 0.060, "sig_klam": 1.735,
         },
         "HL_LHC": {
             "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4",
-            "sig_kW": 0.017, "sig_kZ": 0.015, "sig_kt": 0.033, "sig_kb": 0.036, "sig_ktau": 0.019, "sig_klam": 0.50,
+            "sig_kW": 0.017, "sig_kZ": 0.015, "sig_kg": 0.023, "sig_kt": 0.033, "sig_kb": 0.036, "sig_ktau": 0.019, "sig_klam": 0.50,
         },
         "ILC_500": {
             "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4",
-            "sig_kW": 0.0029, "sig_kZ": 0.0023, "sig_kt": 0.069, "sig_kb": 0.0058, "sig_ktau": 0.0070, "sig_klam": 0.20,
+            "sig_kW": 0.0029, "sig_kZ": 0.0023, "sig_kg": 0.0097, "sig_kt": 0.069, "sig_kb": 0.0058, "sig_ktau": 0.0070, "sig_klam": 0.20,
         },
         "CLIC_3000": {
             "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4",
-            "sig_kW": 0.0011, "sig_kZ": 0.0023, "sig_kt": 0.027, "sig_kb": 0.0037, "sig_ktau": 0.0088, "sig_klam": 0.09,
+            "sig_kW": 0.0011, "sig_kZ": 0.0023, "sig_kg": 0.0090, "sig_kt": 0.027, "sig_kb": 0.0037, "sig_ktau": 0.0088, "sig_klam": 0.09,
         },
         "FCC_ee_240_365": {
             "source": "arXiv:1905.03764v3 Table 3 (kappa-0; kt from HL-LHC 3.3%) + arXiv:2211.11084v3 Table 1-4 (4 IP)",
-            "sig_kW": 0.0043, "sig_kZ": 0.0017, "sig_kt": 0.033, "sig_kb": 0.0067, "sig_ktau": 0.0073, "sig_klam": 0.24,
+            "sig_kW": 0.0043, "sig_kZ": 0.0017, "sig_kg": 0.010, "sig_kt": 0.033, "sig_kb": 0.0067, "sig_ktau": 0.0073, "sig_klam": 0.24,
         },
         "FCC_ee_eh_hh": {
             "source": "arXiv:1905.03764v3 Table 3 (kappa-0) + arXiv:2211.11084v3 Table 1-4 (FCC-hh mid 5.6%)",
-            "sig_kW": 0.0014, "sig_kZ": 0.0012, "sig_kt": 0.010, "sig_kb": 0.0043, "sig_ktau": 0.0044, "sig_klam": 0.056,
+            "sig_kW": 0.0014, "sig_kZ": 0.0012, "sig_kg": 0.0049, "sig_kt": 0.010, "sig_kb": 0.0043, "sig_ktau": 0.0044, "sig_klam": 0.056,
         },
     }
-    # Exact O(xi) slopes (d kappa_i / d xi)|_{xi=0} for (kW, kZ, kt, kb, ktau, klam):
-    #   MCHM4:          (-1/2, -1/2, -1/2, -1/2, -1/2, -1/2)
-    #   MCHM5 / MCHM10: (-1/2, -1/2, -3/2, -3/2, -3/2, -3/2)
-    #   MCHM14 (y4 dom): (-1/2, -1/2, -11/2, -11/2, -11/2, -3/2)
-    slopes = {
-        "MCHM4": np.array([-0.5, -0.5, -0.5, -0.5, -0.5, -0.5]),
-        "MCHM5_MCHM10": np.array([-0.5, -0.5, -1.5, -1.5, -1.5, -1.5]),
-        "MCHM14_y4dom": np.array([-0.5, -0.5, -5.5, -5.5, -5.5, -1.5]),
+    # Channel sets:
+    #   Full 6-channel (kW, kZ, kt, kb, ktau, klam) for MCHM4 and MCHM5/10 (universal fermion reps).
+    #   4-channel (kW, kZ, kg, klam) for MCHM14 (does NOT assume kb/ktau/kt equal c_g^(t)!).
+    specs = {
+        "MCHM4": (["kW", "kZ", "kt", "kb", "ktau", "klam"], np.array([-0.5, -0.5, -0.5, -0.5, -0.5, -0.5]), "illustrative_diagonal_precision_sensitivity"),
+        "MCHM5_MCHM10": (["kW", "kZ", "kt", "kb", "ktau", "klam"], np.array([-0.5, -0.5, -1.5, -1.5, -1.5, -1.5]), "illustrative_diagonal_precision_sensitivity"),
+        "MCHM14_y4dom_kg_only": (["kW", "kZ", "kg", "klam"], np.array([-0.5, -0.5, -5.5, -1.5]), "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity"),
+        "MCHM14_y1dom_kg_only": (["kW", "kZ", "kg", "klam"], np.array([-0.5, -0.5, -4.0, -1.5]), "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity"),
+        "MCHM14_5L14R_kg_only": (["kW", "kZ", "kg", "klam"], np.array([-0.5, -0.5, -2.5, -1.5]), "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity"),
+        "MCHM14_y4dom_universal_kF_toy": (["kW", "kZ", "kt", "kb", "ktau", "klam"], np.array([-0.5, -0.5, -5.5, -5.5, -5.5, -1.5]), "illustrative_unjustified_universal_kF_toy_only"),
     }
     out = {}
     for cname, cfg in colliders.items():
-        sigs = np.array([
-            cfg["sig_kW"], cfg["sig_kZ"], cfg["sig_kt"],
-            cfg["sig_kb"], cfg["sig_ktau"], cfg["sig_klam"],
-        ])
         out[cname] = {"source": cfg["source"], "models": {}}
-        for mname, sl in slopes.items():
+        for mname, (chans, sl, interp) in specs.items():
+            sigs = np.array([cfg[f"sig_{c}"] for c in chans])
             F_xi = float(np.sum((sl / sigs) ** 2))
             sig_xi = 1.0 / math.sqrt(F_xi)
             xi_95_1s = 1.6448536269514722 * sig_xi
             xi_95_2s = 1.959963984540054 * sig_xi
             out[cname]["models"][mname] = {
+                "interpretation": interp,
+                "channels_used": chans,
                 "Fisher_I_xi": round(F_xi, 4),
                 "sigma_xi": round(sig_xi, 6),
                 "xi_95_1sided": round(xi_95_1s, 6),
@@ -409,11 +436,61 @@ def _fisher_future_colliders():
                 "xi_95_2sided": round(xi_95_2s, 6),
                 "f_95_2sided_TeV": round(V_EW_GEV / math.sqrt(xi_95_2s) / 1000.0, 4),
                 "channel_weight_fraction": {
-                    k: round(float((sl[i] / sigs[i]) ** 2 / F_xi), 5)
-                    for i, k in enumerate(["kW", "kZ", "kt", "kb", "ktau", "klam"])
+                    c: round(float((sl[i] / sigs[i]) ** 2 / F_xi), 5)
+                    for i, c in enumerate(chans)
                 },
             }
     return out
+
+
+def _hh_simultaneous_shift_diagnostic():
+    """Quantify why arXiv:2602.23991v3 Fig. 3/4 (all other kappa fixed to SM) cannot be read as an exact composite-Higgs limit."""
+    xi = sp.Symbol("xi", positive=True)
+    # In VBF HH high-energy V_L V_L -> hh scattering, the energy-growing amplitude is proportional to (kappa_V^2 - kappa_2V).
+    kV_mchm = sp.sqrt(1 - xi)
+    k2V_mchm = 1 - 2 * xi
+    amp_simultaneous = sp.simplify(kV_mchm**2 - k2V_mchm)
+    amp_fixed_kV1 = sp.simplify(1 - k2V_mchm)
+    ratio = sp.simplify(amp_simultaneous / amp_fixed_kV1)
+    assert amp_simultaneous == xi and amp_fixed_kV1 == 2 * xi and ratio == sp.Rational(1, 2)
+    # Effective xi limit if mapping Fig. 3's 2-sided kappa_2V > 0.73 solely to the high-energy contact term (a^2 - b):
+    xi_fixed_kV1 = (1.0 - HH_2026["k2V_95_lo"]) / 2.0
+    xi_sim_contact = 1.0 - HH_2026["k2V_95_lo"]
+    # Also verify exact MCHM14 top-only |kappa_g| 1D marginal sensitivity from ATLAS 2608.07332v1 Table 5 (eff. kc=kt: |kg|=0.99+/-0.07):
+    kg_mu, kg_sig = 0.99, 0.07
+    kg_lo_95_1s = kg_mu - 1.6448536269514722 * kg_sig
+    at, ab, _ = _sm_loop_functions()
+    top_frac_real = (at / (at + ab)).real
+    mchm14_kg_only = {}
+    for label, dg in [("14L_14R_y4dom", 5.5), ("14L_14R_y1dom", 4.0), ("5L_14R_y1_0", 2.5)]:
+        xi_pure = (1.0 - kg_lo_95_1s) / dg
+        xi_with_sm_b = (1.0 - kg_lo_95_1s) / (dg * top_frac_real)
+        mchm14_kg_only[label] = {
+            "Delta_g_top": dg,
+            "xi_95_1s_pure_top_hgg": round(xi_pure, 6),
+            "f_95_1s_pure_top_hgg_TeV": round(V_EW_GEV / math.sqrt(xi_pure) / 1000.0, 4),
+            "xi_95_1s_with_fixed_SM_b_loop": round(xi_with_sm_b, 6),
+            "f_95_1s_with_fixed_SM_b_loop_TeV": round(V_EW_GEV / math.sqrt(xi_with_sm_b) / 1000.0, 4),
+            "interpretation": "illustrative_1D_marginal_kg_sensitivity_no_corr_matrix",
+        }
+    return {
+        "VBF_HH_high_energy_amplitude_MCHM_kV2_minus_k2V": str(amp_simultaneous),
+        "VBF_HH_high_energy_amplitude_fixed_kV1_1_minus_k2V": str(amp_fixed_kV1),
+        "ratio_simultaneous_to_fixed_kV1": str(ratio),
+        "k2V_gt_0p73_xi_fixed_kV1": round(xi_fixed_kV1, 4),
+        "k2V_gt_0p73_f_fixed_kV1_TeV": round(V_EW_GEV / math.sqrt(xi_fixed_kV1) / 1000.0, 4),
+        "k2V_gt_0p73_xi_highE_contact_simultaneous_kV": round(xi_sim_contact, 4),
+        "k2V_gt_0p73_f_highE_contact_simultaneous_kV_TeV": round(V_EW_GEV / math.sqrt(xi_sim_contact) / 1000.0, 4),
+        "SM_top_loop_Re_At_over_At_plus_Ab": round(float(top_frac_real), 6),
+        "note": (
+            "arXiv:2602.23991v3 Figs. 3 and 4 state 'All other kappa fixed to SM'. In composite Higgs models, "
+            "kappa_V, kappa_t, kappa_b, kappa_tau, kappa_2V, and kappa_lambda all shift simultaneously with xi: "
+            "in VBF HH, kappa_V^2 - kappa_2V = xi (half of 1 - kappa_2V = 2 xi), while gg->HH scales as "
+            "|kappa_t^2 F_box + kappa_t kappa_lambda F_tri|^2 and HH branching ratios shift with kappa_b, kappa_tau, "
+            "kappa_V, and kappa_t. Hence all HH-combined and joint bounds are labeled illustrative sensitivities."
+        ),
+        "MCHM14_ATLAS_Table5_kg_only_illustrative": mchm14_kg_only,
+    }
 
 
 def main():
@@ -445,6 +522,14 @@ def main():
             lambda xi: _chi2_hh(eval_m(xi)[1], 1.8), delta_crit=3.841458820694124
         )
         b_h1 = _scan_xi_limit(lambda xi: _chi2_atlas_kv_kf(eval_m(xi)[0], eval_m(xi)[2]))
+        b_h1_u0_noT = _scan_xi_limit(
+            lambda xi: _chi2_atlas_kv_kf(eval_m(xi)[0], eval_m(xi)[2])
+            + _chi2_stu_u0(eval_m(xi)[6], eval_m(xi)[7], profile_t_uv=False)
+        )
+        b_h1_u0_profT = _scan_xi_limit(
+            lambda xi: _chi2_atlas_kv_kf(eval_m(xi)[0], eval_m(xi)[2])
+            + _chi2_stu_u0(eval_m(xi)[6], eval_m(xi)[7], profile_t_uv=True)
+        )
         b_h12 = _scan_xi_limit(
             lambda xi: _chi2_atlas_kv_kf(eval_m(xi)[0], eval_m(xi)[2]) + _chi2_hh(eval_m(xi)[1], eval_m(xi)[3])
         )
@@ -463,10 +548,34 @@ def main():
             + _chi2_hh(eval_m(xi)[1], eval_m(xi)[3])
             + _chi2_stu_free_u(eval_m(xi)[6], eval_m(xi)[7], 0.0)
         )
+        is_m14 = base == "MCHM14"
+        b_hh["interpretation"] = "illustrative_sensitivity_fixed_other_kappa_HH_proxy"
+        b_hh_k2v_2s["interpretation"] = "illustrative_sensitivity_fixed_other_kappa_HH_proxy"
+        b_h1["interpretation"] = (
+            "illustrative_universal_kappaF_sensitivity_MCHM14"
+            if is_m14
+            else "simultaneous_kV_kF_fit_universal_fermion_embedding"
+        )
+        b_h1_u0_noT["interpretation"] = (
+            "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH"
+            if is_m14
+            else "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH"
+        )
+        b_h1_u0_profT["interpretation"] = (
+            "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH"
+            if is_m14
+            else "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH"
+        )
+        b_h12["interpretation"] = "illustrative_sensitivity_fixed_other_kappa_HH_proxy" + ("_and_universal_kF_MCHM14" if is_m14 else "")
+        b_joint_u0_noT["interpretation"] = "illustrative_sensitivity_fixed_other_kappa_HH_proxy" + ("_and_universal_kF_MCHM14" if is_m14 else "")
+        b_joint_u0_profT["interpretation"] = "illustrative_sensitivity_fixed_other_kappa_HH_proxy" + ("_and_universal_kF_MCHM14" if is_m14 else "")
+        b_joint_freeU["interpretation"] = "illustrative_sensitivity_fixed_other_kappa_HH_proxy" + ("_and_universal_kF_MCHM14" if is_m14 else "")
         bounds_2026[label] = {
             "HH_only_k2V_klam": b_hh,
             "HH_k2V_only_2sided_95CL": b_hh_k2v_2s,
             "singleH_kV_kF": b_h1,
+            "singleH_plus_PDG2026_STU_U0_noTUV": b_h1_u0_noT,
+            "singleH_plus_PDG2026_STU_U0_profTUV_ge0": b_h1_u0_profT,
             "Higgs_combined_single_plus_HH": b_h12,
             "joint_Higgs_plus_PDG2026_STU_U0_noTUV": b_joint_u0_noT,
             "joint_Higgs_plus_PDG2026_STU_U0_profTUV_ge0": b_joint_u0_profT,
@@ -497,6 +606,7 @@ def main():
     f_cs_su4 = f_ew_su4 / (2.0 * math.sqrt(2.0))
 
     fisher = _fisher_future_colliders()
+    hh_diag = _hh_simultaneous_shift_diagnostic()
 
     out = {
         "theorem": "T3_multi_coset_global_profile_likelihood_and_future_fisher",
@@ -511,8 +621,10 @@ def main():
             "ATLAS_2608_07332_kV_kF": {"mean": ATLAS_KV_KF["mean"].tolist(), "corr": ATLAS_KV_KF["corr"]},
             "ATLAS_CMS_2602_23991_HH": HH_2026,
         },
+        "hh_simultaneous_shift_and_mchm14_diagnostic": hh_diag,
         "bounds_2026_95CL_1sided": bounds_2026,
         "MCHM5_m_rho_sensitivity": mrho_sens,
+        "SU4_Sp4_f_CS_lower_TeV_singleH": round(bounds_2026["SU4_Sp4"]["singleH_kV_kF"]["f_95_lower_TeV"] / (2.0 * math.sqrt(2.0)), 4),
         "SU4_Sp4_f_CS_lower_TeV_HiggsOnly": round(f_cs_su4, 4),
         "future_collider_fisher_reach": fisher,
     }

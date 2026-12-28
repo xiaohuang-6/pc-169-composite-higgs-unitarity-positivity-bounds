@@ -81,6 +81,15 @@
       "within_tol": true
     },
     {
+      "abs_diff": 1.685e-15,
+      "computed": 8.420016172e-05,
+      "id": "Direct_plus_crossed_rho_pole_alpha4_xi005_3TeV",
+      "printed_or_analytic": 8.4200161718e-05,
+      "source": "First-principles direct+crossed vector pole matching to L_4, L_5 and LRV sum rule",
+      "tol": 1e-12,
+      "within_tol": true
+    },
+    {
       "abs_diff": 0.001402,
       "computed": [
         -0.0715,
@@ -113,10 +122,19 @@
     {
       "abs_diff": 2e-06,
       "computed": 0.135,
-      "id": "ATLAS_CMS_2602_23991_kappa2V_xi_bound_2sided",
+      "id": "ATLAS_CMS_2602_23991_kappa2V_xi_bound_2sided_fixed_kV1_proxy",
       "printed_or_analytic": 0.135,
-      "source": "arXiv:2602.23991v3 (PRL 137 (2026) 131803), Table 1 p. 9 (0.73 < kappa_2V < 1.3)",
+      "source": "arXiv:2602.23991v3 (PRL 137 (2026) 131803), Table 1 p. 9 (0.73 < kappa_2V < 1.3; fixed other kappa)",
       "tol": 0.005,
+      "within_tol": true
+    },
+    {
+      "abs_diff": 0,
+      "computed": "(-32*y1/(5*y4) + 11/2 - 3*y9/y4)/(-8*y1/(5*y4) + 1)",
+      "id": "MCHM14_1308_0559_Eq21_Delta_g_top",
+      "printed_or_analytic": "(11/2)*(1-(64/55)*y1/y4-(6/11)*y9/y4)/(1-(8/5)*y1/y4)",
+      "source": "arXiv:1308.0559v2 Eq. (21) & Table I p. 5 (top-sector hgg only)",
+      "tol": 0,
       "within_tol": true
     },
     {
@@ -165,10 +183,19 @@
       "source": "arXiv:1205.5803v2 Table 1 rescaled to arXiv:2212.11841v3 vs arXiv:2507.05332v1 p. 1",
       "tol": 0.0,
       "within_tol": true
+    },
+    {
+      "abs_diff": 4.3554e-05,
+      "computed": 7.175,
+      "id": "ARS_2507_05332_AppC_MFV_custodial_C2_C5_plateau",
+      "printed_or_analytic": 7.175,
+      "source": "arXiv:2507.05332v1 Appendix C Eqs. (C2), (C5) & Fig. 3 pp. 13-14",
+      "tol": 0.001,
+      "within_tol": true
     }
   ],
-  "checked_by_calculation_count": 14,
-  "checked_by_calculation_passed": 14,
+  "checked_by_calculation_count": 17,
+  "checked_by_calculation_passed": 17,
   "manual_reading_only": [
     {
       "location": "Sec. 1.6.1 p. 54-55; Table 1-4 (Higgs cubic self-coupling reach)",
@@ -201,8 +228,8 @@
       "source": "arXiv:2412.14155v1 (Chakraborty-Chattopadhyay-Gupta)"
     },
     {
-      "location": "Abstract p. 1; Appendix C Eq. (C5)",
-      "note": "Emergent IR flavor symmetry relaxing anarchic PC scale from O(10^2-10^3) TeV to m_* >= 6.6 TeV (95% CL, B_d mixing).",
+      "location": "Abstract p. 1; Appendix C Eqs. (C1)-(C7), (C10)-(C11) & Fig. 3 pp. 13-14",
+      "note": "Emergent IR flavor symmetry: dijet bounds (C2) m_*/(g_* eps_u^2)>=4.8-7.8 TeV and (C3) m_*/(g_* eps_d^2)>=3.0-3.6 TeV, non-custodial B_s->mumu (C4) m_*>=(6.5-8.3)/eps_t TeV, and custodial B_d mixing (C5) m_*>=6.6/(g_* eps_t^2) TeV.",
       "source": "arXiv:2507.05332v1 (Agashe-Ricci-Sundrum)"
     },
     {

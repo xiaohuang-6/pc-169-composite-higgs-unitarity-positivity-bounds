@@ -169,18 +169,18 @@ int main() {
     std::cout << "T1_SO6_LU_XI005_TEV=" << lu_so6_005 << "\n";
 
     // T2: Exact 3D cone for Remmen-Rodd D^4 H^4: C2 >= 0, C1+C2 >= 0, C1+C2+C3 >= 0
-    // Extreme rays: r1=(0,0,1), r2=(1,0,-1), r3=(-1,1,0) -- wait check:
-    // n1=(0,1,0), n2=(1,1,0), n3=(1,1,1) ->
-    // v1 = n2 x n3 = (1,-1,0), v2 = n3 x n1 = (-1,0,1), v3 = n1 x n2 = (0,0,-1)
-    // Flip sign to satisfy n_i . v_j >= 0:
-    //   n1.( -1, 1, 0 ) = 1 >= 0, n2.(-1,1,0)=0, n3.(-1,1,0)=0 -> (-1, 1, 0)!
-    //   n2.(  1, 0,-1 ) = 1 >= 0, n1.(1,0,-1)=0, n3.(1,0,-1)=0 -> (1, 0, -1)!
-    //   n3.(  0, 0, 1 ) = 1 >= 0, n1.(0,0,1)=0, n2.(0,0,1)=0   -> (0, 0, 1)!
     const auto r1 = norm3({-1.0, 1.0, 0.0});
     const auto r2 = norm3({1.0, 0.0, -1.0});
     const auto r3 = norm3({0.0, 0.0, 1.0});
     const double omega = sph_angle(r3, r1, r2) + sph_angle(r1, r2, r3) + sph_angle(r2, r3, r1) - kPi;
+    // Direct + crossed vector pole alpha_4 = -alpha_5 = xi * v^2 / (4 * m_rho^2) at xi=0.05, m_rho=3 TeV
+    const double a4_lrv_005 = 0.05 * (kVewGeV * kVewGeV) / (4.0 * 3000.0 * 3000.0);
+    // Illustrative NW extrapolation at eta = Gamma/m = 0.5: 6 * pi * (v / m_rho)^4
+    const double vr = kVewGeV / 3000.0;
+    const double a4_nw_eta05 = 6.0 * kPi * (vr * vr * vr * vr);
     std::cout << "T2_RR_SPHERE_FRAC=" << omega / (4.0 * kPi) << "\n";
+    std::cout << "T2_ALPHA4_LRV_XI005=" << a4_lrv_005 << "\n";
+    std::cout << "T2_ALPHA4_NW_ETA05=" << a4_nw_eta05 << "\n";
 
     // T3: Joint 2026 bounds for MCHM4 and MCHM5 (m_rho = 3 TeV)
     const double ln_r = std::log((3000.0 / kMhGeV) * (3000.0 / kMhGeV));
@@ -227,12 +227,19 @@ int main() {
     const double f_meg_2026 = (f_ref / std::sqrt(4e-3)) * std::pow(2.4e-12 / 1.5e-13, 0.25);
     const double mstar_epsk = 10.0 / std::sqrt(0.6);
     const double mstar_suv = std::sqrt(4.0 * kPi / 0.045) * (kVewGeV / 1000.0);
+    // ARS 2507.05332 Appendix C (C2+C5 custodial MFV plateau, C2+C4 non-custodial MFV at g_*=3, C5 partial at g_*=3):
+    const double mstar_mfv_cust = std::sqrt(7.8 * 6.6);
+    const double mstar_mfv_nocust_g3 = std::cbrt(7.8 * 8.3 * 8.3 * 3.0);
+    const double mstar_part_cust_g3 = 6.6 / 3.0;
     std::cout << "T4_W95_COMB=" << w95 << "\n";
     std::cout << "T4_MSTAR_LH_COMB_TEV=" << mstar_lh << "\n";
     std::cout << "T4_F_DE_2026_TEV=" << f_de_2026 << "\n";
     std::cout << "T4_F_MEG_2026_TEV=" << f_meg_2026 << "\n";
     std::cout << "T4_MSTAR_EPSK_TEV=" << mstar_epsk << "\n";
     std::cout << "T4_MSTAR_SUV_TEV=" << mstar_suv << "\n";
+    std::cout << "T4_MFV_CUST_MSTAR_TEV=" << mstar_mfv_cust << "\n";
+    std::cout << "T4_MFV_NOCUST_G3_MSTAR_TEV=" << mstar_mfv_nocust_g3 << "\n";
+    std::cout << "T4_PART_CUST_G3_MSTAR_TEV=" << mstar_part_cust_g3 << "\n";
     (void)kMtGeV;
     (void)kMbGeV;
     return 0;

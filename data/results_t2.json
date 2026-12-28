@@ -8,22 +8,24 @@
           "rad": "7.050012e-82"
         },
         "alpha_4_LRV_saturated": {
-          "mid": "0.0001894503639",
-          "rad": "1.023036e-84"
+          "mid": "0.0003789007277",
+          "rad": "2.046071e-84"
         },
-        "alpha_4_broad_PW_cap_eta0p5": {
-          "mid": "0.002164920679",
-          "rad": "2.371272e-83"
+        "alpha_4_finite_width_beta3_BW_full_eta0p5": 0.0061596629762,
+        "alpha_4_finite_width_beta3_BW_window_eta0p5": 0.004114441629,
+        "alpha_4_illustrative_NW_extrap_eta0p5": {
+          "mid": "0.004329841359",
+          "rad": "4.742543e-83"
         },
         "alpha_5_LRV_saturated": {
-          "mid": "-0.0001894503639",
-          "rad": "1.023036e-84"
+          "mid": "-0.0003789007277",
+          "rad": "2.046071e-84"
         },
         "f_GeV": {
           "mid": "778.6149012",
           "rad": "2.952521e-78"
         },
-        "g_rho_implied": {
+        "g_rho_pipi_implied": {
           "mid": "2.568663914",
           "rad": "1.395745e-80"
         },
@@ -36,22 +38,24 @@
           "rad": "1.448051e-81"
         },
         "alpha_4_LRV_saturated": {
-          "mid": "8.420016172e-05",
-          "rad": "4.689813e-85"
+          "mid": "0.0001684003234",
+          "rad": "9.379626e-85"
         },
-        "alpha_4_broad_PW_cap_eta0p5": {
-          "mid": "0.0004276386527",
-          "rad": "5.331235e-84"
+        "alpha_4_finite_width_beta3_BW_full_eta0p5": 0.0013313046682,
+        "alpha_4_finite_width_beta3_BW_window_eta0p5": 0.00081442846942,
+        "alpha_4_illustrative_NW_extrap_eta0p5": {
+          "mid": "0.0008552773055",
+          "rad": "1.066247e-83"
         },
         "alpha_5_LRV_saturated": {
-          "mid": "-8.420016172e-05",
-          "rad": "4.689813e-85"
+          "mid": "-0.0001684003234",
+          "rad": "9.379626e-85"
         },
         "f_GeV": {
           "mid": "778.6149012",
           "rad": "2.952521e-78"
         },
-        "g_rho_implied": {
+        "g_rho_pipi_implied": {
           "mid": "3.852995872",
           "rad": "1.882773e-80"
         },
@@ -64,22 +68,24 @@
           "rad": "7.771296e-82"
         },
         "alpha_4_LRV_saturated": {
-          "mid": "4.210008086e-05",
-          "rad": "2.344907e-85"
+          "mid": "8.420016172e-05",
+          "rad": "4.689813e-85"
         },
-        "alpha_4_broad_PW_cap_eta0p5": {
-          "mid": "0.0004276386527",
-          "rad": "5.331235e-84"
+        "alpha_4_finite_width_beta3_BW_full_eta0p5": 0.0013313046682,
+        "alpha_4_finite_width_beta3_BW_window_eta0p5": 0.00081442846942,
+        "alpha_4_illustrative_NW_extrap_eta0p5": {
+          "mid": "0.0008552773055",
+          "rad": "1.066247e-83"
         },
         "alpha_5_LRV_saturated": {
-          "mid": "-4.210008086e-05",
-          "rad": "2.344907e-85"
+          "mid": "-8.420016172e-05",
+          "rad": "4.689813e-85"
         },
         "f_GeV": {
           "mid": "1101.127753",
           "rad": "4.270270e-78"
         },
-        "g_rho_implied": {
+        "g_rho_pipi_implied": {
           "mid": "2.724479509",
           "rad": "1.478281e-80"
         },
@@ -92,22 +98,24 @@
           "rad": "2.392236e-81"
         },
         "alpha_4_LRV_saturated": {
-          "mid": "1.515602911e-05",
-          "rad": "7.733874e-86"
+          "mid": "3.031205822e-05",
+          "rad": "1.546775e-85"
         },
-        "alpha_4_broad_PW_cap_eta0p5": {
-          "mid": "5.542196939e-05",
-          "rad": "6.354757e-85"
+        "alpha_4_finite_width_beta3_BW_full_eta0p5": 0.00019092302832,
+        "alpha_4_finite_width_beta3_BW_window_eta0p5": 0.00010566205008,
+        "alpha_4_illustrative_NW_extrap_eta0p5": {
+          "mid": "0.0001108439388",
+          "rad": "1.270951e-84"
         },
         "alpha_5_LRV_saturated": {
-          "mid": "-1.515602911e-05",
-          "rad": "7.733874e-86"
+          "mid": "-3.031205822e-05",
+          "rad": "1.546775e-85"
         },
         "f_GeV": {
           "mid": "1101.127753",
           "rad": "4.270270e-78"
         },
-        "g_rho_implied": {
+        "g_rho_pipi_implied": {
           "mid": "4.540799181",
           "rad": "2.604364e-80"
         },
@@ -120,22 +128,24 @@
           "rad": "8.932958e-82"
         },
         "alpha_4_LRV_saturated": {
-          "mid": "6.062411644e-06",
-          "rad": "3.470510e-86"
+          "mid": "1.212482329e-05",
+          "rad": "6.941020e-86"
         },
-        "alpha_4_broad_PW_cap_eta0p5": {
-          "mid": "5.542196939e-05",
-          "rad": "6.354757e-85"
+        "alpha_4_finite_width_beta3_BW_full_eta0p5": 0.00019092302832,
+        "alpha_4_finite_width_beta3_BW_window_eta0p5": 0.00010566205008,
+        "alpha_4_illustrative_NW_extrap_eta0p5": {
+          "mid": "0.0001108439388",
+          "rad": "1.270951e-84"
         },
         "alpha_5_LRV_saturated": {
-          "mid": "-6.062411644e-06",
-          "rad": "3.470510e-86"
+          "mid": "-1.212482329e-05",
+          "rad": "6.941020e-86"
         },
         "f_GeV": {
           "mid": "1741.035847",
           "rad": "6.690027e-78"
         },
-        "g_rho_implied": {
+        "g_rho_pipi_implied": {
           "mid": "2.871853562",
           "rad": "1.525230e-80"
         },
@@ -148,22 +158,24 @@
           "rad": "1.131159e-81"
         },
         "alpha_4_LRV_saturated": {
-          "mid": "1.184064774e-06",
-          "rad": "7.218195e-87"
+          "mid": "2.368129548e-06",
+          "rad": "1.443639e-86"
         },
-        "alpha_4_broad_PW_cap_eta0p5": {
-          "mid": "8.456721404e-06",
-          "rad": "9.262780e-86"
+        "alpha_4_finite_width_beta3_BW_full_eta0p5": 3.1686880258e-05,
+        "alpha_4_finite_width_beta3_BW_window_eta0p5": 1.6128598245e-05,
+        "alpha_4_illustrative_NW_extrap_eta0p5": {
+          "mid": "1.691344281e-05",
+          "rad": "1.852556e-85"
         },
         "alpha_5_LRV_saturated": {
-          "mid": "-1.184064774e-06",
-          "rad": "7.218195e-87"
+          "mid": "-2.368129548e-06",
+          "rad": "1.443639e-86"
         },
         "f_GeV": {
           "mid": "2462.196508",
           "rad": "9.381878e-78"
         },
-        "g_rho_implied": {
+        "g_rho_pipi_implied": {
           "mid": "3.249131405",
           "rad": "1.659746e-80"
         },
@@ -171,7 +183,33 @@
         "xi": 0.01
       }
     ],
-    "exact_single_rho_relation": "alpha_4 = -alpha_5 = xi * v^2 / (8 * m_rho^2) = (v/f)^4 / (8 * g_rho^2)"
+    "direct_and_crossed_pole_verified": true,
+    "exact_single_rho_relation": "alpha_4 = -alpha_5 = g_{rho pi pi}^2 * v^4 / (4 * m_rho^4) = xi * v^2 / (4 * m_rho^2) = xi^2 / (4 * g_{rho pi pi}^2)",
+    "finite_width_beta3_BW_eta0p5_3TeV": {
+      "LRV_1ma2_BW_beta3_full": 0.43114431517,
+      "LRV_1ma2_NW": 0.50788341021,
+      "alpha_4_BW_beta3_full": 0.0013313046682,
+      "alpha_4_BW_beta3_window_half_to_2m": 0.00081442846942,
+      "alpha_4_NW_extrap": 0.00085527730548,
+      "eta_Gamma_over_m": 0.5,
+      "m_rho_GeV": 3000.0,
+      "ratio_BW_full_to_NW": 1.556577,
+      "ratio_BW_window_to_NW": 0.952239,
+      "ratio_LRV_BW_to_NW": 0.848904
+    },
+    "finite_width_convergence_check_eta0p01_3TeV": {
+      "LRV_1ma2_BW_beta3_full": 0.010124608366,
+      "LRV_1ma2_NW": 0.010157668204,
+      "alpha_4_BW_beta3_full": 1.7297416547e-05,
+      "alpha_4_BW_beta3_window_half_to_2m": 1.7089159276e-05,
+      "alpha_4_NW_extrap": 1.710554611e-05,
+      "eta_Gamma_over_m": 0.01,
+      "m_rho_GeV": 3000.0,
+      "ratio_BW_full_to_NW": 1.011217,
+      "ratio_BW_window_to_NW": 0.999042,
+      "ratio_LRV_BW_to_NW": 0.996745
+    },
+    "width_comparison_note": "Illustrative comparison at Gamma/m = 0.5: the narrow-width extrapolation 6*pi*(v/m_rho)^4 = 8.553e-4 at m_rho=3 TeV breaks the narrow-width approximation; a finite-width beta^3 running-width Breit-Wigner dispersion integral shifts alpha_4 to 1.331e-3 (full [4 m_W^2, inf), 1.557x NW; LRV integral 0.849x NW) and 8.144e-4 ([m_rho/2, 2 m_rho] window, 0.952x NW). Constant-width BW lacks threshold suppression at s << m_rho^2 and is unphysical in the IR."
   },
   "isospin_crossing_algebra": {
     "C_st": [

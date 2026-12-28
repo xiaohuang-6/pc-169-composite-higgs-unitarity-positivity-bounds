@@ -78,12 +78,14 @@
     }
   },
   "SU4_Sp4_f_CS_lower_TeV_HiggsOnly": 0.3207,
+  "SU4_Sp4_f_CS_lower_TeV_singleH": 0.2851,
   "bounds_2026_95CL_1sided": {
     "MCHM10": {
       "HH_k2V_only_2sided_95CL": {
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -92,6 +94,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7446,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 9.147,
         "xi_95_upper": 0.109331,
         "xi_best": 0.0
@@ -100,6 +103,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 1.326056,
         "f_95_lower_TeV": 0.9411,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.608,
         "xi_95_upper": 0.068455,
         "xi_best": 0.0274
@@ -108,6 +112,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.912689,
         "f_95_lower_TeV": 1.8969,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 59.354,
         "xi_95_upper": 0.016848,
         "xi_best": 0.0
@@ -116,6 +121,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 2.631356,
         "f_95_lower_TeV": 0.953,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.981,
         "xi_95_upper": 0.06675,
         "xi_best": 0.0256
@@ -124,6 +130,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.87313,
         "f_95_lower_TeV": 1.9181,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 60.688,
         "xi_95_upper": 0.016478,
         "xi_best": 0.0
@@ -132,9 +139,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 0.702509,
         "f_95_lower_TeV": 0.8942,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 13.19,
         "xi_95_upper": 0.075816,
         "xi_best": 0.0325
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.522437,
+        "f_95_lower_TeV": 1.8723,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 57.825,
+        "xi_95_upper": 0.017294,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 2.034479,
+        "f_95_lower_TeV": 0.9058,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 13.534,
+        "xi_95_upper": 0.073889,
+        "xi_best": 0.0304
       }
     },
     "MCHM14_14_y1dom": {
@@ -142,6 +168,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -150,6 +177,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7446,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 9.147,
         "xi_95_upper": 0.109331,
         "xi_best": 0.0
@@ -158,6 +186,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 0.588207,
         "f_95_lower_TeV": 1.4105,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 32.819,
         "xi_95_upper": 0.030471,
         "xi_best": 0.0142
@@ -166,6 +195,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.827559,
         "f_95_lower_TeV": 1.7746,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 51.946,
         "xi_95_upper": 0.019251,
         "xi_best": 0.0029
@@ -174,6 +204,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 1.826719,
         "f_95_lower_TeV": 1.4167,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 33.105,
         "xi_95_upper": 0.030207,
         "xi_best": 0.0139
@@ -182,6 +213,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.801237,
         "f_95_lower_TeV": 1.7844,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 52.52,
         "xi_95_upper": 0.01904,
         "xi_best": 0.0027
@@ -190,9 +222,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 0.13305,
         "f_95_lower_TeV": 1.398,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14",
         "minimal_tuning_inv_xi": 32.238,
         "xi_95_upper": 0.031019,
         "xi_best": 0.0146
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.431084,
+        "f_95_lower_TeV": 1.7607,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH",
+        "minimal_tuning_inv_xi": 51.138,
+        "xi_95_upper": 0.019555,
+        "xi_best": 0.003
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 1.373513,
+        "f_95_lower_TeV": 1.4041,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH",
+        "minimal_tuning_inv_xi": 32.521,
+        "xi_95_upper": 0.03075,
+        "xi_best": 0.0143
       }
     },
     "MCHM14_14_y4dom": {
@@ -200,6 +251,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -208,6 +260,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7446,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 9.147,
         "xi_95_upper": 0.109331,
         "xi_best": 0.0
@@ -216,6 +269,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 0.509374,
         "f_95_lower_TeV": 1.6539,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 45.121,
         "xi_95_upper": 0.022162,
         "xi_best": 0.0104
@@ -224,6 +278,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.536292,
         "f_95_lower_TeV": 1.9216,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 60.908,
         "xi_95_upper": 0.016418,
         "xi_best": 0.0045
@@ -232,6 +287,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 1.728426,
         "f_95_lower_TeV": 1.659,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 45.399,
         "xi_95_upper": 0.022027,
         "xi_best": 0.0103
@@ -240,6 +296,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.517614,
         "f_95_lower_TeV": 1.9282,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 61.326,
         "xi_95_upper": 0.016306,
         "xi_best": 0.0044
@@ -248,9 +305,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 0.080358,
         "f_95_lower_TeV": 1.6459,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14",
         "minimal_tuning_inv_xi": 44.685,
         "xi_95_upper": 0.022379,
         "xi_best": 0.0106
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.134994,
+        "f_95_lower_TeV": 1.9127,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH",
+        "minimal_tuning_inv_xi": 60.345,
+        "xi_95_upper": 0.016571,
+        "xi_best": 0.0046
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 1.300205,
+        "f_95_lower_TeV": 1.651,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH",
+        "minimal_tuning_inv_xi": 44.96,
+        "xi_95_upper": 0.022242,
+        "xi_best": 0.0104
       }
     },
     "MCHM14_5L14R_y1_0": {
@@ -258,6 +334,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -266,6 +343,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7446,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 9.147,
         "xi_95_upper": 0.109331,
         "xi_best": 0.0
@@ -274,6 +352,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 0.823157,
         "f_95_lower_TeV": 1.1298,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 21.054,
         "xi_95_upper": 0.047498,
         "xi_best": 0.0211
@@ -282,6 +361,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.912689,
         "f_95_lower_TeV": 1.7543,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 50.764,
         "xi_95_upper": 0.019699,
         "xi_best": 0.0
@@ -290,6 +370,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 2.097403,
         "f_95_lower_TeV": 1.1382,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 21.369,
         "xi_95_upper": 0.046796,
         "xi_best": 0.0204
@@ -298,6 +379,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.87313,
         "f_95_lower_TeV": 1.7715,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy_and_universal_kF_MCHM14",
         "minimal_tuning_inv_xi": 51.764,
         "xi_95_upper": 0.019318,
         "xi_best": 0.0
@@ -306,9 +388,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 0.298098,
         "f_95_lower_TeV": 1.1051,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14",
         "minimal_tuning_inv_xi": 20.144,
         "xi_95_upper": 0.049643,
         "xi_best": 0.0228
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.522437,
+        "f_95_lower_TeV": 1.7318,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH",
+        "minimal_tuning_inv_xi": 49.473,
+        "xi_95_upper": 0.020213,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 1.581269,
+        "f_95_lower_TeV": 1.1134,
+        "interpretation": "illustrative_universal_kappaF_sensitivity_MCHM14_no_HH",
+        "minimal_tuning_inv_xi": 20.447,
+        "xi_95_upper": 0.048906,
+        "xi_best": 0.0219
       }
     },
     "MCHM4": {
@@ -316,6 +417,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -324,6 +426,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7355,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 8.923,
         "xi_95_upper": 0.112066,
         "xi_best": 0.0
@@ -332,6 +435,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 2.40609,
         "f_95_lower_TeV": 0.907,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 13.569,
         "xi_95_upper": 0.073698,
         "xi_best": 0.0074
@@ -340,6 +444,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.912689,
         "f_95_lower_TeV": 2.1806,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 78.436,
         "xi_95_upper": 0.012749,
         "xi_best": 0.0
@@ -348,6 +453,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 3.598367,
         "f_95_lower_TeV": 0.9357,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.442,
         "xi_95_upper": 0.069241,
         "xi_best": 0.0031
@@ -356,6 +462,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.87313,
         "f_95_lower_TeV": 2.202,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 79.984,
         "xi_95_upper": 0.012503,
         "xi_best": 0.0
@@ -364,9 +471,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 1.992519,
         "f_95_lower_TeV": 0.8065,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 10.73,
         "xi_95_upper": 0.093194,
         "xi_best": 0.012
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.522437,
+        "f_95_lower_TeV": 2.1653,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 77.341,
+        "xi_95_upper": 0.01293,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 3.202616,
+        "f_95_lower_TeV": 0.8375,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 11.571,
+        "xi_95_upper": 0.086425,
+        "xi_best": 0.0053
       }
     },
     "MCHM5": {
@@ -374,6 +500,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -382,6 +509,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7446,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 9.147,
         "xi_95_upper": 0.109331,
         "xi_best": 0.0
@@ -390,6 +518,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 1.326056,
         "f_95_lower_TeV": 0.9411,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.608,
         "xi_95_upper": 0.068455,
         "xi_best": 0.0274
@@ -398,6 +527,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.912689,
         "f_95_lower_TeV": 1.8969,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 59.354,
         "xi_95_upper": 0.016848,
         "xi_best": 0.0
@@ -406,6 +536,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 2.631356,
         "f_95_lower_TeV": 0.953,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.981,
         "xi_95_upper": 0.06675,
         "xi_best": 0.0256
@@ -414,6 +545,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.87313,
         "f_95_lower_TeV": 1.9181,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 60.688,
         "xi_95_upper": 0.016478,
         "xi_best": 0.0
@@ -422,9 +554,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 0.702509,
         "f_95_lower_TeV": 0.8942,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 13.19,
         "xi_95_upper": 0.075816,
         "xi_best": 0.0325
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.522437,
+        "f_95_lower_TeV": 1.8723,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 57.825,
+        "xi_95_upper": 0.017294,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 2.034479,
+        "f_95_lower_TeV": 0.9058,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 13.534,
+        "xi_95_upper": 0.073889,
+        "xi_best": 0.0304
       }
     },
     "SO6_SO5_a0": {
@@ -432,6 +583,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -440,6 +592,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7446,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 9.147,
         "xi_95_upper": 0.109331,
         "xi_best": 0.0
@@ -448,6 +601,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 1.326056,
         "f_95_lower_TeV": 0.9411,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.608,
         "xi_95_upper": 0.068455,
         "xi_best": 0.0274
@@ -456,6 +610,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.912689,
         "f_95_lower_TeV": 1.8969,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 59.354,
         "xi_95_upper": 0.016848,
         "xi_best": 0.0
@@ -464,6 +619,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 2.631356,
         "f_95_lower_TeV": 0.953,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.981,
         "xi_95_upper": 0.06675,
         "xi_best": 0.0256
@@ -472,6 +628,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.87313,
         "f_95_lower_TeV": 1.9181,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 60.688,
         "xi_95_upper": 0.016478,
         "xi_best": 0.0
@@ -480,9 +637,28 @@
         "chi2_SM": 2.048391,
         "chi2_min": 0.702509,
         "f_95_lower_TeV": 0.8942,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 13.19,
         "xi_95_upper": 0.075816,
         "xi_best": 0.0325
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.522437,
+        "f_95_lower_TeV": 1.8723,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 57.825,
+        "xi_95_upper": 0.017294,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 2.034479,
+        "f_95_lower_TeV": 0.9058,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 13.534,
+        "xi_95_upper": 0.073889,
+        "xi_best": 0.0304
       }
     },
     "SO6_SO5_sa2_0p05": {
@@ -490,6 +666,7 @@
         "chi2_SM": 0.131742,
         "chi2_min": 0.131742,
         "f_95_lower_TeV": 0.7255,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 8.683,
         "xi_95_upper": 0.115172,
         "xi_best": 0.0
@@ -498,6 +675,7 @@
         "chi2_SM": 0.547088,
         "chi2_min": 0.547088,
         "f_95_lower_TeV": 0.8199,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 11.089,
         "xi_95_upper": 0.090176,
         "xi_best": 0.0
@@ -506,6 +684,7 @@
         "chi2_SM": 3.119452,
         "chi2_min": 3.054179,
         "f_95_lower_TeV": 1.1,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 19.957,
         "xi_95_upper": 0.050107,
         "xi_best": 0.0069
@@ -514,6 +693,7 @@
         "chi2_SM": 16.593498,
         "chi2_min": 16.593498,
         "f_95_lower_TeV": 2.1799,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 78.381,
         "xi_95_upper": 0.012758,
         "xi_best": 0.0
@@ -522,6 +702,7 @@
         "chi2_SM": 4.284855,
         "chi2_min": 4.250229,
         "f_95_lower_TeV": 1.1204,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 20.704,
         "xi_95_upper": 0.048299,
         "xi_best": 0.005
@@ -530,6 +711,7 @@
         "chi2_SM": 17.553939,
         "chi2_min": 17.553939,
         "f_95_lower_TeV": 2.2004,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 79.864,
         "xi_95_upper": 0.012521,
         "xi_best": 0.0
@@ -538,9 +720,28 @@
         "chi2_SM": 2.572364,
         "chi2_min": 2.372389,
         "f_95_lower_TeV": 1.0154,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 17.009,
         "xi_95_upper": 0.058793,
         "xi_best": 0.013
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 16.04641,
+        "chi2_min": 16.04641,
+        "f_95_lower_TeV": 2.1135,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 73.684,
+        "xi_95_upper": 0.013571,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.737767,
+        "chi2_min": 3.599432,
+        "f_95_lower_TeV": 1.0337,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 17.624,
+        "xi_95_upper": 0.05674,
+        "xi_best": 0.0108
       }
     },
     "SO6_SO5_sa2_0p10": {
@@ -548,6 +749,7 @@
         "chi2_SM": 0.526968,
         "chi2_min": 0.526968,
         "f_95_lower_TeV": 0.7829,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 10.111,
         "xi_95_upper": 0.098905,
         "xi_best": 0.0
@@ -556,6 +758,7 @@
         "chi2_SM": 0.968892,
         "chi2_min": 0.968892,
         "f_95_lower_TeV": 0.8977,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 13.292,
         "xi_95_upper": 0.075233,
         "xi_best": 0.0
@@ -564,6 +767,7 @@
         "chi2_SM": 6.151029,
         "chi2_min": 6.151029,
         "f_95_lower_TeV": 1.3704,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 30.976,
         "xi_95_upper": 0.032283,
         "xi_best": 0.0
@@ -572,6 +776,7 @@
         "chi2_SM": 19.625074,
         "chi2_min": 19.625074,
         "f_95_lower_TeV": 2.4312,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 97.497,
         "xi_95_upper": 0.010257,
         "xi_best": 0.0
@@ -580,6 +785,7 @@
         "chi2_SM": 7.316432,
         "chi2_min": 7.316432,
         "f_95_lower_TeV": 1.3982,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 32.246,
         "xi_95_upper": 0.031012,
         "xi_best": 0.0
@@ -588,6 +794,7 @@
         "chi2_SM": 20.585516,
         "chi2_min": 20.585516,
         "f_95_lower_TeV": 2.4506,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 99.063,
         "xi_95_upper": 0.010095,
         "xi_best": 0.0
@@ -596,8 +803,27 @@
         "chi2_SM": 5.182137,
         "chi2_min": 5.182137,
         "f_95_lower_TeV": 1.2228,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 24.665,
         "xi_95_upper": 0.040544,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 18.656182,
+        "chi2_min": 18.656182,
+        "f_95_lower_TeV": 2.3292,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 89.488,
+        "xi_95_upper": 0.011175,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 6.34754,
+        "chi2_min": 6.34754,
+        "f_95_lower_TeV": 1.2504,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 25.792,
+        "xi_95_upper": 0.038772,
         "xi_best": 0.0
       }
     },
@@ -606,6 +832,7 @@
         "chi2_SM": 0.0,
         "chi2_min": 0.0,
         "f_95_lower_TeV": 0.6701,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 7.408,
         "xi_95_upper": 0.134998,
         "xi_best": 0.0
@@ -614,6 +841,7 @@
         "chi2_SM": 0.390252,
         "chi2_min": 0.390252,
         "f_95_lower_TeV": 0.7355,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 8.923,
         "xi_95_upper": 0.112066,
         "xi_best": 0.0
@@ -622,6 +850,7 @@
         "chi2_SM": 2.438643,
         "chi2_min": 2.40609,
         "f_95_lower_TeV": 0.907,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 13.569,
         "xi_95_upper": 0.073698,
         "xi_best": 0.0074
@@ -630,6 +859,7 @@
         "chi2_SM": 15.912689,
         "chi2_min": 15.912689,
         "f_95_lower_TeV": 2.1806,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 78.436,
         "xi_95_upper": 0.012749,
         "xi_best": 0.0
@@ -638,6 +868,7 @@
         "chi2_SM": 3.604046,
         "chi2_min": 3.598367,
         "f_95_lower_TeV": 0.9357,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 14.442,
         "xi_95_upper": 0.069241,
         "xi_best": 0.0031
@@ -646,6 +877,7 @@
         "chi2_SM": 16.87313,
         "chi2_min": 16.87313,
         "f_95_lower_TeV": 2.202,
+        "interpretation": "illustrative_sensitivity_fixed_other_kappa_HH_proxy",
         "minimal_tuning_inv_xi": 79.984,
         "xi_95_upper": 0.012503,
         "xi_best": 0.0
@@ -654,16 +886,98 @@
         "chi2_SM": 2.048391,
         "chi2_min": 1.992519,
         "f_95_lower_TeV": 0.8065,
+        "interpretation": "simultaneous_kV_kF_fit_universal_fermion_embedding",
         "minimal_tuning_inv_xi": 10.73,
         "xi_95_upper": 0.093194,
         "xi_best": 0.012
+      },
+      "singleH_plus_PDG2026_STU_U0_noTUV": {
+        "chi2_SM": 15.522437,
+        "chi2_min": 15.522437,
+        "f_95_lower_TeV": 2.1653,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_noTUV_no_HH",
+        "minimal_tuning_inv_xi": 77.341,
+        "xi_95_upper": 0.01293,
+        "xi_best": 0.0
+      },
+      "singleH_plus_PDG2026_STU_U0_profTUV_ge0": {
+        "chi2_SM": 3.213795,
+        "chi2_min": 3.202616,
+        "f_95_lower_TeV": 0.8375,
+        "interpretation": "simultaneous_kV_kF_plus_PDG2026_STU_U0_profTUV_no_HH",
+        "minimal_tuning_inv_xi": 11.571,
+        "xi_95_upper": 0.086425,
+        "xi_best": 0.0053
       }
     }
   },
   "future_collider_fisher_reach": {
     "CLIC_3000": {
       "models": {
-        "MCHM14_y4dom": {
+        "MCHM14_5L14R_kg_only": {
+          "Fisher_I_xi": 331308.8211,
+          "channel_weight_fraction": {
+            "kW": 0.62362,
+            "kZ": 0.14264,
+            "kg": 0.2329,
+            "klam": 0.00084
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 4.6059,
+          "f_95_2sided_TeV": 4.2195,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001737,
+          "xi_95_1sided": 0.002858,
+          "xi_95_2sided": 0.003405
+        },
+        "MCHM14_y1dom_kg_only": {
+          "Fisher_I_xi": 451679.1914,
+          "channel_weight_fraction": {
+            "kW": 0.45743,
+            "kZ": 0.10463,
+            "kg": 0.43733,
+            "klam": 0.00061
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 4.977,
+          "f_95_2sided_TeV": 4.5594,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001488,
+          "xi_95_1sided": 0.002447,
+          "xi_95_2sided": 0.002916
+        },
+        "MCHM14_y4dom_kg_only": {
+          "Fisher_I_xi": 627605.1174,
+          "channel_weight_fraction": {
+            "kW": 0.32921,
+            "kZ": 0.0753,
+            "kg": 0.59505,
+            "klam": 0.00044
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 5.4036,
+          "f_95_2sided_TeV": 4.9502,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001262,
+          "xi_95_1sided": 0.002076,
+          "xi_95_2sided": 0.002474
+        },
+        "MCHM14_y4dom_universal_kF_toy": {
           "Fisher_I_xi": 2895910.6006,
           "channel_weight_fraction": {
             "kW": 0.07135,
@@ -673,8 +987,17 @@
             "kt": 0.01433,
             "ktau": 0.13489
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 7.9196,
           "f_95_2sided_TeV": 7.2551,
+          "interpretation": "illustrative_unjustified_universal_kF_toy_only",
           "sigma_xi": 0.000588,
           "xi_95_1sided": 0.000967,
           "xi_95_2sided": 0.001152
@@ -689,8 +1012,17 @@
             "kt": 0.00124,
             "ktau": 0.01171
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 4.3993,
           "f_95_2sided_TeV": 4.0302,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.001904,
           "xi_95_1sided": 0.003132,
           "xi_95_2sided": 0.003733
@@ -705,8 +1037,17 @@
             "kt": 0.00685,
             "ktau": 0.06447
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 4.9741,
           "f_95_2sided_TeV": 4.5568,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.00149,
           "xi_95_1sided": 0.00245,
           "xi_95_2sided": 0.00292
@@ -716,7 +1057,70 @@
     },
     "FCC_ee_240_365": {
       "models": {
-        "MCHM14_y4dom": {
+        "MCHM14_5L14R_kg_only": {
+          "Fisher_I_xi": 162565.0749,
+          "channel_weight_fraction": {
+            "kW": 0.08317,
+            "kZ": 0.53213,
+            "kg": 0.38446,
+            "klam": 0.00024
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 3.8549,
+          "f_95_2sided_TeV": 3.5315,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.00248,
+          "xi_95_1sided": 0.00408,
+          "xi_95_2sided": 0.004861
+        },
+        "MCHM14_y1dom_kg_only": {
+          "Fisher_I_xi": 260065.0749,
+          "channel_weight_fraction": {
+            "kW": 0.05199,
+            "kZ": 0.33263,
+            "kg": 0.61523,
+            "klam": 0.00015
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 4.3354,
+          "f_95_2sided_TeV": 3.9716,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001961,
+          "xi_95_1sided": 0.003225,
+          "xi_95_2sided": 0.003843
+        },
+        "MCHM14_y4dom_kg_only": {
+          "Fisher_I_xi": 402565.0749,
+          "channel_weight_fraction": {
+            "kW": 0.03359,
+            "kZ": 0.21488,
+            "kg": 0.75143,
+            "klam": 0.0001
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 4.8358,
+          "f_95_2sided_TeV": 4.43,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001576,
+          "xi_95_1sided": 0.002592,
+          "xi_95_2sided": 0.003089
+        },
+        "MCHM14_y4dom_universal_kF_toy": {
           "Fisher_I_xi": 1369361.0259,
           "channel_weight_fraction": {
             "kW": 0.00987,
@@ -726,8 +1130,17 @@
             "kt": 0.02029,
             "ktau": 0.41454
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 6.5673,
           "f_95_2sided_TeV": 6.0163,
+          "interpretation": "illustrative_unjustified_universal_kF_toy_only",
           "sigma_xi": 0.000855,
           "xi_95_1sided": 0.001406,
           "xi_95_2sided": 0.001675
@@ -742,8 +1155,17 @@
             "kt": 0.00208,
             "ktau": 0.04245
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 3.5004,
           "f_95_2sided_TeV": 3.2067,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.003008,
           "xi_95_1sided": 0.004948,
           "xi_95_2sided": 0.005896
@@ -758,8 +1180,17 @@
             "kt": 0.01062,
             "ktau": 0.21711
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 4.0316,
           "f_95_2sided_TeV": 3.6933,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.002268,
           "xi_95_1sided": 0.00373,
           "xi_95_2sided": 0.004444
@@ -769,7 +1200,70 @@
     },
     "FCC_ee_eh_hh": {
       "models": {
-        "MCHM14_y4dom": {
+        "MCHM14_5L14R_kg_only": {
+          "Fisher_I_xi": 562187.8109,
+          "channel_weight_fraction": {
+            "kW": 0.22688,
+            "kZ": 0.30881,
+            "kg": 0.46303,
+            "klam": 0.00128
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 5.2569,
+          "f_95_2sided_TeV": 4.8158,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001334,
+          "xi_95_1sided": 0.002194,
+          "xi_95_2sided": 0.002614
+        },
+        "MCHM14_y1dom_kg_only": {
+          "Fisher_I_xi": 968268.6106,
+          "channel_weight_fraction": {
+            "kW": 0.13173,
+            "kZ": 0.1793,
+            "kg": 0.68823,
+            "klam": 0.00074
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 6.0222,
+          "f_95_2sided_TeV": 5.5169,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001016,
+          "xi_95_1sided": 0.001672,
+          "xi_95_2sided": 0.001992
+        },
+        "MCHM14_y4dom_kg_only": {
+          "Fisher_I_xi": 1561771.3178,
+          "channel_weight_fraction": {
+            "kW": 0.08167,
+            "kZ": 0.11116,
+            "kg": 0.80671,
+            "klam": 0.00046
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 6.7868,
+          "f_95_2sided_TeV": 6.2173,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.0008,
+          "xi_95_1sided": 0.001316,
+          "xi_95_2sided": 0.001568
+        },
+        "MCHM14_y4dom_universal_kF_toy": {
           "Fisher_I_xi": 3802899.076,
           "channel_weight_fraction": {
             "kW": 0.03354,
@@ -779,8 +1273,17 @@
             "kt": 0.07954,
             "ktau": 0.41087
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 8.4779,
           "f_95_2sided_TeV": 7.7665,
+          "interpretation": "illustrative_unjustified_universal_kF_toy_only",
           "sigma_xi": 0.000513,
           "xi_95_1sided": 0.000843,
           "xi_95_2sided": 0.001005
@@ -795,8 +1298,17 @@
             "kt": 0.00757,
             "ktau": 0.03911
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 4.602,
           "f_95_2sided_TeV": 4.2158,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.00174,
           "xi_95_1sided": 0.002863,
           "xi_95_2sided": 0.003411
@@ -811,8 +1323,17 @@
             "kt": 0.04002,
             "ktau": 0.20669
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 5.2571,
           "f_95_2sided_TeV": 4.816,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.001334,
           "xi_95_1sided": 0.002194,
           "xi_95_2sided": 0.002614
@@ -822,7 +1343,70 @@
     },
     "HL_LHC": {
       "models": {
-        "MCHM14_y4dom": {
+        "MCHM14_5L14R_kg_only": {
+          "Fisher_I_xi": 13799.9078,
+          "channel_weight_fraction": {
+            "kW": 0.06269,
+            "kZ": 0.08052,
+            "kg": 0.85615,
+            "klam": 0.00065
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 2.0808,
+          "f_95_2sided_TeV": 1.9062,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.008513,
+          "xi_95_1sided": 0.014002,
+          "xi_95_2sided": 0.016684
+        },
+        "MCHM14_y1dom_kg_only": {
+          "Fisher_I_xi": 32230.9097,
+          "channel_weight_fraction": {
+            "kW": 0.02684,
+            "kZ": 0.03447,
+            "kg": 0.93841,
+            "klam": 0.00028
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 2.5723,
+          "f_95_2sided_TeV": 2.3565,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.00557,
+          "xi_95_1sided": 0.009162,
+          "xi_95_2sided": 0.010917
+        },
+        "MCHM14_y4dom_kg_only": {
+          "Fisher_I_xi": 59168.5279,
+          "channel_weight_fraction": {
+            "kW": 0.01462,
+            "kZ": 0.01878,
+            "kg": 0.96645,
+            "klam": 0.00015
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 2.9942,
+          "f_95_2sided_TeV": 2.743,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.004111,
+          "xi_95_1sided": 0.006762,
+          "xi_95_2sided": 0.008058
+        },
+        "MCHM14_y4dom_universal_kF_toy": {
           "Fisher_I_xi": 136899.004,
           "channel_weight_fraction": {
             "kW": 0.00632,
@@ -832,8 +1416,17 @@
             "kt": 0.20291,
             "ktau": 0.61209
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 3.6928,
           "f_95_2sided_TeV": 3.383,
+          "interpretation": "illustrative_unjustified_universal_kF_toy_only",
           "sigma_xi": 0.002703,
           "xi_95_1sided": 0.004446,
           "xi_95_2sided": 0.005297
@@ -848,8 +1441,17 @@
             "kt": 0.07424,
             "ktau": 0.22396
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 1.4316,
           "f_95_2sided_TeV": 1.3115,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.017983,
           "xi_95_1sided": 0.02958,
           "xi_95_2sided": 0.035247
@@ -864,8 +1466,17 @@
             "kt": 0.17189,
             "ktau": 0.51852
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 2.0102,
           "f_95_2sided_TeV": 1.8415,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.009121,
           "xi_95_1sided": 0.015003,
           "xi_95_2sided": 0.017877
@@ -875,7 +1486,70 @@
     },
     "ILC_500": {
       "models": {
-        "MCHM14_y4dom": {
+        "MCHM14_5L14R_kg_only": {
+          "Fisher_I_xi": 143467.5078,
+          "channel_weight_fraction": {
+            "kW": 0.2072,
+            "kZ": 0.32941,
+            "kg": 0.463,
+            "klam": 0.00039
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 3.7363,
+          "f_95_2sided_TeV": 3.4228,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.00264,
+          "xi_95_1sided": 0.004343,
+          "xi_95_2sided": 0.005175
+        },
+        "MCHM14_y1dom_kg_only": {
+          "Fisher_I_xi": 247091.6974,
+          "channel_weight_fraction": {
+            "kW": 0.12031,
+            "kZ": 0.19126,
+            "kg": 0.68821,
+            "klam": 0.00023
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 4.2803,
+          "f_95_2sided_TeV": 3.9211,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.002012,
+          "xi_95_1sided": 0.003309,
+          "xi_95_2sided": 0.003943
+        },
+        "MCHM14_y4dom_kg_only": {
+          "Fisher_I_xi": 398542.4361,
+          "channel_weight_fraction": {
+            "kW": 0.07459,
+            "kZ": 0.11858,
+            "kg": 0.80669,
+            "klam": 0.00014
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 4.8237,
+          "f_95_2sided_TeV": 4.4189,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.001584,
+          "xi_95_1sided": 0.002605,
+          "xi_95_2sided": 0.003105
+        },
+        "MCHM14_y4dom_universal_kF_toy": {
           "Fisher_I_xi": 1599969.5018,
           "channel_weight_fraction": {
             "kW": 0.01858,
@@ -885,8 +1559,17 @@
             "kt": 0.00397,
             "ktau": 0.38585
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 6.8279,
           "f_95_2sided_TeV": 6.255,
+          "interpretation": "illustrative_unjustified_universal_kF_toy_only",
           "sigma_xi": 0.000791,
           "xi_95_1sided": 0.0013,
           "xi_95_2sided": 0.00155
@@ -901,8 +1584,17 @@
             "kt": 0.00059,
             "ktau": 0.05696
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 3.3213,
           "f_95_2sided_TeV": 3.0426,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.003341,
           "xi_95_1sided": 0.005496,
           "xi_95_2sided": 0.006549
@@ -917,8 +1609,17 @@
             "kt": 0.00248,
             "ktau": 0.24127
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 4.0099,
           "f_95_2sided_TeV": 3.6734,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.002292,
           "xi_95_1sided": 0.00377,
           "xi_95_2sided": 0.004493
@@ -928,7 +1629,70 @@
     },
     "LHC_Run2_2026": {
       "models": {
-        "MCHM14_y4dom": {
+        "MCHM14_5L14R_kg_only": {
+          "Fisher_I_xi": 1532.5077,
+          "channel_weight_fraction": {
+            "kW": 0.10196,
+            "kZ": 0.06525,
+            "kg": 0.8323,
+            "klam": 0.00049
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 1.2012,
+          "f_95_2sided_TeV": 1.1004,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.025545,
+          "xi_95_1sided": 0.042017,
+          "xi_95_2sided": 0.050066
+        },
+        "MCHM14_y1dom_kg_only": {
+          "Fisher_I_xi": 3522.3036,
+          "channel_weight_fraction": {
+            "kW": 0.04436,
+            "kZ": 0.02839,
+            "kg": 0.92704,
+            "klam": 0.00021
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 1.479,
+          "f_95_2sided_TeV": 1.3549,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.016849,
+          "xi_95_1sided": 0.027715,
+          "xi_95_2sided": 0.033024
+        },
+        "MCHM14_y4dom_kg_only": {
+          "Fisher_I_xi": 6430.4668,
+          "channel_weight_fraction": {
+            "kW": 0.0243,
+            "kZ": 0.01555,
+            "kg": 0.96003,
+            "klam": 0.00012
+          },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kg",
+            "klam"
+          ],
+          "f_95_1sided_TeV": 1.7192,
+          "f_95_2sided_TeV": 1.5749,
+          "interpretation": "illustrative_diagonal_kg_only_pure_top_hgg_sensitivity",
+          "sigma_xi": 0.01247,
+          "xi_95_1sided": 0.020512,
+          "xi_95_2sided": 0.024441
+        },
+        "MCHM14_y4dom_universal_kF_toy": {
           "Fisher_I_xi": 22011.5758,
           "channel_weight_fraction": {
             "kW": 0.0071,
@@ -938,8 +1702,17 @@
             "kt": 0.45431,
             "ktau": 0.38174
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 2.3384,
           "f_95_2sided_TeV": 2.1422,
+          "interpretation": "illustrative_unjustified_universal_kF_toy_only",
           "sigma_xi": 0.00674,
           "xi_95_1sided": 0.011087,
           "xi_95_2sided": 0.013211
@@ -954,8 +1727,17 @@
             "kt": 0.1895,
             "ktau": 0.15923
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 0.8773,
           "f_95_2sided_TeV": 0.8037,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.047885,
           "xi_95_1sided": 0.078763,
           "xi_95_2sided": 0.093852
@@ -970,15 +1752,61 @@
             "kt": 0.39667,
             "ktau": 0.33331
           },
+          "channels_used": [
+            "kW",
+            "kZ",
+            "kt",
+            "kb",
+            "ktau",
+            "klam"
+          ],
           "f_95_1sided_TeV": 1.2633,
           "f_95_2sided_TeV": 1.1573,
+          "interpretation": "illustrative_diagonal_precision_sensitivity",
           "sigma_xi": 0.023093,
           "xi_95_1sided": 0.037985,
           "xi_95_2sided": 0.045262
         }
       },
-      "source": "arXiv:2608.07332v1 Table 5 (kc=kt) + arXiv:2602.23991v3 Table 1"
+      "source": "arXiv:2608.07332v1 Table 5 (eff. kc=kt: kg=0.99+/-0.07) + arXiv:2602.23991v3 Table 1"
     }
+  },
+  "hh_simultaneous_shift_and_mchm14_diagnostic": {
+    "MCHM14_ATLAS_Table5_kg_only_illustrative": {
+      "14L_14R_y1dom": {
+        "Delta_g_top": 4.0,
+        "f_95_1s_pure_top_hgg_TeV": 1.3921,
+        "f_95_1s_with_fixed_SM_b_loop_TeV": 1.4261,
+        "interpretation": "illustrative_1D_marginal_kg_sensitivity_no_corr_matrix",
+        "xi_95_1s_pure_top_hgg": 0.031285,
+        "xi_95_1s_with_fixed_SM_b_loop": 0.029811
+      },
+      "14L_14R_y4dom": {
+        "Delta_g_top": 5.5,
+        "f_95_1s_pure_top_hgg_TeV": 1.6323,
+        "f_95_1s_with_fixed_SM_b_loop_TeV": 1.6722,
+        "interpretation": "illustrative_1D_marginal_kg_sensitivity_no_corr_matrix",
+        "xi_95_1s_pure_top_hgg": 0.022753,
+        "xi_95_1s_with_fixed_SM_b_loop": 0.021681
+      },
+      "5L_14R_y1_0": {
+        "Delta_g_top": 2.5,
+        "f_95_1s_pure_top_hgg_TeV": 1.1005,
+        "f_95_1s_with_fixed_SM_b_loop_TeV": 1.1274,
+        "interpretation": "illustrative_1D_marginal_kg_sensitivity_no_corr_matrix",
+        "xi_95_1s_pure_top_hgg": 0.050056,
+        "xi_95_1s_with_fixed_SM_b_loop": 0.047697
+      }
+    },
+    "SM_top_loop_Re_At_over_At_plus_Ab": 1.049446,
+    "VBF_HH_high_energy_amplitude_MCHM_kV2_minus_k2V": "xi",
+    "VBF_HH_high_energy_amplitude_fixed_kV1_1_minus_k2V": "2*xi",
+    "k2V_gt_0p73_f_fixed_kV1_TeV": 0.6701,
+    "k2V_gt_0p73_f_highE_contact_simultaneous_kV_TeV": 0.4738,
+    "k2V_gt_0p73_xi_fixed_kV1": 0.135,
+    "k2V_gt_0p73_xi_highE_contact_simultaneous_kV": 0.27,
+    "note": "arXiv:2602.23991v3 Figs. 3 and 4 state 'All other kappa fixed to SM'. In composite Higgs models, kappa_V, kappa_t, kappa_b, kappa_tau, kappa_2V, and kappa_lambda all shift simultaneously with xi: in VBF HH, kappa_V^2 - kappa_2V = xi (half of 1 - kappa_2V = 2 xi), while gg->HH scales as |kappa_t^2 F_box + kappa_t kappa_lambda F_tri|^2 and HH branching ratios shift with kappa_b, kappa_tau, kappa_V, and kappa_t. Hence all HH-combined and joint bounds are labeled illustrative sensitivities.",
+    "ratio_simultaneous_to_fixed_kV1": "1/2"
   },
   "inputs_2026": {
     "ATLAS_2608_07332_kV_kF": {
@@ -1025,6 +1853,9 @@
     "v_EW_GeV": 246.21965079413738
   },
   "symbolic_verifications": {
+    "MCHM14_Delta_g_top_Eq21": "(11/2)*(1 - (64/55)*y1/y4 - (6/11)*y9/y4)/(1 - (8/5)*y1/y4)",
+    "MCHM14_Delta_g_top_y1dom": "4",
+    "MCHM14_Delta_g_top_y4dom": "11/2",
     "MCHM4_kappa_lambda": "sqrt(1 - xi)",
     "MCHM5_MCHM10_kappa_lambda": "(1 - 2*xi)/sqrt(1 - xi)",
     "SO6_SO5_mixed_kappa_2V": "cos(alpha)^2*(1 - 2*xi) - sin(alpha)^2*xi",

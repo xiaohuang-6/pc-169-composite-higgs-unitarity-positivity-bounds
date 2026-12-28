@@ -6,7 +6,7 @@
      unless --skip-manifest is passed (used for double-run determinism checks).
   4. Compiles and runs scripts/crosscheck.cpp with -std=c++17 -O3 -Wall -Wextra -Werror
      and checks numerical agreement against Python data outputs.
-  5. Runs 22 real mathematical, physics, and adversarial manifest/code tamper tests
+  5. Runs 25 real mathematical, physics, and adversarial manifest/code tamper tests
      inside an isolated temporary directory without modifying the repo.
 """
 
@@ -139,12 +139,15 @@ def run_cpp_crosscheck(t1, t2, t3, t4):
 
     # Compare Python vs C++17:
     g005 = [x for x in t1["unitarity_scales"]["grid"] if abs(x["xi"] - 0.05) < 1e-12][0]
+    cap005 = [x for x in t2["finite_cutoff_unitarity_capping"]["benchmark_caps"] if abs(x["xi"] - 0.05) < 1e-12 and abs(x["m_rho_GeV"] - 3000.0) < 1e-9][0]
     pairs = [
         ("T1_LQT_VV_TEV", float(t1["unitarity_scales"]["LQT_higgsless_TeV"]["mid"]), 1e-12),
         ("T1_LQT_MH_GEV", float(t1["unitarity_scales"]["LQT_SM_mH_bound_GeV"]["mid"]), 1e-10),
         ("T1_SO5_LU_XI005_TEV", float(g005["Lambda_U_SO5_coupled_TeV"]["mid"]), 1e-10),
         ("T1_SO6_LU_XI005_TEV", float(g005["Lambda_U_SO6_coupled_TeV"]["mid"]), 1e-10),
         ("T2_RR_SPHERE_FRAC", float(t2["smeft_dim8_and_embedding"]["sphere_fraction_3d_SMEFT"]), 1e-12),
+        ("T2_ALPHA4_LRV_XI005", float(cap005["alpha_4_LRV_saturated"]["mid"]), 1e-12),
+        ("T2_ALPHA4_NW_ETA05", float(cap005["alpha_4_illustrative_NW_extrap_eta0p5"]["mid"]), 1e-11),
         ("T3_MCHM4_JOINT_XI95", float(t3["bounds_2026_95CL_1sided"]["MCHM4"]["joint_Higgs_plus_PDG2026_STU_U0_noTUV"]["xi_95_upper"]), 2e-6),
         ("T3_MCHM4_JOINT_F95_TEV", float(t3["bounds_2026_95CL_1sided"]["MCHM4"]["joint_Higgs_plus_PDG2026_STU_U0_noTUV"]["f_95_lower_TeV"]), 2e-4),
         ("T3_MCHM5_JOINT_XI95", float(t3["bounds_2026_95CL_1sided"]["MCHM5"]["joint_Higgs_plus_PDG2026_STU_U0_noTUV"]["xi_95_upper"]), 2e-6),
@@ -157,6 +160,9 @@ def run_cpp_crosscheck(t1, t2, t3, t4):
         ("T4_F_MEG_2026_TEV", float(t4["flavor_edm_bounds_80dps"]["anarchic_mu_egam_2026_f_TeV"]["mid"]), 1e-7),
         ("T4_MSTAR_EPSK_TEV", float(t4["flavor_edm_bounds_80dps"]["anarchic_epsK_mstar_TeV"]["mid"]), 1e-7),
         ("T4_MSTAR_SUV_TEV", float(t4["gstar_f_wedge"]["mstar_S_UV_TeV"]), 1e-4),
+        ("T4_MFV_CUST_MSTAR_TEV", float(t4["gstar_f_wedge"]["mstar_MFV_cust_plateau_cu7p8_TeV"]), 1e-3),
+        ("T4_MFV_NOCUST_G3_MSTAR_TEV", float(t4["flavor_edm_bounds_80dps"]["tuning_Delta_f2_over_v2"]["ARS_2507_05332_AppendixC_flavor_only"]["gstar_3"]["MFV_noncustodial_C2_C4_cu7p8_cbs8p3"]["mstar_TeV"]), 1e-3),
+        ("T4_PART_CUST_G3_MSTAR_TEV", float(t4["flavor_edm_bounds_80dps"]["tuning_Delta_f2_over_v2"]["ARS_2507_05332_AppendixC_flavor_only"]["gstar_3"]["partial_RH_custodial_C5_epst1"]["mstar_TeV"]), 1e-3),
     ]
     max_rel = 0.0
     for key, py_val, tol in pairs:
@@ -298,13 +304,16 @@ def run_22_tests(t1, t2, t3, t4, audit):
     f_hh = fr["FCC_ee_eh_hh"]["models"]["MCHM5_MCHM10"]["f_95_1sided_TeV"]
     check("T17_future_collider_reach_monotonic", f_lhc < f_hl < f_ee < f_hh, f"{f_lhc} < {f_hl} < {f_ee} < {f_hh}")
 
-    # 18. T4: Anarchic 2026 d_e tuning > 10^4 x LHC Higgs-only tuning; emergent IR rescues TeV scale (< 50)
+    # 18. T4: Anarchic 2026 d_e tuning > 10^4 x LHC single-H tuning; ARS App. C custodial MFV rescues TeV scale (< 100 at g_*=4)
     td = t4["flavor_edm_bounds_80dps"]["tuning_Delta_f2_over_v2"]
+    d_mfv_cust_g4 = td["ARS_2507_05332_AppendixC_flavor_only"]["gstar_4"]["MFV_custodial_C2_C5_cu7p8"]["Delta_flavor_only"]
+    d_part_cust_g4 = td["ARS_2507_05332_AppendixC_flavor_only"]["gstar_4"]["partial_RH_custodial_C5_epst1"]["Delta_flavor_only"]
     check(
-        "T18_anarchic_vs_emergent_tuning_gap",
-        float(td["ratio_anarchic_de_to_LHC_Higgs"]["mid"]) > 1e4
-        and float(td["emergent_IR_at_gstar_4"]["mid"]) < 50.0
-        and float(td["anarchic_d_e_2026"]["mid"]) / float(td["emergent_IR_at_gstar_4"]["mid"]) > 1e4,
+        "T18_anarchic_vs_ARS_AppC_tuning_gap",
+        float(td["ratio_anarchic_de_to_LHC_singleH"]["mid"]) > 1e4
+        and d_mfv_cust_g4 < 100.0
+        and d_part_cust_g4 < 10.0
+        and float(td["anarchic_d_e_2026"]["mid"]) / d_mfv_cust_g4 > 5e3,
     )
 
     # 19. Audit strictly has zero hardcoded 'verified'/'confirmed' keys and all calculation checks pass
@@ -354,7 +363,42 @@ def run_22_tests(t1, t2, t3, t4, audit):
             rejected = True
         check("T22_manifest_tamper_deleted_file_rejected", rejected)
 
-    assert len(passed) == 22, f"Expected 22 tests, ran {len(passed)}: {passed}"
+    # 23. Regression (rev-1 #1): direct + crossed vector poles give alpha_4 = -alpha_5 = 8.420e-5 at xi=0.05, m_rho=3 TeV
+    cap005 = [x for x in t2["finite_cutoff_unitarity_capping"]["benchmark_caps"] if abs(x["xi"] - 0.05) < 1e-12 and abs(x["m_rho_GeV"] - 3000.0) < 1e-9][0]
+    a4_005 = float(cap005["alpha_4_LRV_saturated"]["mid"])
+    a5_005 = float(cap005["alpha_5_LRV_saturated"]["mid"])
+    check(
+        "T23_T2_direct_plus_crossed_rho_pole_exact",
+        t2["finite_cutoff_unitarity_capping"]["direct_and_crossed_pole_verified"] is True
+        and abs(a4_005 - 8.4200161718e-5) < 1e-11
+        and abs(a4_005 + a5_005) < 1e-15,
+        f"a4={a4_005}, a5={a5_005}",
+    )
+
+    # 24. Regression (rev-1 #2): HH fixed-kV=1 factor-of-2 diagnostic & MCHM14 Fisher uses kg_only (not kb/ktau=c_g^(t))
+    hh_d = t3["hh_simultaneous_shift_and_mchm14_diagnostic"]
+    m14_f = t3["future_collider_fisher_reach"]["HL_LHC"]["models"]["MCHM14_y4dom_kg_only"]
+    check(
+        "T24_T3_HH_simultaneous_and_MCHM14_caveat",
+        hh_d["ratio_simultaneous_to_fixed_kV1"] == "1/2"
+        and abs(hh_d["k2V_gt_0p73_xi_highE_contact_simultaneous_kV"] - 0.27) < 1e-6
+        and m14_f["channels_used"] == ["kW", "kZ", "kg", "klam"],
+    )
+
+    # 25. Regression (rev-1 #3): ARS 2507.05332 App. C includes C2/C3 dijet and exact C5 m_* >= 6.6/(g_* eps_t^2)
+    ars = t4["flavor_edm_bounds_80dps"]["ARS_2507_05332_AppendixC_inputs"]
+    sf = t4["gstar_f_wedge"]["survival_fraction_logbox_g1_to_4pi_f0p25_to_10TeV"]
+    check(
+        "T25_T4_ARS_2507_05332_AppC_exact_C2_C5",
+        ars["C2_dijet_uR_TeV_range"] == [4.8, 7.8]
+        and ars["C3_dijet_dR_TeV_range"] == [3.0, 3.6]
+        and ars["C5_formula"] == "m_* >= 6.6 TeV / (g_* * eps_t^2)"
+        and sf["MFV_full_RH_noncustodial_C2_7p8_C4_8p3"] < sf["MFV_full_RH_custodial_C2_7p8_C5"] < sf["universal_only_singleH"]
+        and sf["anarchic_PC_2026"] == 0.0,
+        f"sf={sf}",
+    )
+
+    assert len(passed) == 25, f"Expected 25 tests, ran {len(passed)}: {passed}"
     return passed
 
 

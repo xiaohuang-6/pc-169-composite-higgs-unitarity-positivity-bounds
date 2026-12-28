@@ -133,6 +133,21 @@ def _check_t2_sum_rules_and_positivity(t2):
         "tol": 1e-11,
         "within_tol": bool(diff_sf <= 1e-11),
     })
+    # 4. Direct + crossed vector pole single-rho LRV saturation at xi=0.05, m_rho=3 TeV:
+    #    alpha_4 = -alpha_5 = xi * v^2 / (4 * m_rho^2) = 8.4200161718e-5
+    row005 = [r for r in t2["finite_cutoff_unitarity_capping"]["benchmark_caps"] if abs(r["xi"] - 0.05) < 1e-12 and abs(r["m_rho_GeV"] - 3000.0) < 1e-9][0]
+    a4_got = float(row005["alpha_4_LRV_saturated"]["mid"])
+    a4_ref = 0.05 * (246.21965079413738 ** 2) / (4.0 * 3000.0 ** 2)
+    diff_a4 = abs(a4_got - a4_ref)
+    checks.append({
+        "id": "Direct_plus_crossed_rho_pole_alpha4_xi005_3TeV",
+        "source": "First-principles direct+crossed vector pole matching to L_4, L_5 and LRV sum rule",
+        "printed_or_analytic": float(f"{a4_ref:.10e}"),
+        "computed": float(f"{a4_got:.10e}"),
+        "abs_diff": float(f"{diff_a4:.3e}"),
+        "tol": 1e-12,
+        "within_tol": bool(diff_a4 <= 1e-12),
+    })
     return checks
 
 
@@ -166,17 +181,31 @@ def _check_t3_pdg_and_hh(t3):
         "tol": 0.003,
         "within_tol": bool(max_d_t <= 0.003),
     })
-    # 2. Pure VVHH contact bound from ATLAS+CMS PRL 137 (2026) 131803: kappa_2V > 0.73 (2-sided 95% CL) => xi < 0.135
+    # 2. Pure VVHH contact bound from ATLAS+CMS PRL 137 (2026) 131803: kappa_2V > 0.73 (2-sided 95% CL, fixed kappa_V=1!) => xi < 0.135
     xi_k2v = (1.0 - 0.73) / 2.0
     xi_t3_hh_2s = float(t3["bounds_2026_95CL_1sided"]["MCHM4"]["HH_k2V_only_2sided_95CL"]["xi_95_upper"])
     checks.append({
-        "id": "ATLAS_CMS_2602_23991_kappa2V_xi_bound_2sided",
-        "source": "arXiv:2602.23991v3 (PRL 137 (2026) 131803), Table 1 p. 9 (0.73 < kappa_2V < 1.3)",
+        "id": "ATLAS_CMS_2602_23991_kappa2V_xi_bound_2sided_fixed_kV1_proxy",
+        "source": "arXiv:2602.23991v3 (PRL 137 (2026) 131803), Table 1 p. 9 (0.73 < kappa_2V < 1.3; fixed other kappa)",
         "printed_or_analytic": round(xi_k2v, 4),
         "computed": round(xi_t3_hh_2s, 4),
         "abs_diff": float(f"{abs(xi_t3_hh_2s - xi_k2v):.4e}"),
         "tol": 0.005,
         "within_tol": bool(abs(xi_t3_hh_2s - xi_k2v) <= 0.005),
+    })
+    # 3. MCHM14 Eq. (21) symbolic check (arXiv:1308.0559v2 p. 5: Delta_g^(t) = 11/2 (y4-dom), 4 (y1-dom))
+    y1, y4, y9 = sp.symbols("y1 y4 y9")
+    d14 = sp.sympify(t3["symbolic_verifications"]["MCHM14_Delta_g_top_Eq21"])
+    d14_ref = sp.Rational(11, 2) * (1 - sp.Rational(64, 55) * y1 / y4 - sp.Rational(6, 11) * y9 / y4) / (1 - sp.Rational(8, 5) * y1 / y4)
+    ok_14 = sp.simplify(d14 - d14_ref) == 0
+    checks.append({
+        "id": "MCHM14_1308_0559_Eq21_Delta_g_top",
+        "source": "arXiv:1308.0559v2 Eq. (21) & Table I p. 5 (top-sector hgg only)",
+        "printed_or_analytic": "(11/2)*(1-(64/55)*y1/y4-(6/11)*y9/y4)/(1-(8/5)*y1/y4)",
+        "computed": str(d14),
+        "abs_diff": 0 if ok_14 else 1,
+        "tol": 0,
+        "within_tol": bool(ok_14),
     })
     return checks
 
@@ -230,6 +259,18 @@ def _check_t4_cms_2610_04782(t4):
         "tol": 0.0,
         "within_tol": bool(in_range),
     })
+    # 5. ARS 2507.05332v1 Appendix C (C2+C5 custodial MFV plateau sqrt(7.8*6.6) = 7.175 TeV, matching Fig. 3!)
+    m_plat = float(t4["gstar_f_wedge"]["mstar_MFV_cust_plateau_cu7p8_TeV"])
+    m_ref = math.sqrt(7.8 * 6.6)
+    checks.append({
+        "id": "ARS_2507_05332_AppC_MFV_custodial_C2_C5_plateau",
+        "source": "arXiv:2507.05332v1 Appendix C Eqs. (C2), (C5) & Fig. 3 pp. 13-14",
+        "printed_or_analytic": round(m_ref, 4),
+        "computed": round(m_plat, 4),
+        "abs_diff": float(f"{abs(m_plat - m_ref):.4e}"),
+        "tol": 1e-3,
+        "within_tol": bool(abs(m_plat - m_ref) <= 1e-3),
+    })
     return checks
 
 
@@ -280,8 +321,8 @@ def main():
         },
         {
             "source": "arXiv:2507.05332v1 (Agashe-Ricci-Sundrum)",
-            "location": "Abstract p. 1; Appendix C Eq. (C5)",
-            "note": "Emergent IR flavor symmetry relaxing anarchic PC scale from O(10^2-10^3) TeV to m_* >= 6.6 TeV (95% CL, B_d mixing).",
+            "location": "Abstract p. 1; Appendix C Eqs. (C1)-(C7), (C10)-(C11) & Fig. 3 pp. 13-14",
+            "note": "Emergent IR flavor symmetry: dijet bounds (C2) m_*/(g_* eps_u^2)>=4.8-7.8 TeV and (C3) m_*/(g_* eps_d^2)>=3.0-3.6 TeV, non-custodial B_s->mumu (C4) m_*>=(6.5-8.3)/eps_t TeV, and custodial B_d mixing (C5) m_*>=6.6/(g_* eps_t^2) TeV.",
         },
         {
             "source": "arXiv:2212.11841v3 (JILA, Science 381, 46 (2023))",

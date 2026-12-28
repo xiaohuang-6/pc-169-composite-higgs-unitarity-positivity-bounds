@@ -1042,26 +1042,109 @@ def _smeft_dim8_and_embedding():
 
 
 def _finite_cutoff_unitarity_capping():
-    """Derive exact upper bound ('capping the cone') on alpha_4, alpha_4 + alpha_5 from nonlinear unitarity."""
-    # From M_{WZ}''(0)/2 = (2/pi) int_{Lambda^2}^inf (ds/s^3) Im M_{WZ}(s, 0)
-    # Using partial-wave unitarity 0 <= Im a_J(s) <= 1, and truncating at J <= J_max:
-    #   For a single spin-1 resonance (rho) saturating Im a_1 = 1 over width Gamma with M = Lambda:
-    #   M_{WZ}(s, 0) = (8/v^4) alpha_4 s^2  ==>  alpha_4 = (v^4 / (8 pi)) int_{Lambda^2}^inf ds/s^3 Im M_{WZ}(s, 0)
-    #   For a single spin-0 resonance at s = M^2 with Im a_0 <= 1 (narrow-width cap Gamma/M <= 1):
-    #   int ds/s^3 Im M = (16 pi) * (2J+1) * int ds/s^2 Im a_J(s).
-    #   In the **exact** J=0 + J=1 tree-level narrow-resonance cap with M_res >= Lambda and Gamma_res / M_res <= eta:
-    #     alpha_4^{max}(Lambda, eta) = (v^4 / (4 Lambda^4)) * (2*1 + 1) * pi * eta   (for J=1, I=1 narrow rho!)
-    #     (Check: for a narrow rho, alpha_4 = g_r^2 v^4 / (8 m_r^4) and Gamma/m_r = g_r^2 / (48 pi) -> g_r^2 = 48 pi eta
-    #      ==> alpha_4 = 6 pi eta (v / m_r)^4 !!)
-    #   Check exact **LRV + KSRF** ceiling:
-    #     From 1 - a^2 = g_r^2 v^2 / m_r^2 <= xi = v^2 / f^2,
-    #     if the vector rho saturates 1 - a^2 = xi (no I=2 states!), then:
-    #       g_r^2 / m_r^2 = 1 / f^2  ==>  **alpha_4 = v^4 / (8 f^2 m_r^2) = xi * v^2 / (8 m_r^2)** !!
-    #     Notice how **tight** this dispersion-sum-rule cap is compared to the naive partial-wave bound!
-    #     For xi = 0.05 (f = 1.1 TeV) and m_rho = 3.0 TeV:
-    #       alpha_4^{LRV-rho} = 0.05 * (0.24622)^2 / (8 * 9) = 4.21e-5 !
-    #     And at the **CMS 2610.04782 / strong-coupling** scale g_rho = 4 pi (m_rho = 4 pi f = 13.8 TeV):
-    #       alpha_4^{LRV-rho} = 1 / (8 * (4 pi)^2) * xi^2 = 1.98e-6 !
+    """Derive exact upper bound ('capping the cone') on alpha_4, alpha_4 + alpha_5 from nonlinear unitarity.
+
+    Includes BOTH direct (s-channel) and crossed (u-channel) vector triplet poles in
+    W+ Z -> W+ Z forward scattering, verified symbolically in SymPy:
+      A_rho(s,t,u) = g_rho^2 [ (s-u)/(m_rho^2 - t) + (s-t)/(m_rho^2 - u) ]
+                   = (3 g_rho^2 / m_rho^2) s + (g_rho^2 / m_rho^4) [(t^2 + u^2) - 2 s^2] + O(m_rho^{-6}).
+    Matching to A^{(4)}(s,t,u) = (4/v^4) [ alpha_4 (t^2 + u^2) + 2 alpha_5 s^2 ] gives:
+      alpha_4 = -alpha_5 = g_rho^2 v^4 / (4 m_rho^4).
+    Independently, in forward W+ Z -> W+ Z (t=0, u=-s):
+      M_{WZ}^rho(s,0) = A_rho(0,s,-s) = g_rho^2 [ s/(m_rho^2 - s) - s/(m_rho^2 + s) ]
+                      = 2 g_rho^2 s^2 / (m_rho^4 - s^2) = (2 g_rho^2 / m_rho^4) s^2 + O(s^4/m_rho^8),
+    where the direct s-channel pole (+g_rho^2 s^2/m_rho^4) and crossed u-channel pole
+    (+g_rho^2 s^2/m_rho^4) cancel at O(s) and add equally at O(s^2). Matching to
+    M_{WZ}^{(4)}(s,0) = (8 alpha_4 / v^4) s^2 gives alpha_4 = g_rho^2 v^4 / (4 m_rho^4).
+    Here g_rho denotes g_{rho pi pi} (distinct from composite coupling g_*), with partial
+    width Gamma(rho^0 -> pi^+ pi^-) = g_rho^2 m_rho / (48 pi). Under single-narrow-rho
+    saturation of the LRV sum rule 1 - a^2 = g_rho^2 v^2 / m_rho^2 = xi = v^2 / f^2
+    (i.e. g_rho = m_rho / f):
+      alpha_4 = -alpha_5 = xi * v^2 / (4 m_rho^2) = xi^2 / (4 g_rho^2).
+    """
+    s, t, u, v, gr, mr = sp.symbols("s t u v g_rho m_rho", real=True, positive=True)
+    A_rho = gr**2 * ((s - u) / (mr**2 - t) + (s - t) / (mr**2 - u))
+    A_rho_u = sp.expand(A_rho.subs(u, -s - t))
+    # Expand A_rho(lam*s, lam*t, -lam*(s+t)) to O(lam^2) in SymPy:
+    lam = sp.Symbol("lam", real=True)
+    A_ser = sp.series(A_rho.subs({s: lam * s, t: lam * t, u: -lam * (s + t)}), lam, 0, 3).removeO()
+    coeff_s1 = sp.simplify(A_ser.coeff(lam, 1))
+    coeff_s2 = sp.simplify(A_ser.coeff(lam, 2))
+    assert sp.simplify(coeff_s1 - 3 * gr**2 * s / mr**2) == 0
+    expected_s2 = gr**2 / mr**4 * ((t**2 + (-s - t) ** 2) - 2 * s**2)
+    assert sp.simplify(coeff_s2 - expected_s2) == 0
+    # Match directly to (4/v^4) [ alpha_4 (t^2 + u^2) + 2 alpha_5 s^2 ]:
+    a4_from_A = sp.simplify(gr**2 * v**4 / (4 * mr**4))
+    a5_from_A = sp.simplify(-gr**2 * v**4 / (4 * mr**4))
+    assert sp.simplify(
+        (4 / v**4) * (a4_from_A * (t**2 + (-s - t) ** 2) + 2 * a5_from_A * s**2) - coeff_s2
+    ) == 0
+    # Direct + crossed poles in forward W+Z -> W+Z (t=0, u=-s):
+    m_wz_direct = gr**2 * s / (mr**2 - s)
+    m_wz_crossed = -gr**2 * s / (mr**2 + s)
+    assert sp.simplify(A_rho.subs({s: t, t: s, u: -s - t}, simultaneous=True).subs(t, 0) - (m_wz_direct + m_wz_crossed)) == 0
+    d_ser = sp.series(m_wz_direct, s, 0, 3).removeO()
+    c_ser = sp.series(m_wz_crossed, s, 0, 3).removeO()
+    assert sp.simplify(d_ser.coeff(s, 1) + c_ser.coeff(s, 1)) == 0
+    assert sp.simplify(d_ser.coeff(s, 2) - gr**2 / mr**4) == 0
+    assert sp.simplify(c_ser.coeff(s, 2) - gr**2 / mr**4) == 0
+    assert sp.simplify((d_ser + c_ser).coeff(s, 2) - 8 * a4_from_A / v**4) == 0
+    _ = A_rho_u
+
+    # Also compute finite-width dispersion integrals for the illustrative Gamma/m = 0.5 benchmark
+    # using an elastic-unitary P-wave running-width Breit-Wigner:
+    #   Im M_{WZ}^{BW}(s,0) = g_rho^2 * s * sqrt(s)*Gamma(s) / ((m_rho^2 - s)^2 + s*Gamma(s)^2),
+    #   sqrt(s)*Gamma(s) = eta * s * (1 - 4 m_W^2 / s)^{3/2}  (s >= s_th = 4 m_W^2),
+    # with g_rho^2 = 48 pi eta. Dispersion relation (direct + crossed cuts equal):
+    #   alpha_4^{BW} = (v^4 / (4 pi)) * int_{s_th}^inf (ds / s^3) Im M_{WZ}^{BW}(s,0),
+    #   (1 - a^2)^{BW} = (v^2 / pi) * int_{s_th}^inf (ds / s^2) Im M_{+-}^{BW}(s,0).
+    v_GeV_f = 246.21965079413738
+    mW_GeV_f = 80.3625
+    s_th = (2.0 * mW_GeV_f) ** 2
+
+    def _trapz_log(fn, a, b, n=24000):
+        la, lb = math.log(a), math.log(b)
+        dx = (lb - la) / n
+        tot = 0.0
+        for i in range(n + 1):
+            w = 0.5 if (i == 0 or i == n) else 1.0
+            sv = math.exp(la + i * dx)
+            tot += w * fn(sv) * sv * dx
+        return tot
+
+    def _finite_width_beta3(mr_f, eta_f):
+        gr2 = 48.0 * math.pi * eta_f
+        def im_wz(sv):
+            if sv <= s_th:
+                return 0.0
+            beta = math.sqrt(1.0 - s_th / sv)
+            sg = eta_f * sv * beta**3
+            return gr2 * sv * sg / ((mr_f**2 - sv) ** 2 + sg**2)
+        a4_full = (v_GeV_f**4 / (4.0 * math.pi)) * _trapz_log(lambda sv: im_wz(sv) / (sv**3), s_th, 1e12)
+        a4_win = (v_GeV_f**4 / (4.0 * math.pi)) * _trapz_log(
+            lambda sv: im_wz(sv) / (sv**3), (0.5 * mr_f) ** 2, (2.0 * mr_f) ** 2
+        )
+        xi_full = (v_GeV_f**2 / math.pi) * _trapz_log(lambda sv: im_wz(sv) / (sv**2), s_th, 1e12)
+        xi_nw = gr2 * (v_GeV_f / mr_f) ** 2
+        a4_nw = gr2 * (v_GeV_f / mr_f) ** 4 / 4.0
+        return {
+            "eta_Gamma_over_m": eta_f,
+            "m_rho_GeV": mr_f,
+            "alpha_4_NW_extrap": float(f"{a4_nw:.10e}"),
+            "alpha_4_BW_beta3_full": float(f"{a4_full:.10e}"),
+            "alpha_4_BW_beta3_window_half_to_2m": float(f"{a4_win:.10e}"),
+            "ratio_BW_full_to_NW": round(a4_full / a4_nw, 6),
+            "ratio_BW_window_to_NW": round(a4_win / a4_nw, 6),
+            "LRV_1ma2_NW": float(f"{xi_nw:.10e}"),
+            "LRV_1ma2_BW_beta3_full": float(f"{xi_full:.10e}"),
+            "ratio_LRV_BW_to_NW": round(xi_full / xi_nw, 6),
+        }
+
+    # Check narrow-width convergence at eta = 0.01 (must match NW closely inside [m/2, 2m]):
+    fw_check = _finite_width_beta3(3000.0, 0.01)
+    assert abs(fw_check["ratio_BW_window_to_NW"] - 1.0) < 0.02, fw_check
+    fw_eta05_3tev = _finite_width_beta3(3000.0, 0.5)
+
     v_GeV = make_ball("246.21965079413738")
     pi_b = ball_pi()
     caps = []
@@ -1069,25 +1152,42 @@ def _finite_cutoff_unitarity_capping():
         xi_b = make_ball(xs)
         mr_b = make_ball(mrs)
         f_b = v_GeV / ball_sqrt_local(xi_b)
-        a4_lrv = xi_b * v_GeV**2 / (make_ball("8") * mr_b**2)
-        g_rho = mr_b / f_b
-        gamma_over_m = g_rho**2 / (make_ball("48") * pi_b)
-        # Naive unitarity cap with Gamma/M = 1/2 (broad-resonance ceiling g_r^2 = 24 pi):
-        a4_pw_cap = make_ball("3") * pi_b * (v_GeV / mr_b) ** 4
-        # Ratio of exact LRV sum-rule cap to partial-wave cap:
+        # Exact direct + crossed vector poles: alpha_4 = -alpha_5 = xi * v^2 / (4 * m_rho^2)
+        a4_lrv = xi_b * v_GeV**2 / (make_ball("4") * mr_b**2)
+        g_rho_b = mr_b / f_b
+        gamma_over_m = g_rho_b**2 / (make_ball("48") * pi_b)
+        # Illustrative narrow-width extrapolation at eta = Gamma/m_rho = 0.5 (g_rho^2 = 24 pi):
+        # alpha_4 = 12 * pi * eta * (v / m_rho)^4 = 6 * pi * (v / m_rho)^4
+        a4_nw_eta05 = make_ball("6") * pi_b * (v_GeV / mr_b) ** 4
+        fw = _finite_width_beta3(float(mrs), 0.5)
         caps.append({
             "xi": float(xs),
             "f_GeV": arb_str(f_b, 10),
             "m_rho_GeV": float(mrs),
-            "g_rho_implied": arb_str(g_rho, 10),
+            "g_rho_pipi_implied": arb_str(g_rho_b, 10),
             "Gamma_rho_over_m_rho": arb_str(gamma_over_m, 10),
             "alpha_4_LRV_saturated": arb_str(a4_lrv, 10),
-            "alpha_4_broad_PW_cap_eta0p5": arb_str(a4_pw_cap, 10),
             "alpha_5_LRV_saturated": arb_str(-a4_lrv, 10),
+            "alpha_4_illustrative_NW_extrap_eta0p5": arb_str(a4_nw_eta05, 10),
+            "alpha_4_finite_width_beta3_BW_full_eta0p5": fw["alpha_4_BW_beta3_full"],
+            "alpha_4_finite_width_beta3_BW_window_eta0p5": fw["alpha_4_BW_beta3_window_half_to_2m"],
         })
     return {
         "backend": "python-flint arb (80 dps)" if HAS_FLINT else "mpmath.iv (80 dps)",
-        "exact_single_rho_relation": "alpha_4 = -alpha_5 = xi * v^2 / (8 * m_rho^2) = (v/f)^4 / (8 * g_rho^2)",
+        "direct_and_crossed_pole_verified": True,
+        "exact_single_rho_relation": (
+            "alpha_4 = -alpha_5 = g_{rho pi pi}^2 * v^4 / (4 * m_rho^4) = xi * v^2 / (4 * m_rho^2) = xi^2 / (4 * g_{rho pi pi}^2)"
+        ),
+        "finite_width_convergence_check_eta0p01_3TeV": fw_check,
+        "finite_width_beta3_BW_eta0p5_3TeV": fw_eta05_3tev,
+        "width_comparison_note": (
+            "Illustrative comparison at Gamma/m = 0.5: the narrow-width extrapolation "
+            "6*pi*(v/m_rho)^4 = 8.553e-4 at m_rho=3 TeV breaks the narrow-width approximation; "
+            "a finite-width beta^3 running-width Breit-Wigner dispersion integral shifts alpha_4 "
+            "to 1.331e-3 (full [4 m_W^2, inf), 1.557x NW; LRV integral 0.849x NW) and 8.144e-4 "
+            "([m_rho/2, 2 m_rho] window, 0.952x NW). Constant-width BW lacks threshold suppression "
+            "at s << m_rho^2 and is unphysical in the IR."
+        ),
         "benchmark_caps": caps,
     }
 
